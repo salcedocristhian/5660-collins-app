@@ -31,20 +31,18 @@ jobs:
           js = Path('assets/resident-ios.js').read_text(encoding='utf-8')
           corridor = next(x for x in permits['items'] if x['number']=='BC2628687')
           assert corridor['group']=='issued' and 'November 6' in corridor['status']
-          # Nov 18 update supersedes Nov 13 planning-only statements while retaining dated history.
+          # Validate the current dated update while retaining older notices as history.
           kb_corridor = next(x for x in kb['projects'] if x['id']=='corridor')
           assert kb_corridor['permit']=='BC2628687'
           assert 'November 6' in kb_corridor['summary']['en']
-          assert 'Floor 2' in kb_corridor['summary']['en'] and 'November 16' in kb_corridor['summary']['en']
-          assert 'November 19' in kb_corridor['summary']['en'] and 'pending' in kb_corridor['summary']['en']
+          assert 'Floor 2' in kb_corridor['summary']['en'] and 'Air MD' in kb_corridor['summary']['en']
+          assert any(x['id']=='corridor-pilot-sidea-posttest-2026-11-18' and 'November 16' in x['message']['en'] for x in notices['notices'])
           latest = notices['notices'][0]
-          assert latest['date']=='2026-11-18'
-          assert latest['id']=='corridor-pilot-sidea-posttest-2026-11-18'
-          assert 'November 16' in latest['message']['en']
-          assert 'November 19' in latest['message']['en']
-          assert 'not been received' in latest['message']['en']
-          assert kb['asOf']=='2026-11-18'
-          assert notices['version']==kb['version']=='20261118-pilot-and-permit-updates-v14'
+          assert latest['date']==notices['publishedAt']==kb['asOf']==schedule['asOf']
+          assert latest['id']=='corridor-sequence-flooring-2026-11-30'
+          assert 'Air MD' in latest['message']['en'] and 'final flooring' in latest['message']['en']
+          assert notices['version']==kb['version']=='20261130-corridor-sequence-v16'
+          assert notices['approvalStatus']=='draft'
           assert any(x['id']=='corridor-containment-sidea-field-2026-11-13' for x in notices['notices'])
           assert any(x['id']=='firewatch-weekend-2026-11-13' and 'November 14' in x['message']['en'] for x in notices['notices'])
           assert any(x['id']=='corridor-carpet-rmd-followup-2026-11-13' and 'November 16' in x['message']['en'] for x in notices['notices'])
@@ -61,12 +59,13 @@ jobs:
           assert len(carpet)==1 and carpet[0]['date']=='2026-11-12'
           floor2_carpet = next(x for x in notices['notices'] if x['id']=='floor2-carpet-access-planning-2026-11-06')
           assert 'supersedes' in floor2_carpet['message']['en']
-          assert 'November 16' in next(x for x in kb['faqs'] if 'carpet' in x['question']['en'].lower())['answer']['en']
+          assert any('flooring' in x['question']['en'].lower() and 'No installation date' in x['answer']['en'] for x in kb['faqs'])
+          assert all(x.get('supersededBy')=='2026-11-30' for x in notices['notices'] if x.get('projectId')=='corridor' and x['date']<'2026-11-30')
           assert not any(x['projectId']=='corridor' and 'not issued' in x['message']['en'].lower() for x in notices['notices'])
           assert 'City permit BC2628687 remains pending' not in html
           assert 'const projectDefs=[' in html and 'residentFloorNotice' in html
           assert 'collins-language-changed' in html and 'collins-language-changed' in js
-          assert '20261118-pilot-and-permit-updates-v14' in html and '20261118-pilot-and-permit-updates-v14' in Path('sw.js').read_text()
+          assert notices['version'] in html and notices['version'] in Path('sw.js').read_text()
           viewer = Path('reconstruction.html').read_text(encoding='utf-8')
           assert 'id="hide-drawings-controls"' in viewer
           assert '#bpBtn,.pviews [data-pv="p"],#stStatus [data-sheet],#bp{display:none!important}' in viewer
