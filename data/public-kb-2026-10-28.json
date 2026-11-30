@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "20261120-gym-remediation-update-v15",
-  "source": "November 18, 2026 Project Manager field and City-permitting coordination reports; prior November 6 issued corridor permit remains valid. This is a dated resident-safe snapshot, not a live Google Drive or City portal sync. Gym remediation update supplied by management November 20, 2026; reported inspections and transactions not independently reconciled.",
-  "asOf": "2026-11-20",
+  "version": "20261130-corridor-sequence-v16",
+  "source": "November 30 PM field sequencing and flooring-decision update; Floor 2 Side A November 16 sampling remains the last dated test in this snapshot. Floor-specific clearance and flooring-order milestones are unverified.",
+  "asOf": "2026-11-30",
   "isLiveSync": false,
-  "notice": "Resident-safe update as of November 18, 2026. Floor 2 Side A remediation and November 16 Air MD post-remediation testing were reported completed; written clearance and City framing inspection remain pending. Parking and ELSS application reviews are not issued permits. Management provides formal access notices. No live Google Drive or City portal sync.",
+  "notice": "November 30 resident-safe update: planned carpet removal is being resequenced around Air MD reporting windows. No verified final flooring installation date; other projects retain their last documented status. Not a live City or Google Drive sync.",
   "projects": [
     {
       "id": "corridor",
@@ -13,19 +13,19 @@
         "es": "Remediación y drywall de pasillos"
       },
       "status": {
-        "en": "Floor 2 Side A remediated and sampled · clearance pending",
-        "es": "Piso 2 lado A remediado y muestreado · clearance pendiente"
+        "en": "Remediation underway · flooring date unconfirmed",
+        "es": "Remediación en curso · fecha de piso por confirmar"
       },
       "summary": {
-        "en": "Permit BC2628687 was issued November 6. During the first week of the Floor 2 pilot, Side A containment, selective drywall removal and remediation were completed. Air MD performed post-remediation testing Monday, November 16. Written clearance is expected Thursday, November 19, but remains pending. Earlier Floor 3 Side A containment was reported nearly complete November 13 without a later completion update. No other floor rollout is confirmed.",
-        "es": "El permiso BC2628687 se emitió el 6 de noviembre. En la primera semana del piloto del piso 2 se completaron el containment, retiro selectivo del drywall y remediación del lado A. Air MD realizó el post-remediation test el lunes 16 de noviembre. Se espera el clearance escrito el jueves 19, aún pendiente. El containment del lado A del piso 3 se reportó casi completo el 13, sin confirmación posterior. No hay expansión confirmada a otros pisos."
+        "en": "Permit BC2628687 was issued November 6. Floor 2 Side A remediation and Air MD sampling were reported complete in the November 18 update. The latest area-specific written clearance and City framing inspection outcomes have not been verified for this update. Planned carpet removal is being advanced in other areas during Air MD reporting windows; exact floors and dates require confirmation. Final flooring selection and ordering are pending, and no installation date is confirmed.",
+        "es": "El permiso BC2628687 se emitió el 6 de noviembre. La actualización del 18 de noviembre reportó la remediación y el muestreo de Air MD del lado A del piso 2. Esta actualización aún no verifica los resultados más recientes del clearance escrito por área ni de la inspección municipal de framing. Se adelanta el retiro de alfombra previsto en otras áreas durante la espera de informes de Air MD; pisos y fechas exactos requieren confirmación. La selección y el pedido del piso definitivo están pendientes y no hay fecha de instalación confirmada."
       },
       "next": {
-        "en": "Review Air MD's area-specific written clearance. Current turnaround is about three business days; possible 24–48-hour service for Side B and later tests is under discussion, not confirmed. If clearance is satisfactory, request the City framing inspection; install drywall only after its approval. Confirm Side B work and resident access separately through Management.",
-        "es": "Revisar el clearance escrito de Air MD por sector. La entrega actual es de unos tres días hábiles; se conversa reducirla a 24–48 horas para el lado B y pruebas posteriores, sin confirmar. Si es satisfactorio, solicitar inspección municipal de framing; instalar drywall solo después de aprobarla. Confirmar por separado el trabajo del lado B y accesos con Administración."
+        "en": "Confirm area-specific Air MD written clearance and City framing inspection results before drywall installation. Coordinate floor-specific carpet removal, access and temporary protection. The Association’s flooring choice and order must be confirmed before an installation date can be established.",
+        "es": "Confirmar el clearance escrito de Air MD por área y los resultados de framing antes de instalar drywall. Coordinar el retiro de alfombra, accesos y protección temporal por piso. Se deben confirmar la selección y el pedido del acabado por la Asociación antes de fijar una fecha de instalación."
       },
       "permit": "BC2628687",
-      "asOf": "2026-11-18"
+      "asOf": "2026-11-30"
     },
     {
       "id": "elevator",
@@ -364,12 +364,12 @@
     },
     {
       "question": {
-        "en": "When will the Floor 2 hallway pilot begin?",
-        "es": "¿Cuándo comenzará el piloto del piso 2?"
+        "en": "What is the status of the Floor 2 pilot?",
+        "es": "¿Cuál es el estado del piloto del piso 2?"
       },
       "answer": {
-        "en": "The approximately two-week Floor 2 pilot is underway. In the first week, Side A containment, drywall removal and remediation were completed, followed by Air MD testing November 16. Written clearance is expected November 19 but remains pending. No confirmed drywall installation or upper-floor rollout date exists.",
-        "es": "El piloto de aproximadamente dos semanas del piso 2 está en marcha. En la primera semana se completaron containment, retiro de drywall y remediación del lado A, seguidos de la prueba de Air MD el 16 de noviembre. Se espera el clearance escrito el 19, todavía pendiente. No hay fecha confirmada de instalación de drywall ni expansión a pisos superiores."
+        "en": "The pilot is underway. Floor 2 Side A remediation and Air MD sampling on November 16 were reported in the prior update. This November 30 snapshot does not verify the latest written clearance or City framing inspection result. Those area-specific steps precede drywall installation.",
+        "es": "El piloto está en marcha. La actualización anterior reportó remediación del lado A del piso 2 y muestreo de Air MD el 16 de noviembre. Esta actualización del 30 de noviembre aún no verifica el clearance escrito más reciente ni el resultado de la inspección municipal de framing. Esos pasos por área preceden la instalación de drywall."
       }
     },
     {
@@ -488,18 +488,18 @@
         "es": "¿En cuántos pisos trabajarán al mismo tiempo después del piloto?"
       },
       "answer": {
-        "en": "The team may consider groups of three simultaneous floors after evaluating actual Floor 2 production, Air MD clearance turnaround, staffing, power, inspections and Fire/AHJ conditions. This is conditional, not three floors per week, and no subsequent floor dates or four-floor approval have been established.",
-        "es": "Después de evaluar los rendimientos reales del piso 2, los tiempos de Air MD, personal, energía, inspecciones y condiciones de Bomberos/AHJ, podrían considerarse grupos de tres pisos simultáneos. Es una posibilidad, no tres pisos por semana, y no hay fechas de pisos siguientes ni aprobación de cuatro pisos."
+        "en": "The team is advancing planned carpet removal in other areas during Air MD reporting windows. This does not confirm new selective drywall remediation starts or a production rate. Work areas and access will be published by floor when confirmed.",
+        "es": "El equipo adelanta el retiro de alfombra previsto en otras áreas mientras espera los informes de Air MD. Esto no confirma nuevos comienzos de remediación selectiva de drywall ni un ritmo de producción. Las áreas y accesos se comunicarán por piso al confirmarse."
       }
     },
     {
       "question": {
-        "en": "When will Floor 2 carpet removal take place?",
-        "es": "¿Cuándo retirarán la alfombra del piso 2?"
+        "en": "When will carpet removal reach my floor?",
+        "es": "¿Cuándo llegará el retiro de alfombra a mi piso?"
       },
       "answer": {
-        "en": "The earlier November 12 target was tentative and is superseded. Carpet removal is now anticipated during November 16–20, 2026, with exact start date and affected areas to be confirmed by Building Management. A visit by Air MD is also anticipated that week. Removal has not been confirmed completed.",
-        "es": "La fecha anterior del 12 de noviembre era tentativa y ha quedado sustituida. Ahora se prevé el retiro de alfombra durante el 16 al 20 de noviembre de 2026, con fecha y áreas por confirmar por Administración. También se prevé una visita de Air MD. No se ha confirmado que el retiro esté completado."
+        "en": "The former November 12 and November 16–20 planning windows have passed. The crew is resequencing planned carpet removal, but this update does not confirm the completion date or the next access window for a particular floor. Building Management will provide floor-specific notice when dates are confirmed.",
+        "es": "Las ventanas tentativas del 12 y del 16 al 20 de noviembre ya pasaron. La cuadrilla está reordenando el retiro de alfombra previsto, pero esta actualización no confirma la fecha de terminación ni la próxima ventana de acceso de un piso en particular. Administración informará cuando confirme las fechas de cada piso."
       }
     },
     {
@@ -508,8 +508,8 @@
         "es": "¿Air MD entregó liberación escrita para el piloto del piso 2?"
       },
       "answer": {
-        "en": "Air MD completed post-remediation testing in Side A on Monday, November 16. Written clearance is expected Thursday, November 19, but has not been received. If satisfactory, the team will request the City's framing inspection. Drywall will be installed only after the required inspection approval. Faster 24–48-hour clearance turnaround for future tests is under discussion, not confirmed.",
-        "es": "Air MD realizó la prueba post-remediación del lado A el lunes 16 de noviembre. Se espera el clearance escrito el jueves 19, pero no se ha recibido. Si es satisfactorio, se solicitará la inspección municipal de framing. El drywall se instalará solo después de aprobar la inspección. Se analiza entregar futuras pruebas en 24–48 horas, aún sin confirmar."
+        "en": "Air MD sampled Floor 2 Side A on November 16. This November 30 update does not verify the latest written area-specific clearance result. Sampling alone does not establish clearance; the City framing inspection must be approved before drywall installation.",
+        "es": "Air MD tomó muestras del lado A del piso 2 el 16 de noviembre. Esta actualización del 30 de noviembre aún no verifica el resultado escrito más reciente del clearance por área. El muestreo no equivale a liberación; la inspección municipal de framing debe aprobarse antes de instalar drywall."
       }
     },
     {
@@ -520,6 +520,16 @@
       "answer": {
         "en": "Relats is developing dual-stair pressurization with pressure relief and coordinated corridor extraction. The design package is targeted for early December 2026. No construction start or final damper configuration is approved or confirmed.",
         "es": "Relats desarrolla la presurización de ambas escaleras con alivio de presión y extracción coordinada en pasillos. El paquete de diseño se espera para principios de diciembre de 2026. No hay inicio de obra ni configuración final de dampers aprobada o confirmada."
+      }
+    },
+    {
+      "question": {
+        "en": "When will the new hallway flooring be installed?",
+        "es": "¿Cuándo instalarán el piso nuevo de los pasillos?"
+      },
+      "answer": {
+        "en": "No installation date is confirmed. The Association’s final design and material selection and ordering remain pending, and installation must be coordinated with the remaining hallway work. The projected remediation period does not include a confirmed date for final flooring or sprinkler completion.",
+        "es": "No hay fecha de instalación confirmada. La selección final del diseño y material por la Asociación y el pedido siguen pendientes; la instalación también debe coordinarse con los demás trabajos de pasillo. La proyección de remediación no incluye una fecha confirmada para el piso definitivo ni para terminar los rociadores."
       }
     }
   ]
