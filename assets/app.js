@@ -48,6 +48,7 @@
     for(const n of items){const card=node('article','notice-card'+(n.priority==='important'?' important':'')),top=node('div','notice-card-top'),badge=node('span','tag',t().cats[n.category]||n.category||'Notice');top.append(badge);
       if(n.priority==='important')top.append(node('span','tag tag-urgent',t().importantFlag));top.append(node('span','date',fmtDate(n.date)));
       card.append(top,node('h3','',val(n.title)),node('p','',val(n.message)));
+      if(n.supersededBy){card.append(node('small','notice-superseded',lang==='es'?'Aviso anterior. Consulte la actualización del 30 de noviembre para la secuencia vigente.':'Earlier notice. See the November 30 update for the current sequence.'))}
       if(val(n.residentAction)){const action=node('div','notice-action'),strong=node('strong','',t().residentAction+': ');action.append(strong,document.createTextNode(val(n.residentAction)));card.append(action)}
       list.append(card);
     }

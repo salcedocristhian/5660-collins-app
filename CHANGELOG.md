@@ -1,5 +1,11 @@
 # Changelog
 
+## November 30, 2026 — Corridor sequencing and flooring decision
+- Align the home update, resident notices, floor selector, planning schedule, permit detail, FAQ and offline fallback with the reported Floor 2 pilot and the planned advancement of carpet removal during Air MD reporting windows.
+- Explain that remediation timing and final flooring installation are separate. The approximately 17-week remediation plan is a projection; final flooring selection/order and installation date remain unconfirmed.
+- Mark old carpet dates as historical, keep floor-specific clearance and inspection results unverified, and preserve Management review status and the 3D model. The Progress screen labels the original film's dates as an earlier planning scenario.
+- Refresh the service worker cache and bilingual resident feed; no push notification is sent.
+
 ## November 13, 2026 — Hallway Side A containment, RMD planning and weekend Fire Watch
 - Update resident Updates / Latest with the Nov 13 field observation: Floor 2 Side A containment installed; Floor 3 Side A mostly installed but still partial.
 - Publish two companion notices (RMD/carpet anticipated week Nov 16–20; Fire Watch continuing Nov 14–15) and keep the past November 12 carpet target as superseded history, not a current schedule.

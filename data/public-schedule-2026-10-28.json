@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-18",
-  "source": "November 18 Project Manager update: pilot Side A remediation and Air MD test, November 17 permit uploads, Special Magistrate hearing and Handrail review deadline. Older planning targets are retained as historical, not completed milestones.",
+  "asOf": "2026-11-30",
+  "source": "November 30 PM field update on corridor sequencing and flooring decision. Floor 2 Side A sampling November 16 remains the last dated test documented here. This is a dated planning snapshot, not a verified calendar.",
   "isVerifiedCalendar": false,
   "timeline": [
     {
@@ -56,13 +56,13 @@
     },
     {
       "name": {
-        "en": "Floor 2 pilot · 2 weeks (tentative)",
-        "es": "Piloto piso 2 · 2 semanas (tentativo)"
+        "en": "Floor 2 pilot · remediation and sampling reported",
+        "es": "Piloto piso 2 · remediación y muestreo reportados"
       },
       "start": 1,
       "length": 1,
       "group": "pilot",
-      "note": "Nov 9 target start; two-week planning window Floor 2 ONLY. Other floors TBD pending actual production, AirMD clearance and Fire/AHJ approval."
+      "note": "Floor 2 Side A work and November 16 Air MD sampling reported; the original two-week window is historical. Latest written clearance and framing result unverified. Other floors do not have confirmed remediation dates."
     },
     {
       "name": {
@@ -129,14 +129,14 @@
       "month": "NOV",
       "day": "12",
       "title": {
-        "en": "Floor 2 carpet removal · tentative Thursday",
-        "es": "Retiro de alfombra piso 2 · jueves tentativo"
+        "en": "Floor 2 carpet removal · historical target",
+        "es": "Retiro de alfombra piso 2 · meta anterior"
       },
       "detail": {
-        "en": "Thursday, November 12 planning target ONLY (not Monday/early week). Proposed 8 AM–5 PM window requires contractor/Management confirmation and at least 48 hours' advance access notice.",
-        "es": "Meta tentativa únicamente el jueves 12 de noviembre (no lunes/inicio de semana). La ventana propuesta de 8 a. m. a 5 p. m. requiere confirmación del contratista/Administración y aviso de acceso con al menos 48 horas."
+        "en": "The November 12 planning target passed and has been superseded by the November 30 sequencing update. Check confirmed floor-specific notices for current access.",
+        "es": "La meta del 12 de noviembre pasó y fue sustituida por la actualización de secuencia del 30 de noviembre. Consulte avisos confirmados por piso para los accesos vigentes."
       },
-      "status": "tentative"
+      "status": "historical"
     },
     {
       "date": "2026-11-13",
@@ -185,12 +185,12 @@
       "month": "NOV",
       "day": "19",
       "title": {
-        "en": "Air MD Side A clearance · expected, not received",
-        "es": "Clearance de Air MD lado A · esperado, no recibido"
+        "en": "Air MD written clearance · historical estimate",
+        "es": "Clearance escrito de Air MD · estimado anterior"
       },
       "detail": {
-        "en": "Expected written report after November 16 sampling. If satisfactory, request City framing inspection; drywall installation only after approval. A faster 24–48-hour turnaround for future tests is unconfirmed.",
-        "es": "Informe esperado después de muestreo del 16. Si es satisfactorio, solicitar inspección de framing; instalar drywall solo con aprobación. Reducir próximas pruebas a 24–48 horas sigue sin confirmar."
+        "en": "The November 19 expectation has passed; this November 30 snapshot has not verified the final written area-specific result. Do not infer clearance or framing approval.",
+        "es": "La expectativa del 19 de noviembre ya pasó; esta actualización del 30 no ha verificado el resultado escrito final por área. No se debe inferir clearance ni aprobación de framing."
       },
       "status": "tentative"
     },
@@ -203,8 +203,8 @@
         "es": "Piloto piso 2 · revisión de cierre de ventana (indicativa)"
       },
       "detail": {
-        "en": "Illustrative end of a two-week planning window if mobilized Nov 9. Not a deadline for complete remediation, clearance or drywall; future floors remain unscheduled.",
-        "es": "Final ilustrativo de dos semanas si se moviliza el 9. No es promesa de remediación, liberación ni drywall terminados; otros pisos siguen sin programar."
+        "en": "Historical end of the originally illustrated two-week window, not a completion date. The sequence is now adjusted around Air MD report availability.",
+        "es": "Fin histórico de la ventana ilustrativa original de dos semanas; no era fecha de terminación. La secuencia ahora se ajusta a la entrega de informes de Air MD."
       },
       "status": "tentative"
     },
@@ -219,6 +219,20 @@
       "detail": {
         "en": "BC2526722 preservation/administrative date reported; confirm with permit team. Not a construction completion milestone.",
         "es": "Fecha administrativa reportada para BC2526722; confirmar con equipo de permisos. No es fin de construcción."
+      },
+      "status": "follow-up"
+    },
+    {
+      "date": "2026-11-30",
+      "month": "NOV",
+      "day": "30",
+      "title": {
+        "en": "Hallway work sequence · updated plan",
+        "es": "Pasillos · secuencia de trabajo actualizada"
+      },
+      "detail": {
+        "en": "Planned carpet removal will advance in other areas during Air MD reporting windows. Exact floor access requires confirmation. Final flooring selection/order and installation date are separate and pending.",
+        "es": "El retiro de alfombra previsto avanzará en otras áreas durante la espera de informes de Air MD. Los accesos exactos por piso requieren confirmación. La selección/pedido e instalación del piso final son pasos separados y pendientes."
       },
       "status": "follow-up"
     },
@@ -292,7 +306,7 @@
     }
   ],
   "scheduleNotice": {
-    "en": "Floor 2 Side A pilot remediation and November 16 testing are reported complete; written clearance and City framing inspection remain pending. Other floors have no confirmed production dates. Expected reports and City review due dates are not approvals or completed inspections.",
-    "es": "La remediación del lado A del piloto del piso 2 y la prueba del 16 están reportadas como realizadas; faltan clearance escrito e inspección de framing. Otros pisos no tienen fechas confirmadas. Informes esperados y plazos de revisión no equivalen a aprobaciones ni inspecciones completadas."
+    "en": "Remediation and final flooring follow different timelines. Planned carpet removal is being advanced in other areas during Air MD reporting windows; floor-specific access and protection require confirmation. The team discussed an approximately 17-week remediation plan, but this is a planning projection, not a final flooring or sprinkler completion date. Flooring selection and ordering remain pending.",
+    "es": "La remediación y el piso definitivo tienen cronogramas distintos. Se adelanta el retiro de alfombra previsto en otras áreas durante la espera de informes de Air MD; se deben confirmar acceso y protección por piso. El equipo habló de un plan de remediación de unas 17 semanas, una proyección que no es fecha de fin del piso definitivo ni de los rociadores. La selección y el pedido del piso siguen pendientes."
   }
 }

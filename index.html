@@ -8,7 +8,7 @@
 <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon-192.png">
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <link rel="stylesheet" href="./assets/resident-ios.css?v=20261029-android-reference17">
-<script src="./assets/resident-ios.js?v=20261118-pilot-and-permit-updates-v14" defer></script>
+<script src="./assets/resident-ios.js?v=20261130-corridor-sequence-v16" defer></script>
 <title>5660 Collins · Resident Progress</title>
 <style>
 #tab-schedule #scheduleSegment,#tab-schedule #timelinePanel,#tab-schedule #milestonePanel,#tab-schedule>.quiet-foot{display:none!important}
@@ -92,7 +92,7 @@ button:active,nav a:active{transform:scale(.96)}
 <main id="main" tabindex="-1">
 <section id="tab-updates" class="screen current" data-tab="updates" aria-labelledby="heading-updates">
 <h1 id="heading-updates" data-t="updates">Updates</h1>
-<div class="feature-card" id="featured"><div class="feature-meta"><span data-t="latest">LATEST</span><time id="featureDate">Nov 18</time></div><h2 id="featureTitle">Floor 2 pilot · Side A remediation and testing completed</h2><p id="featureBody">Side A containment, drywall removal and remediation were completed; Air MD tested November 16. Written clearance is expected November 19 but remains pending. Framing inspection and its approval must precede drywall installation.</p></div>
+<div class="feature-card" id="featured"><div class="feature-meta"><span data-t="latest">LATEST</span><time id="featureDate">Nov 30</time></div><h2 id="featureTitle">Hallways · why the work sequence is changing</h2><p id="featureBody">Planned carpet removal is advancing in other areas while Air MD reports are pending. The date for final flooring installation is not yet confirmed.</p></div>
 <h2 class="section-heading" data-t="recent">Recent</h2>
 <div class="group-list" id="recentList" aria-live="polite"><div class="empty">Loading current project updates…</div></div>
 <h2 class="section-heading" data-t="allprojects">All project updates</h2>
@@ -100,8 +100,8 @@ button:active,nav a:active{transform:scale(.96)}
 <div class="group-list" id="projectList"><div class="empty">Loading project information…</div></div>
 <h2 class="section-heading" data-t="questions">Resident questions</h2>
 <div class="group-list faq-list" id="faqList"></div>
-<p class="quiet-foot" id="kbFoot">Resident-safe KB snapshot · Nov 18, 2026 · Not a live City or Google Drive feed.</p>
-<p class="quiet-foot" id="updateFoot">Project information · Updated Nov 18, 2026</p>
+<p class="quiet-foot" id="kbFoot">Dated corridor update · Nov 30, 2026 · Not a live City or Google Drive feed.</p>
+<p class="quiet-foot" id="updateFoot">Project information · Updated Nov 30, 2026</p>
 </section>
 <section id="tab-progress" class="screen" data-tab="progress" aria-labelledby="heading-progress" hidden>
 <h1 id="heading-progress" data-t="progress">Progress</h1>
@@ -118,7 +118,7 @@ button:active,nav a:active{transform:scale(.96)}
 </div></div>
 
 <h2 class="section-heading" id="floorHeading">Trade activity &amp; locations</h2><div class="group-list" id="floorTasks"></div><p class="quiet-foot">Trade-by-trade planning scenario; permit-dependent work is not authorized or reported as completed.</p>
-<p class="quiet-foot" data-t="modelnote">3D visualization is conceptual. The sequence does not represent completed or authorized field work.</p>
+<p class="quiet-foot" data-t="modelnote">3D visualization is conceptual. Pilot and carpet dates in the film reflect an earlier plan; see current floor notices.</p>
 </section>
 <section id="tab-permits" class="screen" data-tab="permits" aria-labelledby="heading-permits" hidden>
 <h1 id="heading-permits" data-t="permits">Permits</h1>
@@ -139,28 +139,29 @@ button:active,nav a:active{transform:scale(.96)}
   <select id="residentFloor" style="width:100%;padding:14px;border:1px solid #d7ddda;border-radius:12px;background:#f5f6f4;color:#14241f;font:inherit"></select>
   <div style="background:#f3f5f3;border-radius:14px;padding:16px;margin-top:16px">
     <div id="residentFloorHeading" style="font-weight:750;font-size:20px">Floor 2</div>
-    <p id="residentFloorStatus" style="font-weight:700;font-size:14px;margin:8px 0;color:#8a6727">Two-week pilot planned · start not confirmed</p>
+    <p id="residentFloorStatus" style="font-weight:700;font-size:14px;margin:8px 0;color:#8a6727">Floor 2 pilot underway · latest clearance to verify</p>
     <div id="residentRemediationLabel" style="margin-top:12px;font-weight:700">Hallway remediation</div>
-    <p id="residentRemediationText" style="margin:4px 0 12px;color:#53645d;font-size:14px">Two-week pilot on Floor 2 only; November 9 is a tentative start, not proof work began.</p>
+    <p id="residentRemediationText" style="margin:4px 0 12px;color:#53645d;font-size:14px">Floor 2 Side A remediation and November 16 sampling were reported; latest written clearance must be verified.</p>
     <div id="residentDrywallLabel" style="font-weight:700">Drywall reconstruction</div>
     <p id="residentDrywallText" style="margin:4px 0 12px;color:#53645d;font-size:14px">Follows written Air MD area clearance and required inspections; no start date confirmed.</p>
     <div id="residentFinishLabel" style="font-weight:700">Finishing and painting</div>
     <p id="residentFinishText" style="margin:4px 0;color:#53645d;font-size:14px">To be scheduled after verified releases and reconstruction.</p>
   </div>
-  <div id="residentFloorNotice" style="margin-top:16px;border-left:3px solid #b48c4c;padding:4px 0 4px 12px;color:#596960;font-size:14px"><strong>Resident notice:</strong> Carpet removal is tentatively targeted for Thursday, November 12, not the start of the week. Management will confirm the access window at least 48 hours in advance. Emergency exit access must remain available.</div>
+  <div id="residentFloorNotice" style="margin-top:16px;border-left:3px solid #b48c4c;padding:4px 0 4px 12px;color:#596960;font-size:14px"><strong>Resident notice:</strong> The crew is resequencing planned carpet removal. Management will confirm floor-specific access and temporary protection. There is no confirmed final flooring installation date.</div>
 </div>
+<div class="resident-floor-module" style="background:#fff;border-radius:20px;padding:20px;margin:0 0 22px;color:#14241f"><h2 id="corridorScheduleTitle" style="font-size:20px;margin:0 0 8px">Why the sequence changed</h2><p id="corridorScheduleNotice" style="font-size:14px;line-height:1.5;margin:0;color:#53645d">Planned carpet removal is advancing in other areas while Air MD reports are pending. The final flooring date is a separate decision and remains unconfirmed.</p></div>
 <div class="master-schedule" id="gymInspectionCard" aria-live="polite" hidden></div>
 <h2 class="section-heading">Building schedule</h2>
 <div class="master-schedule" id="masterSchedule">
  <div class="ms-top"><div><strong>Master Construction Schedule</strong><small>Weekly planning · preliminary forecasts</small></div><span class="ms-pill">Draft</span></div>
  <div class="ms-tabs" role="tablist" aria-label="Construction schedule views"><button type="button" class="on" data-msview="gantt">Gantt</button><button type="button" data-msview="list">List</button><button type="button" data-msview="kanban">Kanban</button></div>
- <div class="ms-controls"><label>Window <select id="msWindow"><option value="12">12 weeks</option><option value="26" selected>26 weeks</option><option value="52">52 weeks</option></select></label><span>W1 = Oct 26–Nov 1 · Floor 2 target begins W3; other starts TBD</span></div>
+ <div class="ms-controls"><label>Window <select id="msWindow"><option value="12">12 weeks</option><option value="26" selected>26 weeks</option><option value="52">52 weeks</option></select></label><span>Conceptual week numbers · check dated floor updates above</span></div>
  <div id="msContent" aria-live="polite"></div>
  <div class="ms-key"><span><i style="background:#b58b48"></i> Pilot / calibration</span><span><i style="background:#23564c"></i> Field production</span><span><i style="background:#d7dcd9"></i> Not scheduled</span></div>
- <p class="ms-disclaimer">Preliminary planning schedule, not a guaranteed construction calendar. Only the two-week Floor 2 pilot has a target start (November 9), conditional on contractor and Management release, access, Fire Watch and environmental controls. The issued corridor permit does not itself establish work commencement. The team will review production and Air MD clearance before assigning any dates to other floors; no automatic three-floor rollout is approved. All other workstreams and durations remain subject to their own permits and verification.</p>
+ <p class="ms-disclaimer">Conceptual planning view, not confirmed floor assignments. The Floor 2 pilot has begun; planned carpet removal is being resequenced while Air MD reports are pending. The final flooring selection and order are separate from remediation. Use floor-specific access notices for confirmed dates. Other trades remain subject to their own permits and coordination.</p>
 </div>
 <div class="segmented" id="scheduleSegment" role="tablist" aria-label="Schedule view"><button class="active" data-schedule="timeline" type="button" role="tab" aria-selected="true" data-t="timeline">Timeline</button><button data-schedule="milestones" type="button" role="tab" aria-selected="false" data-t="milestones">Milestones</button></div>
-<div id="timelinePanel"><div class="timeline-card"><div class="timeline-scroll"><div class="timeline-grid" id="timelineGrid"></div></div><div class="timeline-legend"><span><b class="legend-dot issued"></b><span data-t="permitissued">Permit issued</span></span><span><b class="legend-dot review"></b><span data-t="permitreview">Permit in review</span></span><span><b class="legend-dot notfiled"></b><span data-t="permitnotfiled">Not filed</span></span><span><i class="legend-today"></i><span data-t="today">Today</span></span><span><b class="legend-dot pilot" style="background:#b58b48"></b><span id="pilotLegendText">Floor 2 pilot · tentative</span></span></div></div></div>
+<div id="timelinePanel"><div class="timeline-card"><div class="timeline-scroll"><div class="timeline-grid" id="timelineGrid"></div></div><div class="timeline-legend"><span><b class="legend-dot issued"></b><span data-t="permitissued">Permit issued</span></span><span><b class="legend-dot review"></b><span data-t="permitreview">Permit in review</span></span><span><b class="legend-dot notfiled"></b><span data-t="permitnotfiled">Not filed</span></span><span><i class="legend-today"></i><span data-t="today">Today</span></span><span><b class="legend-dot pilot" style="background:#b58b48"></b><span id="pilotLegendText">Floor 2 pilot · underway</span></span></div></div></div>
 <div id="milestonePanel"><h2 class="section-heading" data-t="nextmilestones">Next milestones</h2><div class="group-list" id="milestoneList"></div></div>
 <p class="quiet-foot" data-t="schnote">Planning outlook only. Dates may shift after design reviews, permitting and contractor scheduling.</p>
 </section>
@@ -194,13 +195,13 @@ button:active,nav a:active{transform:scale(.96)}
 const select=document.getElementById('residentFloor');
 const heading=document.getElementById('residentFloorHeading');
 if(!select||!heading)return;
-for(let floor=2;floor<=21;floor++){const o=document.createElement('option');o.value=String(floor);select.appendChild(o);}
+for(let floor=2;floor<=21;floor++){if(floor===13)continue;const o=document.createElement('option');o.value=String(floor);select.appendChild(o);}
 const ph=document.createElement('option');ph.value='PH';select.appendChild(ph);
 let saved;try{saved=localStorage.getItem('collinsResidentFloor')}catch(e){}
 if(saved&&Array.from(select.options).some(o=>o.value===saved))select.value=saved;
 const copy={
-en:{kicker:'HALLWAY RESTORATION · RESIDENT INFORMATION',title:'Your floor schedule',intro:'Select a floor for documented status and conditional next steps.',select:'Select floor',floor:'Floor',penthouse:'Penthouse',pilot:'Two-week pilot planned · start not confirmed',other:'Awaiting Floor 2 pilot results · no confirmed start',remediation:'Hallway remediation',drywall:'Drywall reconstruction',finishing:'Finishing and painting',r2:'Floor 2 only: two-week pilot targeting November 9, subject to workfront readiness, Fire Watch and Management authorization.',ro:'No new selective drywall work date is confirmed for this floor. Later groups are conditional on the Floor 2 pilot, clearances, staffing and Fire/AHJ requirements.',d2:'Air MD sampling alone is not written clearance. Reconstruction follows area-specific written release, applicable inspections and safety requirements.',do:'Not scheduled. Future drywall work will be sequenced only after Floor 2 pilot results and required releases.',f2:'Finishing will follow completed and approved drywall work; no final finish date is confirmed.',fo:'Not scheduled for this floor.',n2:'<strong>Resident notice:</strong> Floor 2 carpet removal is tentatively targeted for Thursday, November 12, not the beginning of the week. Management will provide at least 48 hours’ notice of any access window. Contact Management for essential access; emergency egress must remain open.',no:'<strong>Resident notice:</strong> Management will announce any floor-specific start dates and access requirements when confirmed. No automatic start is scheduled for Floors 3–PH.'},
-es:{kicker:'RESTAURACIÓN DE PASILLOS · INFORMACIÓN PARA RESIDENTES',title:'Cronograma de tu piso',intro:'Selecciona un piso para consultar el estado documentado y próximos pasos sujetos a confirmación.',select:'Seleccionar piso',floor:'Piso',penthouse:'Penthouse',pilot:'Piloto de dos semanas previsto · inicio sin confirmar',other:'A la espera del piloto del piso 2 · sin fecha confirmada',remediation:'Remediación de pasillos',drywall:'Reconstrucción de drywall',finishing:'Acabados y pintura',r2:'Solo piso 2: piloto de dos semanas con objetivo de inicio el 9 de noviembre, sujeto a preparación, Fire Watch y autorización de Administración.',ro:'No hay fecha confirmada de nueva demolición selectiva en este piso. Los grupos siguientes dependen del piloto, liberaciones, personal y Bomberos/AHJ.',d2:'El muestreo de Air MD no equivale a liberación escrita. La reconstrucción requiere autorización escrita por área, inspecciones y seguridad.',do:'Sin programar. La secuencia se definirá después de los resultados del piloto y liberaciones necesarias.',f2:'Los acabados siguen al drywall terminado y aprobado; no hay fecha final confirmada.',fo:'Sin programación para este piso.',n2:'<strong>Aviso para residentes:</strong> El retiro de alfombra del piso 2 está previsto tentativamente para el jueves 12 de noviembre, no para el inicio de la semana. Administración confirmará cualquier ventana de acceso con al menos 48 horas. Contacte con Administración para acceso esencial; las salidas de emergencia permanecerán disponibles.',no:'<strong>Aviso para residentes:</strong> Administración comunicará las fechas por piso y requisitos de acceso cuando se confirmen. No hay inicio automático para pisos 3–PH.'}
+en:{kicker:'HALLWAY RESTORATION · RESIDENT INFORMATION',title:'Your floor schedule',intro:'Select a floor for documented status and conditional next steps.',select:'Select floor',floor:'Floor',penthouse:'Penthouse',pilot:'Pilot underway · latest clearance to verify',other:'Floor-specific remediation date unconfirmed',remediation:'Hallway remediation',drywall:'Drywall reconstruction',finishing:'Final flooring',r2:'Floor 2 Side A remediation and November 16 Air MD sampling were reported. The most recent written area clearance and inspection outcome must be verified.',ro:'Planned carpet removal may advance during Air MD reporting windows. A selective drywall remediation start has not been confirmed for this floor.',d2:'Sampling does not equal clearance. Drywall follows written area release and required City framing inspection approval.',do:'Drywall work on this floor is not confirmed; it follows required area-specific releases and inspections.',f2:'The Association’s final flooring selection and order are pending. There is no confirmed installation date.',fo:'The Association’s final flooring selection and order are pending. There is no confirmed installation date for this floor.',n2:'<strong>Resident notice:</strong> Floor 2 pilot work is underway. Ask Management for confirmed access and temporary protection details; do not treat historical target dates as current.',no:'<strong>Resident notice:</strong> The crew may advance planned carpet removal on other floors while Air MD reports are pending. Management will provide confirmed floor-specific access and protection information.'},
+es:{kicker:'RESTAURACIÓN DE PASILLOS · INFORMACIÓN PARA RESIDENTES',title:'Cronograma de tu piso',intro:'Selecciona un piso para consultar el estado documentado y próximos pasos sujetos a confirmación.',select:'Seleccionar piso',floor:'Piso',penthouse:'Penthouse',pilot:'Piloto en curso · verificar clearance reciente',other:'Fecha de remediación por piso sin confirmar',remediation:'Remediación de pasillos',drywall:'Reconstrucción de drywall',finishing:'Piso definitivo',r2:'Se reportaron la remediación del lado A del piso 2 y el muestreo de Air MD del 16 de noviembre. Deben verificarse el clearance escrito más reciente y el resultado de inspección.',ro:'El retiro de alfombra previsto puede avanzar mientras llegan informes de Air MD. No se ha confirmado el comienzo de remediación selectiva de drywall en este piso.',d2:'El muestreo no equivale a liberación. El drywall requiere clearance escrito por área y aprobación de framing de la Ciudad.',do:'El trabajo de drywall en este piso no está confirmado; requiere liberaciones e inspecciones por área.',f2:'La selección y el pedido del piso definitivo por la Asociación están pendientes. No hay fecha de instalación confirmada.',fo:'La selección y el pedido del piso definitivo por la Asociación están pendientes. No hay fecha de instalación confirmada para este piso.',n2:'<strong>Aviso para residentes:</strong> El piloto del piso 2 está en curso. Consulte con Administración los accesos y la protección temporal confirmados; las metas anteriores ya no son fechas vigentes.',no:'<strong>Aviso para residentes:</strong> La cuadrilla puede adelantar el retiro de alfombra previsto en otros pisos mientras espera informes de Air MD. Administración comunicará los accesos y la protección confirmados por piso.'}
 };
 function refresh(){
  const lang=document.documentElement.lang==='es'?'es':'en',t=copy[lang],isPilot=select.value==='2';
@@ -220,8 +221,8 @@ refresh();
 (function(){
 
 const projectDefs=[
-{name:{en:"Hallway · Floor 2 pilot",es:"Pasillos · piloto piso 2"},weeks:2,start:2,statusKey:"Planning",status:{en:"Planned · not started",es:"Previsto · sin iniciar"},rate:{en:"Two-week pilot, November 9 target. Floor 2 only; not a promise of complete clearance or rebuild.",es:"Piloto de dos semanas, inicio objetivo 9 de noviembre. Solo piso 2; no promete clearance ni drywall completo."},permit:"BC2628687 · issued Nov 6",pilot:true},
-{name:{en:"Other floors · hallway work",es:"Otros pisos · trabajos de pasillos"},weeks:null,start:null,statusKey:"Planning",status:{en:"Awaiting Floor 2 results",es:"Pendiente de resultados del piso 2"},rate:{en:"Possible groups of three simultaneous floors only after pilot productivity, Air MD and Fire/AHJ controls. Dates TBD.",es:"Posibles grupos de tres pisos simultáneos solo tras evaluar piloto, Air MD y condiciones de Bomberos/AHJ. Fechas por definir."},permit:"BC2628687 · issued Nov 6",pilot:false},
+{name:{en:"Hallway · Floor 2 pilot",es:"Pasillos · piloto piso 2"},weeks:null,start:null,statusKey:"In Progress",status:{en:"Pilot underway · latest clearance to verify",es:"Piloto en curso · verificar clearance reciente"},rate:{en:"Side A remediation and November 16 sampling reported. Next dates await area-specific written results and framing inspection.",es:"Remediación del lado A y muestreo del 16 reportados. Próximas fechas sujetas a resultados escritos e inspección de framing."},permit:"BC2628687 · issued Nov 6",pilot:false},
+{name:{en:"Other floors · hallway work",es:"Otros pisos · trabajos de pasillos"},weeks:null,start:null,statusKey:"Planning",status:{en:"Carpet removal resequencing · dates TBD",es:"Reordenando retiro de alfombra · fechas por confirmar"},rate:{en:"Planned carpet removal can advance while Air MD reports are pending; floor-specific access and drywall remediation dates require confirmation.",es:"El retiro de alfombra previsto puede avanzar durante la espera de informes de Air MD; accesos y fechas de remediación de drywall por piso requieren confirmación."},permit:"BC2628687 · issued Nov 6",pilot:false},
 {name:{en:"Fire Sprinkler · ELSS",es:"Rociadores · ELSS"},weeks:null,start:null,statusKey:"Permitting",status:{en:"City corrections",es:"Correcciones de la Ciudad"},rate:{en:"FP0826-7612 remains subject to City approval; field rollout cannot be assigned from an expired target.",es:"FP0826-7612 pendiente de aprobación municipal; sin inicio programado confirmado."},permit:"FP0826-7612 · not verified issued",pilot:false},
 {name:{en:"Fire Alarm · ELSS",es:"Alarma de incendios · ELSS"},weeks:null,start:null,statusKey:"Permitting",status:{en:"Application reference received",es:"Referencia de solicitud recibida"},rate:{en:"Sciens provided FP1126-7824; City review, master linkage and permit issuance remain unverified.",es:"Sciens proporcionó FP1126-7824; revisión, vínculo master y emisión sin verificar."},permit:"FP1126-7824 · status unverified",pilot:false},
 {name:{en:"Smoke Enclosure Doors",es:"Puertas de contención de humo"},weeks:null,start:null,statusKey:"Permitting",status:{en:"Coordinated drawings pending",es:"Planos coordinados pendientes"},rate:{en:"Door installation start is not confirmed pending design and permit.",es:"No hay inicio confirmado de instalación; faltan diseño y permiso."},permit:"Permit not confirmed",pilot:false},
@@ -236,7 +237,7 @@ const projectDefs=[
 ];
 let view="gantt";const root=document.getElementById("masterSchedule"),out=document.getElementById("msContent");if(!root||!out)return;
 const safe=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function render(){const pick=v=>typeof v==="string"?v:(v?.[document.documentElement.lang]||v?.en||"");const projects=projectDefs.map(p=>({...p,name:pick(p.name),status:pick(p.status),rate:pick(p.rate)}));const pilotLegend=document.getElementById("pilotLegendText");if(pilotLegend)pilotLegend.textContent=document.documentElement.lang==="es"?"Piloto piso 2 · tentativo":"Floor 2 pilot · tentative";const n=Number(document.getElementById("msWindow").value);root.querySelectorAll("[data-msview]").forEach(b=>{const on=b.dataset.msview===view;b.classList.toggle("on",on);b.setAttribute("aria-selected",String(on))});
+function render(){const pick=v=>typeof v==="string"?v:(v?.[document.documentElement.lang]||v?.en||"");const projects=projectDefs.map(p=>({...p,name:pick(p.name),status:pick(p.status),rate:pick(p.rate)}));const pilotLegend=document.getElementById("pilotLegendText");if(pilotLegend)pilotLegend.textContent=document.documentElement.lang==="es"?"Piloto piso 2 · en curso":"Floor 2 pilot · underway";const n=Number(document.getElementById("msWindow").value);root.querySelectorAll("[data-msview]").forEach(b=>{const on=b.dataset.msview===view;b.classList.toggle("on",on);b.setAttribute("aria-selected",String(on))});
 if(view==="list"){out.innerHTML=projects.map(p=>'<div class="ms-listrow"><div><strong>'+safe(p.name)+'</strong><small>'+safe(p.status)+' · '+safe(p.permit)+'</small><small>'+safe(p.rate)+'</small></div><b>'+(p.weeks?p.weeks+' wk':'TBD')+'</b></div>').join("");return}
 if(view==="kanban"){out.innerHTML='<div class="ms-board">'+["Planning","Permitting","In Progress","Completed"].map(status=>'<div class="ms-column"><h3>'+status+' · '+projects.filter(p=>p.statusKey===status).length+'</h3>'+projects.filter(p=>p.statusKey===status).map(p=>'<div class="ms-card"><strong>'+safe(p.name)+'</strong><small>'+(p.weeks?p.weeks+' weeks':'TBD')+'</small><small>'+safe(p.permit)+'</small></div>').join("")+'</div>').join("")+'</div>';return}
 out.innerHTML='<div class="ms-weeklabels"><span>W1</span><span>W'+Math.ceil(n/4)+'</span><span>W'+Math.ceil(n/2)+'</span><span>W'+Math.ceil(n*3/4)+'</span><span>W'+n+'</span></div>'+projects.map(p=>{const bar=p.start===null?'':('<span class="ms-production" style="left:'+(p.start/n*100)+'%;width:'+(Math.min(p.weeks||0,n-p.start)/n*100)+'%"></span>'+(p.pilot===false?'':'<span class="ms-pilot" style="left:'+(p.start/n*100)+'%;width:'+(100/n)+'%"></span>'));return '<div class="ms-item"><div class="ms-itemhead"><strong>'+safe(p.name)+'</strong><small>'+(p.weeks?p.weeks+' weeks':'TBD')+'</small></div><div class="ms-track">'+bar+'</div><div class="ms-detail">'+safe(p.status)+' · '+safe(p.rate)+'<br>Tentative field start · '+safe(p.permit)+'</div></div>'}).join("");
@@ -246,11 +247,11 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
 </script><script type="application/json" id="residentKBBackup">
 {
   "schemaVersion": 1,
-  "version": "20261118-pilot-and-permit-updates-v14",
-  "source": "November 18, 2026 Project Manager field and City-permitting coordination reports; prior November 6 issued corridor permit remains valid. This is a dated resident-safe snapshot, not a live Google Drive or City portal sync.",
-  "asOf": "2026-11-18",
+  "version": "20261130-corridor-sequence-v16",
+  "source": "November 30 PM field sequencing and flooring-decision update; Floor 2 Side A November 16 sampling remains the last dated test in this snapshot. Floor-specific clearance and flooring-order milestones are unverified.",
+  "asOf": "2026-11-30",
   "isLiveSync": false,
-  "notice": "Resident-safe update as of November 18, 2026. Floor 2 Side A remediation and November 16 Air MD post-remediation testing were reported completed; written clearance and City framing inspection remain pending. Parking and ELSS application reviews are not issued permits. Management provides formal access notices. No live Google Drive or City portal sync.",
+  "notice": "November 30 resident-safe update: planned carpet removal is being resequenced around Air MD reporting windows. No verified final flooring installation date; other projects retain their last documented status. Not a live City or Google Drive sync.",
   "projects": [
     {
       "id": "corridor",
@@ -259,19 +260,19 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
         "es": "Remediación y drywall de pasillos"
       },
       "status": {
-        "en": "Floor 2 Side A remediated and sampled · clearance pending",
-        "es": "Piso 2 lado A remediado y muestreado · clearance pendiente"
+        "en": "Remediation underway · flooring date unconfirmed",
+        "es": "Remediación en curso · fecha de piso por confirmar"
       },
       "summary": {
-        "en": "Permit BC2628687 was issued November 6. During the first week of the Floor 2 pilot, Side A containment, selective drywall removal and remediation were completed. Air MD performed post-remediation testing Monday, November 16. Written clearance is expected Thursday, November 19, but remains pending. Earlier Floor 3 Side A containment was reported nearly complete November 13 without a later completion update. No other floor rollout is confirmed.",
-        "es": "El permiso BC2628687 se emitió el 6 de noviembre. En la primera semana del piloto del piso 2 se completaron el containment, retiro selectivo del drywall y remediación del lado A. Air MD realizó el post-remediation test el lunes 16 de noviembre. Se espera el clearance escrito el jueves 19, aún pendiente. El containment del lado A del piso 3 se reportó casi completo el 13, sin confirmación posterior. No hay expansión confirmada a otros pisos."
+        "en": "Permit BC2628687 was issued November 6. Floor 2 Side A remediation and Air MD sampling were reported complete in the November 18 update. The latest area-specific written clearance and City framing inspection outcomes have not been verified for this update. Planned carpet removal is being advanced in other areas during Air MD reporting windows; exact floors and dates require confirmation. Final flooring selection and ordering are pending, and no installation date is confirmed.",
+        "es": "El permiso BC2628687 se emitió el 6 de noviembre. La actualización del 18 de noviembre reportó la remediación y el muestreo de Air MD del lado A del piso 2. Esta actualización aún no verifica los resultados más recientes del clearance escrito por área ni de la inspección municipal de framing. Se adelanta el retiro de alfombra previsto en otras áreas durante la espera de informes de Air MD; pisos y fechas exactos requieren confirmación. La selección y el pedido del piso definitivo están pendientes y no hay fecha de instalación confirmada."
       },
       "next": {
-        "en": "Review Air MD's area-specific written clearance. Current turnaround is about three business days; possible 24–48-hour service for Side B and later tests is under discussion, not confirmed. If clearance is satisfactory, request the City framing inspection; install drywall only after its approval. Confirm Side B work and resident access separately through Management.",
-        "es": "Revisar el clearance escrito de Air MD por sector. La entrega actual es de unos tres días hábiles; se conversa reducirla a 24–48 horas para el lado B y pruebas posteriores, sin confirmar. Si es satisfactorio, solicitar inspección municipal de framing; instalar drywall solo después de aprobarla. Confirmar por separado el trabajo del lado B y accesos con Administración."
+        "en": "Confirm area-specific Air MD written clearance and City framing inspection results before drywall installation. Coordinate floor-specific carpet removal, access and temporary protection. The Association’s flooring choice and order must be confirmed before an installation date can be established.",
+        "es": "Confirmar el clearance escrito de Air MD por área y los resultados de framing antes de instalar drywall. Coordinar el retiro de alfombra, accesos y protección temporal por piso. Se deben confirmar la selección y el pedido del acabado por la Asociación antes de fijar una fecha de instalación."
       },
       "permit": "BC2628687",
-      "asOf": "2026-11-18"
+      "asOf": "2026-11-30"
     },
     {
       "id": "elevator",
@@ -421,18 +422,19 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
         "es": "Restauración del gimnasio y sauna"
       },
       "status": {
-        "en": "Permit issued · Trade inspections planned Nov 3",
-        "es": "Permiso emitido · Inspecciones previstas 3 nov."
+        "en": "Remediation progressing · inspections passed Nov 17; remaining scope pending",
+        "es": "Remediación en progreso · inspecciones aprobadas 17 nov.; alcance restante pendiente"
       },
       "summary": {
-        "en": "Building permit BC2627814 was issued October 1. Electrical, Mechanical and Plumbing inspections are being coordinated for Tuesday, November 3, 2026; City bookings and passes have not been verified. Gym encapsulation is tentatively planned for Wednesday, November 4, subject to inspection results, approvals and readiness. A custom box for the desiccant is a tentative Friday, November 6 goal; the desiccant machine itself is NOT scheduled. No reopening date is confirmed.",
-        "es": "El permiso BC2627814 fue emitido el 1 de octubre. Se coordinan inspecciones de Electrical, Mechanical y Plumbing para el martes 3 de noviembre de 2026; no se han verificado las citas ni los resultados oficiales de la Ciudad. La encapsulación del gimnasio es tentativa para el miércoles 4, sujeta a inspecciones, autorizaciones y condiciones de obra. El box a medida para el desiccant es un objetivo tentativo para el viernes 6; la instalación de la máquina NO está programada. No hay fecha confirmada de reapertura."
+        "en": "Management reports that Genset's $15,806 gym remediation proposal was approved for payment November 5, Genset visited for a prewire assessment November 10, and $15,806 was deposited to Genset's account November 12. SERVPRO completed wall encapsulation and reportedly passed mechanical, electrical and framing inspections November 17. A $25,312.68 gym insurance check was received but has not yet been deposited. These figures are separate transactions, not a total project cost or confirmation of full insurance recovery.",
+        "es": "Administración informa que el pago de la propuesta de remediación del gimnasio de Genset por $15,806 fue aprobado el 5 de noviembre, Genset visitó el 10 de noviembre para evaluar el precableado y se depositaron $15,806 en la cuenta de Genset el 12 de noviembre. SERVPRO completó la encapsulación de paredes y, según lo informado, pasó las inspecciones mecánica, eléctrica y de framing el 17 de noviembre. Se recibió un cheque del seguro del gimnasio por $25,312.68, aún pendiente de depósito. Estos montos corresponden a transacciones distintas, no al costo total ni a la recuperación completa del seguro."
       },
       "next": {
-        "en": "Verify each Nov 3 City inspection booking and result separately; confirm eligibility and authorization before Nov 4 encapsulation. Do not schedule the desiccant machine or promise reopening.",
-        "es": "Verificar por separado la programación y el resultado municipal de cada inspección del 3 de noviembre; confirmar autorizaciones antes de encapsular el 4. No programar el desiccant ni prometer reapertura."
+        "en": "Angeltronics was scheduled to assess electrical work excluded from Genset's proposal on November 19; completion/results are not yet confirmed. Sciens' gym fire alarm plans await City approval. A meeting with Norman Goldberg, Vic Ruggiero and Genset's John Bryant remains pending to finalize the remaining scope. SERVPRO estimates reopening in approximately 2½ months, conditional on remaining work and coordination; this is not a confirmed reopening date. Verify November 19 assessment and City inspection records.",
+        "es": "Angeltronics tenía programada para el 19 de noviembre una evaluación del trabajo eléctrico excluido de la propuesta de Genset; no se ha confirmado su realización ni resultados. Los planos de alarma contra incendios del gimnasio de Sciens esperan aprobación municipal. Está pendiente una reunión con Norman Goldberg, Vic Ruggiero y John Bryant de Genset para definir el alcance restante. SERVPRO estima una reapertura en aproximadamente 2½ meses, condicionada a los trabajos y coordinación pendientes; no es una fecha confirmada. Verificar la evaluación del 19 y los registros de inspecciones municipales."
       },
-      "permit": "BC2627814"
+      "permit": "BC2627814",
+      "asOf": "2026-11-20"
     },
     {
       "id": "boilers",
@@ -609,12 +611,12 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
     },
     {
       "question": {
-        "en": "When will the Floor 2 hallway pilot begin?",
-        "es": "¿Cuándo comenzará el piloto del piso 2?"
+        "en": "What is the status of the Floor 2 pilot?",
+        "es": "¿Cuál es el estado del piloto del piso 2?"
       },
       "answer": {
-        "en": "The approximately two-week Floor 2 pilot is underway. In the first week, Side A containment, drywall removal and remediation were completed, followed by Air MD testing November 16. Written clearance is expected November 19 but remains pending. No confirmed drywall installation or upper-floor rollout date exists.",
-        "es": "El piloto de aproximadamente dos semanas del piso 2 está en marcha. En la primera semana se completaron containment, retiro de drywall y remediación del lado A, seguidos de la prueba de Air MD el 16 de noviembre. Se espera el clearance escrito el 19, todavía pendiente. No hay fecha confirmada de instalación de drywall ni expansión a pisos superiores."
+        "en": "The pilot is underway. Floor 2 Side A remediation and Air MD sampling on November 16 were reported in the prior update. This November 30 snapshot does not verify the latest written clearance or City framing inspection result. Those area-specific steps precede drywall installation.",
+        "es": "El piloto está en marcha. La actualización anterior reportó remediación del lado A del piso 2 y muestreo de Air MD el 16 de noviembre. Esta actualización del 30 de noviembre aún no verifica el clearance escrito más reciente ni el resultado de la inspección municipal de framing. Esos pasos por área preceden la instalación de drywall."
       }
     },
     {
@@ -733,18 +735,18 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
         "es": "¿En cuántos pisos trabajarán al mismo tiempo después del piloto?"
       },
       "answer": {
-        "en": "The team may consider groups of three simultaneous floors after evaluating actual Floor 2 production, Air MD clearance turnaround, staffing, power, inspections and Fire/AHJ conditions. This is conditional, not three floors per week, and no subsequent floor dates or four-floor approval have been established.",
-        "es": "Después de evaluar los rendimientos reales del piso 2, los tiempos de Air MD, personal, energía, inspecciones y condiciones de Bomberos/AHJ, podrían considerarse grupos de tres pisos simultáneos. Es una posibilidad, no tres pisos por semana, y no hay fechas de pisos siguientes ni aprobación de cuatro pisos."
+        "en": "The team is advancing planned carpet removal in other areas during Air MD reporting windows. This does not confirm new selective drywall remediation starts or a production rate. Work areas and access will be published by floor when confirmed.",
+        "es": "El equipo adelanta el retiro de alfombra previsto en otras áreas mientras espera los informes de Air MD. Esto no confirma nuevos comienzos de remediación selectiva de drywall ni un ritmo de producción. Las áreas y accesos se comunicarán por piso al confirmarse."
       }
     },
     {
       "question": {
-        "en": "When will Floor 2 carpet removal take place?",
-        "es": "¿Cuándo retirarán la alfombra del piso 2?"
+        "en": "When will carpet removal reach my floor?",
+        "es": "¿Cuándo llegará el retiro de alfombra a mi piso?"
       },
       "answer": {
-        "en": "The earlier November 12 target was tentative and is superseded. Carpet removal is now anticipated during November 16–20, 2026, with exact start date and affected areas to be confirmed by Building Management. A visit by Air MD is also anticipated that week. Removal has not been confirmed completed.",
-        "es": "La fecha anterior del 12 de noviembre era tentativa y ha quedado sustituida. Ahora se prevé el retiro de alfombra durante el 16 al 20 de noviembre de 2026, con fecha y áreas por confirmar por Administración. También se prevé una visita de Air MD. No se ha confirmado que el retiro esté completado."
+        "en": "The former November 12 and November 16–20 planning windows have passed. The crew is resequencing planned carpet removal, but this update does not confirm the completion date or the next access window for a particular floor. Building Management will provide floor-specific notice when dates are confirmed.",
+        "es": "Las ventanas tentativas del 12 y del 16 al 20 de noviembre ya pasaron. La cuadrilla está reordenando el retiro de alfombra previsto, pero esta actualización no confirma la fecha de terminación ni la próxima ventana de acceso de un piso en particular. Administración informará cuando confirme las fechas de cada piso."
       }
     },
     {
@@ -753,8 +755,8 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
         "es": "¿Air MD entregó liberación escrita para el piloto del piso 2?"
       },
       "answer": {
-        "en": "Air MD completed post-remediation testing in Side A on Monday, November 16. Written clearance is expected Thursday, November 19, but has not been received. If satisfactory, the team will request the City's framing inspection. Drywall will be installed only after the required inspection approval. Faster 24–48-hour clearance turnaround for future tests is under discussion, not confirmed.",
-        "es": "Air MD realizó la prueba post-remediación del lado A el lunes 16 de noviembre. Se espera el clearance escrito el jueves 19, pero no se ha recibido. Si es satisfactorio, se solicitará la inspección municipal de framing. El drywall se instalará solo después de aprobar la inspección. Se analiza entregar futuras pruebas en 24–48 horas, aún sin confirmar."
+        "en": "Air MD sampled Floor 2 Side A on November 16. This November 30 update does not verify the latest written area-specific clearance result. Sampling alone does not establish clearance; the City framing inspection must be approved before drywall installation.",
+        "es": "Air MD tomó muestras del lado A del piso 2 el 16 de noviembre. Esta actualización del 30 de noviembre aún no verifica el resultado escrito más reciente del clearance por área. El muestreo no equivale a liberación; la inspección municipal de framing debe aprobarse antes de instalar drywall."
       }
     },
     {
@@ -765,6 +767,16 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
       "answer": {
         "en": "Relats is developing dual-stair pressurization with pressure relief and coordinated corridor extraction. The design package is targeted for early December 2026. No construction start or final damper configuration is approved or confirmed.",
         "es": "Relats desarrolla la presurización de ambas escaleras con alivio de presión y extracción coordinada en pasillos. El paquete de diseño se espera para principios de diciembre de 2026. No hay inicio de obra ni configuración final de dampers aprobada o confirmada."
+      }
+    },
+    {
+      "question": {
+        "en": "When will the new hallway flooring be installed?",
+        "es": "¿Cuándo instalarán el piso nuevo de los pasillos?"
+      },
+      "answer": {
+        "en": "No installation date is confirmed. The Association’s final design and material selection and ordering remain pending, and installation must be coordinated with the remaining hallway work. The projected remediation period does not include a confirmed date for final flooring or sprinkler completion.",
+        "es": "No hay fecha de instalación confirmada. La selección final del diseño y material por la Asociación y el pedido siguen pendientes; la instalación también debe coordinarse con los demás trabajos de pasillo. La proyección de remediación no incluye una fecha confirmada para el piso definitivo ni para terminar los rociadores."
       }
     }
   ]
@@ -788,7 +800,7 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
 <script>
 (function(){function init(){
  const tab=document.getElementById('tab-progress'),picture=document.getElementById('modelPicture');
- const frame=document.createElement('iframe');frame.id='reconstructionFrame';frame.title='Reconstrucción interactiva de pasillos · planos Relats';frame.loading='lazy';frame.src='./reconstruction.html?v=20261107-thu-film1';picture.appendChild(frame);
+ const frame=document.createElement('iframe');frame.id='reconstructionFrame';frame.title='Reconstrucción interactiva de pasillos · planos Relats';frame.loading='lazy';frame.src='./reconstruction.html?v=20261130-corridor-sequence-v16';picture.appendChild(frame);
  function currentFloor(){const select=document.getElementById('myFloorNumber');return select?select.value:'19';}
  function floorKey(f){return f==='PH'?'21':Number(f)<=16?'2-15':Number(f)<=21?'16-20':'21';}
  function sync(){const v=document.querySelector('#progressSegment [data-view].active')?.dataset.view;const active=v!=='storm';tab.classList.toggle('has-reconstruction',active);const visible=!tab.hidden&&active;
