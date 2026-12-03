@@ -39,9 +39,9 @@ jobs:
           assert any(x['id']=='corridor-pilot-sidea-posttest-2026-11-18' and 'November 16' in x['message']['en'] for x in notices['notices'])
           latest = notices['notices'][0]
           assert latest['date']==notices['publishedAt']==kb['asOf']==schedule['asOf']
-          assert latest['id']=='corridor-sequence-flooring-2026-11-30'
-          assert 'Air MD' in latest['message']['en'] and 'final flooring' in latest['message']['en']
-          assert notices['version']==kb['version']=='20261130-corridor-sequence-v16'
+          assert latest['id']=='corridor-carpet-field-report-2026-12-02'
+          assert 'SERVPRO' in latest['message']['en'] and 'final flooring' in latest['message']['en']
+          assert notices['version']==kb['version']=='20261202-carpet-field-report-v17'
           assert notices['approvalStatus']=='draft'
           assert any(x['id']=='corridor-containment-sidea-field-2026-11-13' for x in notices['notices'])
           assert any(x['id']=='firewatch-weekend-2026-11-13' and 'November 14' in x['message']['en'] for x in notices['notices'])
@@ -61,6 +61,8 @@ jobs:
           assert 'supersedes' in floor2_carpet['message']['en']
           assert any('flooring' in x['question']['en'].lower() and 'No installation date' in x['answer']['en'] for x in kb['faqs'])
           assert all(x.get('supersededBy')=='2026-11-30' for x in notices['notices'] if x.get('projectId')=='corridor' and x['date']<'2026-11-30')
+          assert schedule['carpetFieldReports']==kb['carpetFieldReports']
+          assert [(x['floor'], x['progress']) for x in schedule['carpetFieldReports']['observations']]==[(6,100),(7,35),(7,100),(8,100)]
           assert not any(x['projectId']=='corridor' and 'not issued' in x['message']['en'].lower() for x in notices['notices'])
           assert 'City permit BC2628687 remains pending' not in html
           assert 'const projectDefs=[' in html and 'residentFloorNotice' in html
