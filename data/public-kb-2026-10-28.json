@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "20261130-corridor-sequence-v16",
-  "source": "November 30 PM field sequencing and flooring-decision update; Floor 2 Side A November 16 sampling remains the last dated test in this snapshot. Floor-specific clearance and flooring-order milestones are unverified.",
-  "asOf": "2026-11-30",
+  "version": "20261202-carpet-field-report-v17",
+  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status.",
+  "asOf": "2026-12-02",
   "isLiveSync": false,
-  "notice": "November 30 resident-safe update: planned carpet removal is being resequenced around Air MD reporting windows. No verified final flooring installation date; other projects retain their last documented status. Not a live City or Google Drive sync.",
+  "notice": "December 2 field-report update. Floor-specific carpet removal and treatment are documented on Floors 6–8. Not a live City or Google Drive sync.",
   "projects": [
     {
       "id": "corridor",
@@ -13,19 +13,19 @@
         "es": "Remediación y drywall de pasillos"
       },
       "status": {
-        "en": "Remediation underway · flooring date unconfirmed",
-        "es": "Remediación en curso · fecha de piso por confirmar"
+        "en": "Carpet removal & treatment reported complete on Floors 6–8; hallway work ongoing",
+        "es": "Retiro y tratamiento reportados completos en pisos 6–8; trabajos de pasillos en curso"
       },
       "summary": {
-        "en": "Permit BC2628687 was issued November 6. Floor 2 Side A remediation and Air MD sampling were reported complete in the November 18 update. The latest area-specific written clearance and City framing inspection outcomes have not been verified for this update. Planned carpet removal is being advanced in other areas during Air MD reporting windows; exact floors and dates require confirmation. Final flooring selection and ordering are pending, and no installation date is confirmed.",
-        "es": "El permiso BC2628687 se emitió el 6 de noviembre. La actualización del 18 de noviembre reportó la remediación y el muestreo de Air MD del lado A del piso 2. Esta actualización aún no verifica los resultados más recientes del clearance escrito por área ni de la inspección municipal de framing. Se adelanta el retiro de alfombra previsto en otras áreas durante la espera de informes de Air MD; pisos y fechas exactos requieren confirmación. La selección y el pedido del piso definitivo están pendientes y no hay fecha de instalación confirmada."
+        "en": "Permit BC2628687 was issued November 6. Floor 2 Side A remediation and Air MD sampling were reported complete in the November 18 update. The latest area-specific written clearance and City framing inspection outcomes have not been verified for this update. Planned carpet removal is being advanced in other areas during Air MD reporting windows; exact floors and dates require confirmation. Final flooring selection and ordering are pending, and no installation date is confirmed. SERVPRO daily field reports dated December 1 and 2, 2026 (project 26-0698 MLD) report carpet and padding removal, tack strip and nail removal, debris collection, antimicrobial cleaning and encapsulation of affected subfloor areas as 100% complete on Floors 6, 7 and 8. Floor 6 was reported complete December 1; Floor 7 advanced from 35% on December 1 to 100% on December 2; Floor 8 was reported complete December 2. This is completion of the reported scope only, not environmental clearance, drywall completion or final flooring installation.",
+        "es": "El permiso BC2628687 se emitió el 6 de noviembre. La actualización del 18 de noviembre reportó la remediación y el muestreo de Air MD del lado A del piso 2. Esta actualización aún no verifica los resultados más recientes del clearance escrito por área ni de la inspección municipal de framing. Se adelanta el retiro de alfombra previsto en otras áreas durante la espera de informes de Air MD; pisos y fechas exactos requieren confirmación. La selección y el pedido del piso definitivo están pendientes y no hay fecha de instalación confirmada. Los reportes diarios de SERVPRO del 1 y 2 de diciembre de 2026 (proyecto 26-0698 MLD) reportan al 100% el retiro de alfombra, padding, tack strips y clavos, retiro de escombros, limpieza antimicrobiana y encapsulación de áreas afectadas del subfloor en los pisos 6, 7 y 8. El piso 6 se reportó completo el 1 de diciembre; el piso 7 pasó del 35% el 1 de diciembre al 100% el 2 de diciembre; el piso 8 se reportó completo el 2 de diciembre. El porcentaje corresponde únicamente al alcance reportado, no al clearance ambiental, drywall o instalación del piso definitivo."
       },
       "next": {
         "en": "Confirm area-specific Air MD written clearance and City framing inspection results before drywall installation. Coordinate floor-specific carpet removal, access and temporary protection. The Association’s flooring choice and order must be confirmed before an installation date can be established.",
         "es": "Confirmar el clearance escrito de Air MD por área y los resultados de framing antes de instalar drywall. Coordinar el retiro de alfombra, accesos y protección temporal por piso. Se deben confirmar la selección y el pedido del acabado por la Asociación antes de fijar una fecha de instalación."
       },
       "permit": "BC2628687",
-      "asOf": "2026-11-30"
+      "asOf": "2026-12-02"
     },
     {
       "id": "elevator",
@@ -532,5 +532,37 @@
         "es": "No hay fecha de instalación confirmada. La selección final del diseño y material por la Asociación y el pedido siguen pendientes; la instalación también debe coordinarse con los demás trabajos de pasillo. La proyección de remediación no incluye una fecha confirmada para el piso definitivo ni para terminar los rociadores."
       }
     }
-  ]
+  ],
+  "carpetFieldReports": {
+    "project": "26-0698 MLD",
+    "asOf": "2026-12-02",
+    "scope": "Carpet removal and subfloor treatment",
+    "clearanceVerified": false,
+    "observations": [
+      {
+        "date": "2026-12-01",
+        "floor": 6,
+        "progress": 100,
+        "photos": 8
+      },
+      {
+        "date": "2026-12-01",
+        "floor": 7,
+        "progress": 35,
+        "photos": 5
+      },
+      {
+        "date": "2026-12-02",
+        "floor": 7,
+        "progress": 100,
+        "photos": 10
+      },
+      {
+        "date": "2026-12-02",
+        "floor": 8,
+        "progress": 100,
+        "photos": 10
+      }
+    ]
+  }
 }

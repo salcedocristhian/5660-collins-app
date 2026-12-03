@@ -1,15 +1,34 @@
 {
   "schemaVersion": 1,
-  "version": "20261130-corridor-sequence-v16",
-  "publishedAt": "2026-11-30",
+  "version": "20261202-carpet-field-report-v17",
+  "publishedAt": "2026-12-02",
   "approvalStatus": "draft",
-  "approvalNote": "November 30 PM field sequencing update. Floor-specific carpet removal, Air MD written clearance and flooring order dates require separate confirmation. Management review status retained; no push notification sent.",
+  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review.",
   "property": {
     "name": "5660 Collins Avenue",
     "location": "Miami Beach, Florida",
     "managementEmail": "Manager@5660condo.com"
   },
   "notices": [
+    {
+      "id": "corridor-carpet-field-report-2026-12-02",
+      "date": "2026-12-02",
+      "category": "construction",
+      "priority": "important",
+      "projectId": "corridor",
+      "title": {
+        "en": "Carpet removal & subfloor treatment · Floors 6–8",
+        "es": "Retiro de alfombra y tratamiento del subfloor · Pisos 6–8"
+      },
+      "message": {
+        "en": "SERVPRO daily field reports dated December 1 and 2, 2026 (project 26-0698 MLD) report carpet and padding removal, tack strip and nail removal, debris collection, antimicrobial cleaning and encapsulation of affected subfloor areas as 100% complete on Floors 6, 7 and 8. Floor 6 was reported complete December 1; Floor 7 advanced from 35% on December 1 to 100% on December 2; Floor 8 was reported complete December 2. This is completion of the reported scope only, not environmental clearance, drywall completion or final flooring installation.",
+        "es": "Los reportes diarios de SERVPRO del 1 y 2 de diciembre de 2026 (proyecto 26-0698 MLD) reportan al 100% el retiro de alfombra, padding, tack strips y clavos, retiro de escombros, limpieza antimicrobiana y encapsulación de áreas afectadas del subfloor en los pisos 6, 7 y 8. El piso 6 se reportó completo el 1 de diciembre; el piso 7 pasó del 35% el 1 de diciembre al 100% el 2 de diciembre; el piso 8 se reportó completo el 2 de diciembre. El porcentaje corresponde únicamente al alcance reportado, no al clearance ambiental, drywall o instalación del piso definitivo."
+      },
+      "residentAction": {
+        "en": "Follow Building Management access instructions; written environmental clearance and final flooring dates are not confirmed.",
+        "es": "Siga las instrucciones de acceso de Administración; no se confirma clearance ambiental escrito ni fecha de instalación del piso definitivo."
+      }
+    },
     {
       "id": "corridor-sequence-flooring-2026-11-30",
       "date": "2026-11-30",
