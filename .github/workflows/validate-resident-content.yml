@@ -68,6 +68,14 @@ jobs:
           assert 'const projectDefs=[' in html and 'residentFloorNotice' in html
           assert 'collins-language-changed' in html and 'collins-language-changed' in js
           assert notices['version'] in html and notices['version'] in Path('sw.js').read_text()
+          assert "id==='corridor'?carpetGalleryMarkup()" in js
+          assert 'openCarpetGallery' in js
+          photo_dir = Path('assets/carpet-20261202')
+          for observation in schedule['carpetFieldReports']['observations']:
+              for i in range(1, observation['photos']+1):
+                  photo = photo_dir / f"{observation['date']}-floor-{observation['floor']}-{i:02}.jpg"
+                  assert photo.is_file() and photo.read_bytes().startswith(b'\xff\xd8')
+          assert len(list(photo_dir.glob('*.jpg')))==33
           viewer = Path('reconstruction.html').read_text(encoding='utf-8')
           assert 'id="hide-drawings-controls"' in viewer
           assert '#bpBtn,.pviews [data-pv="p"],#stStatus [data-sheet],#bp{display:none!important}' in viewer
