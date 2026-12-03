@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-30",
-  "source": "November 30 PM field update on corridor sequencing and flooring decision. Floor 2 Side A sampling November 16 remains the last dated test documented here. This is a dated planning snapshot, not a verified calendar.",
+  "asOf": "2026-12-02",
+  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar.",
   "isVerifiedCalendar": false,
   "timeline": [
     {
@@ -251,6 +251,34 @@
       "status": "tentative"
     },
     {
+      "date": "2026-12-01",
+      "month": "DEC",
+      "day": "01",
+      "title": {
+        "en": "SERVPRO · Floors 6 and 7 field progress",
+        "es": "SERVPRO · avance pisos 6 y 7"
+      },
+      "detail": {
+        "en": "Floor 6: 100%; Floor 7: 35% of carpet removal and subfloor treatment.",
+        "es": "Piso 6: 100%; piso 7: 35% de retiro de alfombra y tratamiento del subfloor."
+      },
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-02",
+      "month": "DEC",
+      "day": "02",
+      "title": {
+        "en": "SERVPRO · Floors 7 and 8 field progress",
+        "es": "SERVPRO · avance pisos 7 y 8"
+      },
+      "detail": {
+        "en": "Floors 7 and 8 reported 100% of the stated removal and treatment scope; clearance and final flooring are separate.",
+        "es": "Pisos 7 y 8 reportados al 100% del retiro y tratamiento; clearance y piso definitivo son independientes."
+      },
+      "status": "verified"
+    },
+    {
       "date": "2026-12-03",
       "month": "DEC",
       "day": "03",
@@ -306,7 +334,39 @@
     }
   ],
   "scheduleNotice": {
-    "en": "Remediation and final flooring follow different timelines. Planned carpet removal is being advanced in other areas during Air MD reporting windows; floor-specific access and protection require confirmation. The team discussed an approximately 17-week remediation plan, but this is a planning projection, not a final flooring or sprinkler completion date. Flooring selection and ordering remain pending.",
-    "es": "La remediación y el piso definitivo tienen cronogramas distintos. Se adelanta el retiro de alfombra previsto en otras áreas durante la espera de informes de Air MD; se deben confirmar acceso y protección por piso. El equipo habló de un plan de remediación de unas 17 semanas, una proyección que no es fecha de fin del piso definitivo ni de los rociadores. La selección y el pedido del piso siguen pendientes."
+    "en": "Remediation and final flooring follow different timelines. Planned carpet removal is being advanced in other areas during Air MD reporting windows; floor-specific access and protection require confirmation. The team discussed an approximately 17-week remediation plan, but this is a planning projection, not a final flooring or sprinkler completion date. Flooring selection and ordering remain pending. SERVPRO daily field reports dated December 1 and 2, 2026 (project 26-0698 MLD) report carpet and padding removal, tack strip and nail removal, debris collection, antimicrobial cleaning and encapsulation of affected subfloor areas as 100% complete on Floors 6, 7 and 8. Floor 6 was reported complete December 1; Floor 7 advanced from 35% on December 1 to 100% on December 2; Floor 8 was reported complete December 2. This is completion of the reported scope only, not environmental clearance, drywall completion or final flooring installation.",
+    "es": "La remediación y el piso definitivo tienen cronogramas distintos. Se adelanta el retiro de alfombra previsto en otras áreas durante la espera de informes de Air MD; se deben confirmar acceso y protección por piso. El equipo habló de un plan de remediación de unas 17 semanas, una proyección que no es fecha de fin del piso definitivo ni de los rociadores. La selección y el pedido del piso siguen pendientes. Los reportes diarios de SERVPRO del 1 y 2 de diciembre de 2026 (proyecto 26-0698 MLD) reportan al 100% el retiro de alfombra, padding, tack strips y clavos, retiro de escombros, limpieza antimicrobiana y encapsulación de áreas afectadas del subfloor en los pisos 6, 7 y 8. El piso 6 se reportó completo el 1 de diciembre; el piso 7 pasó del 35% el 1 de diciembre al 100% el 2 de diciembre; el piso 8 se reportó completo el 2 de diciembre. El porcentaje corresponde únicamente al alcance reportado, no al clearance ambiental, drywall o instalación del piso definitivo."
+  },
+  "carpetFieldReports": {
+    "project": "26-0698 MLD",
+    "asOf": "2026-12-02",
+    "scope": "Carpet removal and subfloor treatment",
+    "clearanceVerified": false,
+    "observations": [
+      {
+        "date": "2026-12-01",
+        "floor": 6,
+        "progress": 100,
+        "photos": 8
+      },
+      {
+        "date": "2026-12-01",
+        "floor": 7,
+        "progress": 35,
+        "photos": 5
+      },
+      {
+        "date": "2026-12-02",
+        "floor": 7,
+        "progress": 100,
+        "photos": 10
+      },
+      {
+        "date": "2026-12-02",
+        "floor": 8,
+        "progress": 100,
+        "photos": 10
+      }
+    ]
   }
 }
