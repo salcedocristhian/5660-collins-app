@@ -8,7 +8,7 @@
 <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon-192.png">
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <link rel="stylesheet" href="./assets/resident-ios.css?v=20261029-android-reference17">
-<script src="./assets/resident-ios.js?v=20261130-corridor-sequence-v16" defer></script>
+<script src="./assets/resident-ios.js?v=20261202-carpet-field-report-v17" defer></script>
 <title>5660 Collins · Resident Progress</title>
 <style>
 #tab-schedule #scheduleSegment,#tab-schedule #timelinePanel,#tab-schedule #milestonePanel,#tab-schedule>.quiet-foot{display:none!important}
@@ -208,6 +208,7 @@ function refresh(){
  heading.textContent=select.value==='PH'?t.penthouse:t.floor+' '+select.value;
  for(const [id,value] of Object.entries({residentFloorKicker:t.kicker,residentFloorTitle:t.title,residentFloorIntro:t.intro,residentFloorSelectLabel:t.select,residentFloorStatus:isPilot?t.pilot:t.other,residentRemediationLabel:t.remediation,residentRemediationText:isPilot?t.r2:t.ro,residentDrywallLabel:t.drywall,residentDrywallText:isPilot?t.d2:t.do,residentFinishLabel:t.finishing,residentFinishText:isPilot?t.f2:t.fo})){const el=document.getElementById(id);if(el)el.textContent=value;}
  const note=document.getElementById('residentFloorNotice');if(note)note.innerHTML=isPilot?t.n2:t.no;
+ if(['6','7','8'].includes(select.value)){const day=select.value==='6'?'1':'2';const stat=document.getElementById('residentFloorStatus'),rem=document.getElementById('residentRemediationText');if(stat)stat.textContent=lang==='es'?'Retiro de alfombra y tratamiento · 100% reportado':'Carpet removal & treatment · 100% reported';if(rem)rem.textContent=lang==='es'?`SERVPRO reportó el alcance completo el ${day} de diciembre. Clearance ambiental y reconstrucción no confirmados.`:`SERVPRO reported this scope complete December ${day}. Environmental clearance and reconstruction are not confirmed.`;}
  for(const opt of select.options)opt.textContent=opt.value==='PH'?t.penthouse:t.floor+' '+opt.value;
  try{localStorage.setItem('collinsResidentFloor',select.value)}catch(e){}
 }
@@ -222,7 +223,7 @@ refresh();
 
 const projectDefs=[
 {name:{en:"Hallway · Floor 2 pilot",es:"Pasillos · piloto piso 2"},weeks:null,start:null,statusKey:"In Progress",status:{en:"Pilot underway · latest clearance to verify",es:"Piloto en curso · verificar clearance reciente"},rate:{en:"Side A remediation and November 16 sampling reported. Next dates await area-specific written results and framing inspection.",es:"Remediación del lado A y muestreo del 16 reportados. Próximas fechas sujetas a resultados escritos e inspección de framing."},permit:"BC2628687 · issued Nov 6",pilot:false},
-{name:{en:"Other floors · hallway work",es:"Otros pisos · trabajos de pasillos"},weeks:null,start:null,statusKey:"Planning",status:{en:"Carpet removal resequencing · dates TBD",es:"Reordenando retiro de alfombra · fechas por confirmar"},rate:{en:"Planned carpet removal can advance while Air MD reports are pending; floor-specific access and drywall remediation dates require confirmation.",es:"El retiro de alfombra previsto puede avanzar durante la espera de informes de Air MD; accesos y fechas de remediación de drywall por piso requieren confirmación."},permit:"BC2628687 · issued Nov 6",pilot:false},
+{name:{en:"Other floors · hallway work",es:"Otros pisos · trabajos de pasillos"},weeks:null,start:null,statusKey:"In Progress",status:{en:"Floors 6–8 · reported removal/treatment complete",es:"Pisos 6–8 · retiro/tratamiento reportado completo"},rate:{en:"SERVPRO December 1–2 reports: Floors 6, 7 and 8 complete for carpet removal and subfloor treatment only; clearance and other dates unconfirmed.",es:"Reportes SERVPRO 1–2 dic.: pisos 6, 7 y 8 completos únicamente en retiro de alfombra y tratamiento del subfloor; clearance y otras fechas por confirmar."},permit:"BC2628687 · issued Nov 6",pilot:false},
 {name:{en:"Fire Sprinkler · ELSS",es:"Rociadores · ELSS"},weeks:null,start:null,statusKey:"Permitting",status:{en:"City corrections",es:"Correcciones de la Ciudad"},rate:{en:"FP0826-7612 remains subject to City approval; field rollout cannot be assigned from an expired target.",es:"FP0826-7612 pendiente de aprobación municipal; sin inicio programado confirmado."},permit:"FP0826-7612 · not verified issued",pilot:false},
 {name:{en:"Fire Alarm · ELSS",es:"Alarma de incendios · ELSS"},weeks:null,start:null,statusKey:"Permitting",status:{en:"Application reference received",es:"Referencia de solicitud recibida"},rate:{en:"Sciens provided FP1126-7824; City review, master linkage and permit issuance remain unverified.",es:"Sciens proporcionó FP1126-7824; revisión, vínculo master y emisión sin verificar."},permit:"FP1126-7824 · status unverified",pilot:false},
 {name:{en:"Smoke Enclosure Doors",es:"Puertas de contención de humo"},weeks:null,start:null,statusKey:"Permitting",status:{en:"Coordinated drawings pending",es:"Planos coordinados pendientes"},rate:{en:"Door installation start is not confirmed pending design and permit.",es:"No hay inicio confirmado de instalación; faltan diseño y permiso."},permit:"Permit not confirmed",pilot:false},
@@ -247,11 +248,11 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
 </script><script type="application/json" id="residentKBBackup">
 {
   "schemaVersion": 1,
-  "version": "20261130-corridor-sequence-v16",
-  "source": "November 30 PM field sequencing and flooring-decision update; Floor 2 Side A November 16 sampling remains the last dated test in this snapshot. Floor-specific clearance and flooring-order milestones are unverified.",
-  "asOf": "2026-11-30",
+  "version": "20261202-carpet-field-report-v17",
+  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status.",
+  "asOf": "2026-12-02",
   "isLiveSync": false,
-  "notice": "November 30 resident-safe update: planned carpet removal is being resequenced around Air MD reporting windows. No verified final flooring installation date; other projects retain their last documented status. Not a live City or Google Drive sync.",
+  "notice": "December 2 field-report update. Floor-specific carpet removal and treatment are documented on Floors 6–8. Not a live City or Google Drive sync.",
   "projects": [
     {
       "id": "corridor",
@@ -260,19 +261,19 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
         "es": "Remediación y drywall de pasillos"
       },
       "status": {
-        "en": "Remediation underway · flooring date unconfirmed",
-        "es": "Remediación en curso · fecha de piso por confirmar"
+        "en": "Carpet removal & treatment reported complete on Floors 6–8; hallway work ongoing",
+        "es": "Retiro y tratamiento reportados completos en pisos 6–8; trabajos de pasillos en curso"
       },
       "summary": {
-        "en": "Permit BC2628687 was issued November 6. Floor 2 Side A remediation and Air MD sampling were reported complete in the November 18 update. The latest area-specific written clearance and City framing inspection outcomes have not been verified for this update. Planned carpet removal is being advanced in other areas during Air MD reporting windows; exact floors and dates require confirmation. Final flooring selection and ordering are pending, and no installation date is confirmed.",
-        "es": "El permiso BC2628687 se emitió el 6 de noviembre. La actualización del 18 de noviembre reportó la remediación y el muestreo de Air MD del lado A del piso 2. Esta actualización aún no verifica los resultados más recientes del clearance escrito por área ni de la inspección municipal de framing. Se adelanta el retiro de alfombra previsto en otras áreas durante la espera de informes de Air MD; pisos y fechas exactos requieren confirmación. La selección y el pedido del piso definitivo están pendientes y no hay fecha de instalación confirmada."
+        "en": "Permit BC2628687 was issued November 6. Floor 2 Side A remediation and Air MD sampling were reported complete in the November 18 update. The latest area-specific written clearance and City framing inspection outcomes have not been verified for this update. Planned carpet removal is being advanced in other areas during Air MD reporting windows; exact floors and dates require confirmation. Final flooring selection and ordering are pending, and no installation date is confirmed. SERVPRO daily field reports dated December 1 and 2, 2026 (project 26-0698 MLD) report carpet and padding removal, tack strip and nail removal, debris collection, antimicrobial cleaning and encapsulation of affected subfloor areas as 100% complete on Floors 6, 7 and 8. Floor 6 was reported complete December 1; Floor 7 advanced from 35% on December 1 to 100% on December 2; Floor 8 was reported complete December 2. This is completion of the reported scope only, not environmental clearance, drywall completion or final flooring installation.",
+        "es": "El permiso BC2628687 se emitió el 6 de noviembre. La actualización del 18 de noviembre reportó la remediación y el muestreo de Air MD del lado A del piso 2. Esta actualización aún no verifica los resultados más recientes del clearance escrito por área ni de la inspección municipal de framing. Se adelanta el retiro de alfombra previsto en otras áreas durante la espera de informes de Air MD; pisos y fechas exactos requieren confirmación. La selección y el pedido del piso definitivo están pendientes y no hay fecha de instalación confirmada. Los reportes diarios de SERVPRO del 1 y 2 de diciembre de 2026 (proyecto 26-0698 MLD) reportan al 100% el retiro de alfombra, padding, tack strips y clavos, retiro de escombros, limpieza antimicrobiana y encapsulación de áreas afectadas del subfloor en los pisos 6, 7 y 8. El piso 6 se reportó completo el 1 de diciembre; el piso 7 pasó del 35% el 1 de diciembre al 100% el 2 de diciembre; el piso 8 se reportó completo el 2 de diciembre. El porcentaje corresponde únicamente al alcance reportado, no al clearance ambiental, drywall o instalación del piso definitivo."
       },
       "next": {
         "en": "Confirm area-specific Air MD written clearance and City framing inspection results before drywall installation. Coordinate floor-specific carpet removal, access and temporary protection. The Association’s flooring choice and order must be confirmed before an installation date can be established.",
         "es": "Confirmar el clearance escrito de Air MD por área y los resultados de framing antes de instalar drywall. Coordinar el retiro de alfombra, accesos y protección temporal por piso. Se deben confirmar la selección y el pedido del acabado por la Asociación antes de fijar una fecha de instalación."
       },
       "permit": "BC2628687",
-      "asOf": "2026-11-30"
+      "asOf": "2026-12-02"
     },
     {
       "id": "elevator",
@@ -779,7 +780,39 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
         "es": "No hay fecha de instalación confirmada. La selección final del diseño y material por la Asociación y el pedido siguen pendientes; la instalación también debe coordinarse con los demás trabajos de pasillo. La proyección de remediación no incluye una fecha confirmada para el piso definitivo ni para terminar los rociadores."
       }
     }
-  ]
+  ],
+  "carpetFieldReports": {
+    "project": "26-0698 MLD",
+    "asOf": "2026-12-02",
+    "scope": "Carpet removal and subfloor treatment",
+    "clearanceVerified": false,
+    "observations": [
+      {
+        "date": "2026-12-01",
+        "floor": 6,
+        "progress": 100,
+        "photos": 8
+      },
+      {
+        "date": "2026-12-01",
+        "floor": 7,
+        "progress": 35,
+        "photos": 5
+      },
+      {
+        "date": "2026-12-02",
+        "floor": 7,
+        "progress": 100,
+        "photos": 10
+      },
+      {
+        "date": "2026-12-02",
+        "floor": 8,
+        "progress": 100,
+        "photos": 10
+      }
+    ]
+  }
 }
 </script>
 <script>(function(){function init(){const s=document.getElementById('myFloorNumber'),title=document.getElementById('myFloorTitle'),intro=document.getElementById('myFloorIntro');if(!s)return;let initial='19';try{const saved=localStorage.getItem('collins-my-floor');if(saved&&Array.from(s.options).some(o=>o.value===saved))initial=saved}catch(e){}s.value=initial;function update(){const f=s.value,label=f==='PH'?'Penthouse':'Floor '+f;if(title)title.textContent=label;if(intro)intro.textContent=label+' · Corridor and life-safety updates';try{localStorage.setItem('collins-my-floor',f)}catch(e){}const r=document.getElementById('residentFloor');if(r&&Array.from(r.options).some(o=>o.value===f)){r.value=f;r.dispatchEvent(new Event('change',{bubbles:true}))}}s.addEventListener('change',update);update()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();</script><script>(function(){function setup(){const dock=document.getElementById('sequenceMiniDock'),consoleEl=document.querySelector('#tab-progress .floor-play-console'),floor=document.getElementById('myFloorNumber');if(!dock||!consoleEl)return;const map=[['miniBack','sequenceBack'],['miniPlay','sequencePlay'],['miniForward','sequenceForward']];map.forEach(([id,target])=>{document.getElementById(id)?.addEventListener('click',()=>document.getElementById(target)?.click())});function refresh(){const tab=document.getElementById('tab-progress');const visible=tab&&getComputedStyle(tab).display!=='none';const rect=consoleEl.getBoundingClientRect();dock.classList.toggle('visible',!!visible&&rect.bottom<80);const name=floor?.selectedOptions?.[0]?.textContent||'My Floor';document.getElementById('miniFloorLabel').textContent=name}floor?.addEventListener('change',refresh);window.addEventListener('scroll',refresh,{passive:true});document.querySelectorAll('[data-tab],[data-view]').forEach(x=>x.addEventListener('click',()=>requestAnimationFrame(refresh)));refresh()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);else setup()})();</script><script>/* Keep the resident floor overview immediately below the architectural plan. */(function(){function align(){var card=document.querySelector('#tab-progress .sequence-card'),overview=document.getElementById('myFloorInfo');if(card&&overview&&overview.parentNode){overview.insertAdjacentElement('afterend',card)}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',align);else align()})();</script><script id="planPlaybackWiring">(function(){function init(){var pairs=[['planBack','sequenceBack'],['planPlay','sequencePlay'],['planForward','sequenceForward']];pairs.forEach(function(p){var a=document.getElementById(p[0]),b=document.getElementById(p[1]);if(a&&b)a.addEventListener('click',function(){b.click()})});var range=document.getElementById('sequenceRange'),label=document.getElementById('planWeek'),play=document.getElementById('planPlay'),original=document.getElementById('sequencePlay');function update(){if(range&&label)label.textContent=range.value+' / '+range.max;if(original&&play){var paused=(original.getAttribute('aria-label')||'').toLowerCase().includes('pause');play.textContent=paused?'Ⅱ':'▶';play.setAttribute('aria-label',paused?'Pause construction sequence':'Play construction sequence')}}if(range){range.addEventListener('input',update);new MutationObserver(update).observe(range,{attributes:true,attributeFilter:['value']})}if(original)new MutationObserver(update).observe(original,{attributes:true,attributeFilter:['aria-label']});document.addEventListener('click',function(){requestAnimationFrame(update)});update()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init()})();</script><style>
@@ -800,7 +833,7 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
 <script>
 (function(){function init(){
  const tab=document.getElementById('tab-progress'),picture=document.getElementById('modelPicture');
- const frame=document.createElement('iframe');frame.id='reconstructionFrame';frame.title='Reconstrucción interactiva de pasillos · planos Relats';frame.loading='lazy';frame.src='./reconstruction.html?v=20261130-corridor-sequence-v16';picture.appendChild(frame);
+ const frame=document.createElement('iframe');frame.id='reconstructionFrame';frame.title='Reconstrucción interactiva de pasillos · planos Relats';frame.loading='lazy';frame.src='./reconstruction.html?v=20261202-carpet-field-report-v17';picture.appendChild(frame);
  function currentFloor(){const select=document.getElementById('myFloorNumber');return select?select.value:'19';}
  function floorKey(f){return f==='PH'?'21':Number(f)<=16?'2-15':Number(f)<=21?'16-20':'21';}
  function sync(){const v=document.querySelector('#progressSegment [data-view].active')?.dataset.view;const active=v!=='storm';tab.classList.toggle('has-reconstruction',active);const visible=!tab.hidden&&active;
