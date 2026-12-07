@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "20261207-class-v-package-v21",
+  "version": "20261207-project-update-tracking-v22",
   "publishedAt": "2026-12-07",
   "approvalStatus": "draft",
-  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review. December 7 gym update based on MTD's reported electrical preparation and GENSET coordination; no installation date or reopening confirmed. December 7 Coastal sampling visit reported by MTD; collection completion, laboratory submission and report delivery are pending confirmation. MTD reports SERVPRO hallway mold remediation temporarily paused pending Coastal’s written protocol; restart and revised schedule not yet confirmed. Class V package information is based on six PDFs dated December 4; signature, submission and permit issuance pending. No discharge authorization implied.",
+  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review. December 7 gym update based on MTD's reported electrical preparation and GENSET coordination; no installation date or reopening confirmed. December 7 Coastal sampling visit reported by MTD; collection completion, laboratory submission and report delivery are pending confirmation. MTD reports SERVPRO hallway mold remediation temporarily paused pending Coastal’s written protocol; restart and revised schedule not yet confirmed. Class V package information is based on six PDFs dated December 4; signature, submission and permit issuance pending. No discharge authorization implied. Project tracking shows dated posts by project, including related scopes; undated projects are not assigned artificial publication dates.",
   "property": {
     "name": "5660 Collins Avenue",
     "location": "Miami Beach, Florida",
@@ -180,7 +180,11 @@
       "residentAction": {
         "en": "No resident action is required while the project team coordinates City reviews.",
         "es": "No se requiere acción de residentes mientras el equipo coordina las revisiones municipales."
-      }
+      },
+      "relatedProjectIds": [
+        "sprinkler",
+        "guardrails"
+      ]
     },
     {
       "id": "corridor-containment-sidea-field-2026-11-13",

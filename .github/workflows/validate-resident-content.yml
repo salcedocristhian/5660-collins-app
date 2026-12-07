@@ -53,6 +53,14 @@ jobs:
           assert sum(x['kind']=='reference' for x in classv['classV']['docs'])==1
           assert 'not authorized' in classv['summary']['en']
           assert 'classVMarkup' in js and 'checkClassVDocuments' in js
+          # Project dates derive from actual notice records; shared and legacy IDs are mapped.
+          assert 'function projectUpdates(id)' in js and 'projectHistoryMarkup(p)' in js
+          assert "parking:'lighting',floor2access:'corridor',stairs:'pressurization'" in js
+          shared = next(x for x in notices['notices'] if x['id']=='elss-and-handrail-submittal-update-2026-11-18')
+          assert set(shared['relatedProjectIds'])=={'sprinkler','guardrails'}
+          notice_backup = re.search(r'<script type="application/json" id="residentNoticesBackup">(.*?)</script>',html,re.S)
+          assert notice_backup and json.loads(notice_backup.group(1))==notices
+          assert 'No dated post' in js and 'Last posted: ' in js
           assert notices['approvalStatus']=='draft'
           assert any(x['id']=='corridor-containment-sidea-field-2026-11-13' for x in notices['notices'])
           assert any(x['id']=='firewatch-weekend-2026-11-13' and 'November 14' in x['message']['en'] for x in notices['notices'])
