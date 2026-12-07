@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "20261207-coastal-protocol-hold-v20",
-  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status. December 7 MTD gym fire alarm coordination update. December 7 MTD update on Coastal environmental sampling. December 7 MTD update confirming temporary hallway remediation pause.",
+  "version": "20261207-class-v-package-v21",
+  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status. December 7 MTD gym fire alarm coordination update. December 7 MTD update on Coastal environmental sampling. December 7 MTD update confirming temporary hallway remediation pause. December 4 Class V package supplied by MTD on December 7.",
   "asOf": "2026-12-07",
   "isLiveSync": false,
-  "notice": "December 2 field-report update. Floor-specific carpet removal and treatment are documented on Floors 6–8. Not a live City or Google Drive sync. Gym electrical preparation and fire alarm coordination updated December 7. Coastal environmental sampling across building floors reported December 7; laboratory reports pending. SERVPRO hallway remediation paused pending Coastal’s written protocol; revised schedule pending.",
+  "notice": "December 2 field-report update. Floor-specific carpet removal and treatment are documented on Floors 6–8. Not a live City or Google Drive sync. Gym electrical preparation and fire alarm coordination updated December 7. Coastal environmental sampling across building floors reported December 7; laboratory reports pending. SERVPRO hallway remediation paused pending Coastal’s written protocol; revised schedule pending. Class V temporary garage flood relief application package prepared; submittal and issuance not confirmed.",
   "projects": [
     {
       "id": "corridor",
@@ -167,6 +167,232 @@
         "es": "Douglas e ingeniero deben conciliar comentarios; el 26 de noviembre es un posible hito administrativo por confirmar, no finalización de obra."
       },
       "permit": "BC2526722"
+    },
+    {
+      "id": "classv",
+      "title": {
+        "en": "Class V Permit · temporary garage flood relief",
+        "es": "Permiso Clase V · alivio temporal de inundaciones del garaje"
+      },
+      "status": {
+        "en": "Package prepared · signatures and submission pending",
+        "es": "Paquete preparado · firmas y radicación pendientes"
+      },
+      "summary": {
+        "en": "The December 4 Class V dewatering package is being prepared for submission to Miami-Dade RER/DERM Water Control Section as an after-the-fact flood-protection application requesting up to 365 days. Its purpose is to address recurring flooding in the below-grade garage during high tides and rainfall using temporary, removable equipment while the permanent stormwater repair is pursued separately under City permit BC2526722. The proposed design collects water from four existing pump pits and routes it to two treatment trains, each limited to 100 GPM (200 GPM combined design capacity). Treated discharge to Indian Creek through the existing PS-2 and PS-4 outfalls is requested, not authorized. The package is prepared for signature and review; there is no confirmed County submission, application number, approval or permit issuance.",
+        "es": "El paquete de desagüe Clase V del 4 de diciembre se prepara para radicación ante la sección Water Control de Miami-Dade RER/DERM como solicitud after-the-fact de protección contra inundaciones por hasta 365 días. Busca atender las inundaciones recurrentes del garaje bajo nivel durante marea alta y lluvia mediante equipos temporales y removibles, mientras se tramita por separado la reparación permanente del drenaje bajo el permiso municipal BC2526722. El diseño propuesto recoge agua de cuatro pozos existentes y la dirige a dos trenes de tratamiento de hasta 100 GPM cada uno (200 GPM de capacidad de diseño combinada). Se solicita la descarga tratada a Indian Creek mediante las salidas existentes PS-2 y PS-4; no está autorizada. El paquete se preparó para firma y revisión; no hay radicación, número de solicitud, aprobación ni emisión del permiso del Condado confirmados."
+      },
+      "next": {
+        "en": "Obtain required Association/agent signatures, Engineer of Record review and signed/sealed technical documents; submit through the County’s RER Electronic Permits and Reviews System. Record the County tracking number once assigned and address reviewer comments. Complete applicable field verification, pilot testing and engineering review before equipment procurement and operation as specified. No discharge to Indian Creek before Class V permit issuance and applicable authorization. The requested duration is not a guaranteed approval period.",
+        "es": "Obtener firmas de la Asociación y el agente, revisión del ingeniero responsable y documentos técnicos firmados/sellados; radicar en el sistema electrónico de permisos y revisiones RER del Condado. Registrar el número de trámite cuando se asigne y responder a los comentarios. Completar verificaciones de campo, pruebas piloto y revisión de ingeniería aplicables antes de adquirir y operar equipos según lo indicado. No descargar a Indian Creek antes de la emisión del permiso Clase V y la autorización aplicable. La duración solicitada no es un plazo de aprobación garantizado."
+      },
+      "permit": "Class V · Miami-Dade RER/DERM",
+      "asOf": "2026-12-07",
+      "classV": {
+        "docs": [
+          {
+            "file": "5660-Collins-Class-V-Application-Form-For-Signature.pdf",
+            "title": {
+              "en": "Class V application form",
+              "es": "Formulario de solicitud Clase V"
+            },
+            "pages": 7,
+            "kind": "submission",
+            "stage": {
+              "en": "For signature · Rev. 02/25",
+              "es": "Para firma · Rev. 02/25"
+            },
+            "description": {
+              "en": "County flood-protection dewatering form. The 365-day and after-the-fact options are selected; applicant/owner signatures and County processing are pending.",
+              "es": "Formulario del Condado para desagüe de protección contra inundaciones. Se seleccionaron 365 días y after-the-fact; faltan firmas del solicitante/propietario y el trámite del Condado."
+            }
+          },
+          {
+            "file": "5660-Collins-Class-V-Dewatering-Set-For-Signature.pdf",
+            "title": {
+              "en": "Temporary dewatering engineering plans",
+              "es": "Planos de ingeniería del desagüe temporal"
+            },
+            "pages": 17,
+            "kind": "submission",
+            "stage": {
+              "en": "For engineering review & signature",
+              "es": "Para revisión y firma de ingeniería"
+            },
+            "description": {
+              "en": "Site layout, equipment, two treatment trains, electrical and controls, outfalls, monitoring, operating procedures and pre-construction verification requirements.",
+              "es": "Ubicación, equipos, dos trenes de tratamiento, electricidad y controles, descargas, monitoreo, procedimientos y verificaciones previas a la construcción."
+            }
+          },
+          {
+            "file": "5660-Collins-DERM-Class-V-Response-For-Signature.pdf",
+            "title": {
+              "en": "Engineer’s response to DERM",
+              "es": "Respuesta técnica a DERM"
+            },
+            "pages": 12,
+            "kind": "submission",
+            "stage": {
+              "en": "For signature & seal · Dec 4",
+              "es": "Para firma y sello · 4 dic."
+            },
+            "description": {
+              "en": "Documents why on-site disposal is considered infeasible and requests conditional use of the existing Indian Creek outfalls under the proposed Retain–Treat–Test–Discharge system.",
+              "es": "Documenta por qué se considera inviable la disposición dentro de la propiedad y solicita el uso condicionado de las descargas existentes a Indian Creek bajo el sistema propuesto Retain–Treat–Test–Discharge."
+            }
+          },
+          {
+            "file": "5660-Collins-Class-V-Agent-Authorization-Letter.pdf",
+            "title": {
+              "en": "Authorized permit agent letter",
+              "es": "Carta de autorización del agente"
+            },
+            "pages": 1,
+            "kind": "submission",
+            "stage": {
+              "en": "For Association & agent signatures",
+              "es": "Para firma de la Asociación y el agente"
+            },
+            "description": {
+              "en": "Proposed authorization of Douglas Castillo, Stone Building Solutions, to submit and coordinate the County application on the Association’s behalf.",
+              "es": "Autorización propuesta a Douglas Castillo, Stone Building Solutions, para presentar y coordinar la solicitud del Condado en nombre de la Asociación."
+            }
+          },
+          {
+            "file": "5660-Collins-Class-V-Attachment-B-Supplement.pdf",
+            "title": {
+              "en": "Attachment B · flood protection supplement",
+              "es": "Attachment B · suplemento de protección contra inundaciones"
+            },
+            "pages": 1,
+            "kind": "submission",
+            "stage": {
+              "en": "Supporting document · Section 2B",
+              "es": "Documento de soporte · Sección 2B"
+            },
+            "description": {
+              "en": "Cross-reference of the proposed operation, equipment, treatment, discharge points, maintenance and monitoring responsibilities to the engineering sheets and response letter.",
+              "es": "Relaciona la operación, equipos, tratamiento, puntos de descarga, mantenimiento y responsabilidades de monitoreo con los planos y la carta técnica."
+            }
+          },
+          {
+            "file": "5660-Collins-DERM-Letter-Revision-Markup.pdf",
+            "title": {
+              "en": "DERM response · revision markup",
+              "es": "Respuesta a DERM · revisión con cambios"
+            },
+            "pages": 24,
+            "kind": "reference",
+            "stage": {
+              "en": "NOT FOR SUBMITTAL · review only",
+              "es": "NO SOMETER · solo revisión"
+            },
+            "description": {
+              "en": "Comparison of proposed wording changes aligning the response with the continuous-flow engineering concept. Explicitly not for submission; the markup states the documents had not yet been reviewed or approved by the Engineer of Record.",
+              "es": "Comparación de cambios de redacción que alinean la respuesta con el concepto de flujo continuo. Expresamente no destinado a radicación; indica que los documentos aún no habían sido revisados ni aprobados por el ingeniero responsable."
+            }
+          }
+        ],
+        "process": [
+          {
+            "title": {
+              "en": "Retain",
+              "es": "Retener"
+            },
+            "detail": {
+              "en": "Collect garage floodwater in existing pits; hold it within the temporary closed-tank treatment system.",
+              "es": "Recoger agua del garaje en pozos existentes y retenerla en el sistema temporal de tanques cerrados."
+            }
+          },
+          {
+            "title": {
+              "en": "Treat",
+              "es": "Tratar"
+            },
+            "detail": {
+              "en": "Separate grit and oil, settle solids and filter with proposed 5-micron oil-adsorbing bags.",
+              "es": "Separar sólidos gruesos y aceite, sedimentar y filtrar con bolsas propuestas de 5 micras que adsorben aceite."
+            }
+          },
+          {
+            "title": {
+              "en": "Test",
+              "es": "Verificar"
+            },
+            "detail": {
+              "en": "Measure turbidity continuously against Indian Creek background; hold first release for laboratory results. Other water-quality checks apply.",
+              "es": "Medir turbidez continuamente frente al valor de fondo de Indian Creek; retener la primera descarga hasta recibir resultados de laboratorio. Aplican otras pruebas de calidad."
+            }
+          },
+          {
+            "title": {
+              "en": "Discharge only if authorized",
+              "es": "Descargar solo con autorización"
+            },
+            "detail": {
+              "en": "Proposed automatic controls permit release only when criteria are met; otherwise recirculate or arrange authorized hauling. County acceptance is still required.",
+              "es": "Los controles automáticos propuestos permitirían descargar solo al cumplir criterios; de lo contrario, recircular o gestionar retiro autorizado. Aún se requiere aceptación del Condado."
+            }
+          }
+        ],
+        "stages": [
+          {
+            "state": "done",
+            "title": {
+              "en": "Package prepared",
+              "es": "Paquete preparado"
+            },
+            "detail": {
+              "en": "Six files dated December 4; five proposed submittal documents and one review-only markup.",
+              "es": "Seis archivos del 4 de diciembre; cinco documentos propuestos para radicación y una revisión de referencia."
+            }
+          },
+          {
+            "state": "current",
+            "title": {
+              "en": "Signatures & engineering review",
+              "es": "Firmas y revisión de ingeniería"
+            },
+            "detail": {
+              "en": "Applicant/owner and agent authorization; Engineer of Record review, signature and seal as applicable.",
+              "es": "Solicitante/propietario y autorización del agente; revisión, firma y sello del ingeniero responsable según corresponda."
+            }
+          },
+          {
+            "state": "pending",
+            "title": {
+              "en": "County submission",
+              "es": "Radicación ante el Condado"
+            },
+            "detail": {
+              "en": "RER electronic portal; obtain application/tracking number and fee confirmation.",
+              "es": "Portal electrónico RER; obtener número de trámite y confirmación de tarifas."
+            }
+          },
+          {
+            "state": "pending",
+            "title": {
+              "en": "DERM review & permit decision",
+              "es": "Revisión de DERM y decisión"
+            },
+            "detail": {
+              "en": "Respond to comments; proposed outfalls, release limits and monitoring conditions require County acceptance.",
+              "es": "Responder comentarios; las salidas, límites de descarga y condiciones de monitoreo propuestos requieren aceptación del Condado."
+            }
+          },
+          {
+            "state": "pending",
+            "title": {
+              "en": "Field verification & authorized operation",
+              "es": "Verificación de campo y operación autorizada"
+            },
+            "detail": {
+              "en": "Required pilot testing and technical verification; operation only under applicable issued authorizations.",
+              "es": "Pruebas piloto y verificación técnica requeridas; operación únicamente bajo las autorizaciones emitidas aplicables."
+            }
+          }
+        ]
+      }
     },
     {
       "id": "gym",
@@ -530,6 +756,26 @@
       "answer": {
         "en": "No installation date is confirmed. The Association’s final design and material selection and ordering remain pending, and installation must be coordinated with the remaining hallway work. The projected remediation period does not include a confirmed date for final flooring or sprinkler completion.",
         "es": "No hay fecha de instalación confirmada. La selección final del diseño y material por la Asociación y el pedido siguen pendientes; la instalación también debe coordinarse con los demás trabajos de pasillo. La proyección de remediación no incluye una fecha confirmada para el piso definitivo ni para terminar los rociadores."
+      }
+    },
+    {
+      "question": {
+        "en": "Is the Class V permit issued?",
+        "es": "¿Está emitido el permiso Clase V?"
+      },
+      "answer": {
+        "en": "No. The December 4 package is being prepared for signatures, engineering review and County submission. Class V is distinct from the City permanent stormwater permit BC2526722. No Class V application number or issued authorization is confirmed.",
+        "es": "No. El paquete del 4 de diciembre se prepara para firmas, revisión de ingeniería y radicación ante el Condado. El Clase V es distinto del permiso municipal BC2526722 de drenaje permanente. No hay número de solicitud Clase V ni autorización emitida confirmados."
+      }
+    },
+    {
+      "question": {
+        "en": "Does the Class V package authorize discharge into Indian Creek now?",
+        "es": "¿El paquete Clase V autoriza descargar a Indian Creek ahora?"
+      },
+      "answer": {
+        "en": "No. The proposed temporary treatment and discharge system is subject to County review and applicable authorizations. The engineering response expressly states that no water is discharged to Indian Creek before permit issuance.",
+        "es": "No. El sistema temporal de tratamiento y descarga propuesto está sujeto a revisión del Condado y las autorizaciones aplicables. La respuesta técnica indica expresamente que no se descarga agua a Indian Creek antes de la emisión del permiso."
       }
     }
   ],

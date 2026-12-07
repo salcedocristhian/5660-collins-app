@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "20261207-coastal-protocol-hold-v20",
+  "version": "20261207-class-v-package-v21",
   "publishedAt": "2026-12-07",
   "approvalStatus": "draft",
-  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review. December 7 gym update based on MTD's reported electrical preparation and GENSET coordination; no installation date or reopening confirmed. December 7 Coastal sampling visit reported by MTD; collection completion, laboratory submission and report delivery are pending confirmation. MTD reports SERVPRO hallway mold remediation temporarily paused pending Coastal’s written protocol; restart and revised schedule not yet confirmed.",
+  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review. December 7 gym update based on MTD's reported electrical preparation and GENSET coordination; no installation date or reopening confirmed. December 7 Coastal sampling visit reported by MTD; collection completion, laboratory submission and report delivery are pending confirmation. MTD reports SERVPRO hallway mold remediation temporarily paused pending Coastal’s written protocol; restart and revised schedule not yet confirmed. Class V package information is based on six PDFs dated December 4; signature, submission and permit issuance pending. No discharge authorization implied.",
   "property": {
     "name": "5660 Collins Avenue",
     "location": "Miami Beach, Florida",
@@ -27,6 +27,25 @@
       "residentAction": {
         "en": "Continue following existing access and work-area instructions. Check this app for the revised schedule once Coastal’s report has been reviewed and the work sequence coordinated.",
         "es": "Continúe siguiendo las instrucciones vigentes de acceso y áreas de trabajo. Consulte esta aplicación para conocer el nuevo cronograma una vez revisado el informe de Coastal y coordinada la secuencia."
+      }
+    },
+    {
+      "id": "class-v-package-2026-12-07",
+      "date": "2026-12-07",
+      "category": "construction",
+      "priority": "normal",
+      "projectId": "classv",
+      "title": {
+        "en": "Garage · Class V permit package prepared",
+        "es": "Garaje · paquete de permiso Clase V preparado"
+      },
+      "message": {
+        "en": "A temporary Class V flood-protection package has been prepared for Miami-Dade RER/DERM review. It proposes treatment and controlled discharge of garage floodwater, subject to County approval. Signatures, engineering review and County submission are pending. Open Class V Permit in All Project Updates for the proposed system, permitting roadmap and six-document index.",
+        "es": "Se preparó un paquete temporal Clase V de protección contra inundaciones para revisión de Miami-Dade RER/DERM. Propone tratamiento y descarga controlada del agua del garaje, sujetos a aprobación del Condado. Están pendientes firmas, revisión de ingeniería y radicación. Abra Permiso Clase V en All Project Updates para ver el sistema propuesto, proceso y listado de seis documentos."
+      },
+      "residentAction": {
+        "en": "No resident action required. This is not an issued permit or discharge authorization.",
+        "es": "No se requiere acción de los residentes. No es un permiso emitido ni autorización de descarga."
       }
     },
     {
@@ -519,6 +538,20 @@
       "summary": {
         "en": "Engineering and revised scope coordination continue. The City master permit has not been confirmed issued.",
         "es": "Continúa la coordinación de ingeniería y del alcance revisado. No se ha confirmado la emisión del permiso municipal."
+      }
+    },
+    {
+      "id": "classv",
+      "category": "infrastructure",
+      "permit": "Class V · Miami-Dade RER/DERM",
+      "status": "pending",
+      "title": {
+        "en": "Class V Permit · temporary garage flood relief",
+        "es": "Permiso Clase V · alivio temporal de inundaciones del garaje"
+      },
+      "summary": {
+        "en": "The December 4 Class V dewatering package is being prepared for submission to Miami-Dade RER/DERM Water Control Section as an after-the-fact flood-protection application requesting up to 365 days. Its purpose is to address recurring flooding in the below-grade garage during high tides and rainfall using temporary, removable equipment while the permanent stormwater repair is pursued separately under City permit BC2526722. The proposed design collects water from four existing pump pits and routes it to two treatment trains, each limited to 100 GPM (200 GPM combined design capacity). Treated discharge to Indian Creek through the existing PS-2 and PS-4 outfalls is requested, not authorized. The package is prepared for signature and review; there is no confirmed County submission, application number, approval or permit issuance.",
+        "es": "El paquete de desagüe Clase V del 4 de diciembre se prepara para radicación ante la sección Water Control de Miami-Dade RER/DERM como solicitud after-the-fact de protección contra inundaciones por hasta 365 días. Busca atender las inundaciones recurrentes del garaje bajo nivel durante marea alta y lluvia mediante equipos temporales y removibles, mientras se tramita por separado la reparación permanente del drenaje bajo el permiso municipal BC2526722. El diseño propuesto recoge agua de cuatro pozos existentes y la dirige a dos trenes de tratamiento de hasta 100 GPM cada uno (200 GPM de capacidad de diseño combinada). Se solicita la descarga tratada a Indian Creek mediante las salidas existentes PS-2 y PS-4; no está autorizada. El paquete se preparó para firma y revisión; no hay radicación, número de solicitud, aprobación ni emisión del permiso del Condado confirmados."
       }
     },
     {
