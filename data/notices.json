@@ -1,15 +1,34 @@
 {
   "schemaVersion": 1,
-  "version": "20261207-gym-fire-alarm-v18-genset",
+  "version": "20261207-coastal-sampling-v19",
   "publishedAt": "2026-12-07",
   "approvalStatus": "draft",
-  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review. December 7 gym update based on MTD's reported electrical preparation and GENSET coordination; no installation date or reopening confirmed.",
+  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review. December 7 gym update based on MTD's reported electrical preparation and GENSET coordination; no installation date or reopening confirmed. December 7 Coastal sampling visit reported by MTD; collection completion, laboratory submission and report delivery are pending confirmation.",
   "property": {
     "name": "5660 Collins Avenue",
     "location": "Miami Beach, Florida",
     "managementEmail": "Manager@5660condo.com"
   },
   "notices": [
+    {
+      "id": "corridor-coastal-sampling-2026-12-07",
+      "date": "2026-12-07",
+      "category": "construction",
+      "priority": "important",
+      "projectId": "corridor",
+      "title": {
+        "en": "Hallways · building-wide environmental sampling underway",
+        "es": "Pasillos · muestreo ambiental en todos los pisos"
+      },
+      "message": {
+        "en": "On Monday, December 7, Coastal Indoor Environmental Consultants arrived on site to collect environmental data and samples across all building floors as part of the hallway remediation assessment. The target is to complete sample collection today and submit the samples to the laboratory on Tuesday, December 8. Reports may be available as early as Wednesday, December 9, subject to laboratory turnaround and consultant review. Sample collection does not constitute environmental clearance; results and any required next steps will be confirmed after the written reports are reviewed.",
+        "es": "El lunes 7 de diciembre, Coastal Indoor Environmental Consultants acudió al edificio para recopilar datos y muestras ambientales en todos los pisos como parte de la evaluación de la remediación de pasillos. Se prevé completar la toma de muestras hoy y enviarlas al laboratorio el martes 8 de diciembre. Los informes podrían estar disponibles el miércoles 9 de diciembre, sujetos a los tiempos del laboratorio y a la revisión del consultor. La toma de muestras no constituye una liberación ambiental; los resultados y los pasos que correspondan se confirmarán tras revisar los informes escritos."
+      },
+      "residentAction": {
+        "en": "Follow existing access and work-area instructions. No new clearance or reopening is being announced.",
+        "es": "Siga las instrucciones vigentes de acceso y áreas de trabajo. No se anuncia una nueva liberación ambiental ni reapertura."
+      }
+    },
     {
       "id": "gym-fire-alarm-2026-12-07",
       "date": "2026-12-07",
@@ -386,8 +405,8 @@
         "es": "Remediación y restauración de pasillos"
       },
       "summary": {
-        "en": "Permit BC2628687 was issued November 6. Floor 2 Side A remediation and Air MD sampling were reported complete in the November 18 update. The latest area-specific written clearance and City framing inspection outcomes have not been verified for this update. Planned carpet removal is being advanced in other areas during Air MD reporting windows; exact floors and dates require confirmation. Final flooring selection and ordering are pending, and no installation date is confirmed.",
-        "es": "El permiso BC2628687 se emitió el 6 de noviembre. La actualización del 18 de noviembre reportó la remediación y el muestreo de Air MD del lado A del piso 2. Esta actualización aún no verifica los resultados más recientes del clearance escrito por área ni de la inspección municipal de framing. Se adelanta el retiro de alfombra previsto en otras áreas durante la espera de informes de Air MD; pisos y fechas exactos requieren confirmación. La selección y el pedido del piso definitivo están pendientes y no hay fecha de instalación confirmada."
+        "en": "On Monday, December 7, Coastal Indoor Environmental Consultants arrived on site to collect environmental data and samples across all building floors as part of the hallway remediation assessment. The target is to complete sample collection today and submit the samples to the laboratory on Tuesday, December 8. Reports may be available as early as Wednesday, December 9, subject to laboratory turnaround and consultant review. Sample collection does not constitute environmental clearance; results and any required next steps will be confirmed after the written reports are reviewed. Permit BC2628687 was issued November 6. Floor 2 Side A remediation and Air MD sampling were reported complete in the November 18 update. The latest area-specific written clearance and City framing inspection outcomes have not been verified for this update. Planned carpet removal is being advanced in other areas during Air MD reporting windows; exact floors and dates require confirmation. Final flooring selection and ordering are pending, and no installation date is confirmed.",
+        "es": "El lunes 7 de diciembre, Coastal Indoor Environmental Consultants acudió al edificio para recopilar datos y muestras ambientales en todos los pisos como parte de la evaluación de la remediación de pasillos. Se prevé completar la toma de muestras hoy y enviarlas al laboratorio el martes 8 de diciembre. Los informes podrían estar disponibles el miércoles 9 de diciembre, sujetos a los tiempos del laboratorio y a la revisión del consultor. La toma de muestras no constituye una liberación ambiental; los resultados y los pasos que correspondan se confirmarán tras revisar los informes escritos. El permiso BC2628687 se emitió el 6 de noviembre. La actualización del 18 de noviembre reportó la remediación y el muestreo de Air MD del lado A del piso 2. Esta actualización aún no verifica los resultados más recientes del clearance escrito por área ni de la inspección municipal de framing. Se adelanta el retiro de alfombra previsto en otras áreas durante la espera de informes de Air MD; pisos y fechas exactos requieren confirmación. La selección y el pedido del piso definitivo están pendientes y no hay fecha de instalación confirmada."
       }
     },
     {
