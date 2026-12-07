@@ -1,15 +1,34 @@
 {
   "schemaVersion": 1,
-  "version": "20261202-carpet-field-report-v17",
-  "publishedAt": "2026-12-02",
+  "version": "20261207-gym-fire-alarm-v18",
+  "publishedAt": "2026-12-07",
   "approvalStatus": "draft",
-  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review.",
+  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review. December 7 gym update based on MTD's reported electrical preparation and Jensen coordination; no installation date or reopening confirmed.",
   "property": {
     "name": "5660 Collins Avenue",
     "location": "Miami Beach, Florida",
     "managementEmail": "Manager@5660condo.com"
   },
   "notices": [
+    {
+      "id": "gym-fire-alarm-2026-12-07",
+      "date": "2026-12-07",
+      "category": "construction",
+      "priority": "normal",
+      "projectId": "gym",
+      "title": {
+        "en": "Gym · electrical preparation complete; fire alarm installation next",
+        "es": "Gimnasio · preparación eléctrica completa; sigue la instalación de alarma"
+      },
+      "message": {
+        "en": "The required electrical conduits and boxes for the gym fire alarm devices have been installed. On December 7, MTD contacted Jensen Fire (Proposal #75108) to confirm readiness and request device installation. Jensen will assign a technician; the installation date is pending confirmation. Required approvals, testing and inspections remain to be coordinated as applicable. The gym remains closed, with no confirmed reopening date.",
+        "es": "Se instalaron los conductos y cajas eléctricas requeridos para los dispositivos de alarma contra incendios del gimnasio. El 7 de diciembre, MTD contactó a Jensen Fire (propuesta #75108) para confirmar que el área está lista y solicitar la instalación de los dispositivos. Jensen asignará un técnico; la fecha de instalación está pendiente de confirmación. Se deberán coordinar las aprobaciones, pruebas e inspecciones que correspondan. El gimnasio permanece cerrado, sin fecha confirmada de reapertura."
+      },
+      "residentAction": {
+        "en": "The gym remains closed. No resident action is required at this time.",
+        "es": "El gimnasio permanece cerrado. Por el momento no se requiere ninguna acción de los residentes."
+      }
+    },
     {
       "id": "corridor-carpet-field-report-2026-12-02",
       "date": "2026-12-02",
@@ -451,8 +470,8 @@
         "es": "Restauración del gimnasio y sauna"
       },
       "summary": {
-        "en": "Permit BC2627814 issued Oct 1. Electrical, Mechanical and Plumbing inspections targeted Nov 3; City outcomes pending. Nov 4 encapsulation tentative; reopening not confirmed.",
-        "es": "Permiso BC2627814 emitido el 1 de octubre. Inspecciones eléctricas, mecánicas y de plomería previstas para el 3 de noviembre, sin resultados municipales confirmados. Encapsulación tentativa el 4; reapertura sin confirmar."
+        "en": "The required electrical conduits and boxes for the gym fire alarm devices have been installed. On December 7, MTD contacted Jensen Fire (Proposal #75108) to confirm readiness and request device installation. Jensen will assign a technician; the installation date is pending confirmation. Required approvals, testing and inspections remain to be coordinated as applicable. The gym remains closed, with no confirmed reopening date.",
+        "es": "Se instalaron los conductos y cajas eléctricas requeridos para los dispositivos de alarma contra incendios del gimnasio. El 7 de diciembre, MTD contactó a Jensen Fire (propuesta #75108) para confirmar que el área está lista y solicitar la instalación de los dispositivos. Jensen asignará un técnico; la fecha de instalación está pendiente de confirmación. Se deberán coordinar las aprobaciones, pruebas e inspecciones que correspondan. El gimnasio permanece cerrado, sin fecha confirmada de reapertura."
       }
     },
     {
@@ -553,8 +572,8 @@
         "es": "¿Reabrirá pronto el gimnasio?"
       },
       "answer": {
-        "en": "No reopening date confirmed. Electrical, Mechanical and Plumbing inspections are planned Nov 3, 2026 and results are pending. Encapsulation is a tentative Nov 4 follow-up, not a completed milestone.",
-        "es": "No hay fecha confirmada de reapertura. Las inspecciones de Electrical, Mechanical y Plumbing están previstas para el 3 de noviembre de 2026 y sus resultados siguen pendientes. La encapsulación del 4 es tentativa, no un hito completado."
+        "en": "No reopening date is confirmed. Electrical conduits and boxes for the fire alarm devices have been installed; Jensen Fire will assign a technician for installation. Installation scheduling, applicable approvals, testing, inspections and remaining restoration/closeout are pending.",
+        "es": "No hay fecha confirmada de reapertura. Los conductos y cajas eléctricas de los dispositivos de alarma están instalados; Jensen Fire asignará un técnico para instalarlos. Quedan pendientes la programación, las aprobaciones aplicables, las pruebas, inspecciones y el cierre de los trabajos de restauración."
       }
     },
     {

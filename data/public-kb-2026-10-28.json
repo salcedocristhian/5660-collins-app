@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "20261202-carpet-field-report-v17",
-  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status.",
-  "asOf": "2026-12-02",
+  "version": "20261207-gym-fire-alarm-v18",
+  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status. December 7 MTD gym fire alarm coordination update.",
+  "asOf": "2026-12-07",
   "isLiveSync": false,
-  "notice": "December 2 field-report update. Floor-specific carpet removal and treatment are documented on Floors 6–8. Not a live City or Google Drive sync.",
+  "notice": "December 2 field-report update. Floor-specific carpet removal and treatment are documented on Floors 6–8. Not a live City or Google Drive sync. Gym electrical preparation and fire alarm coordination updated December 7.",
   "projects": [
     {
       "id": "corridor",
@@ -175,19 +175,19 @@
         "es": "Restauración del gimnasio y sauna"
       },
       "status": {
-        "en": "Remediation progressing · inspections passed Nov 17; remaining scope pending",
-        "es": "Remediación en progreso · inspecciones aprobadas 17 nov.; alcance restante pendiente"
+        "en": "Electrical conduits & boxes installed · fire alarm scheduling pending",
+        "es": "Conductos y cajas instalados · programación de alarma pendiente"
       },
       "summary": {
-        "en": "Management reports that Genset's $15,806 gym remediation proposal was approved for payment November 5, Genset visited for a prewire assessment November 10, and $15,806 was deposited to Genset's account November 12. SERVPRO completed wall encapsulation and reportedly passed mechanical, electrical and framing inspections November 17. A $25,312.68 gym insurance check was received but has not yet been deposited. These figures are separate transactions, not a total project cost or confirmation of full insurance recovery.",
-        "es": "Administración informa que el pago de la propuesta de remediación del gimnasio de Genset por $15,806 fue aprobado el 5 de noviembre, Genset visitó el 10 de noviembre para evaluar el precableado y se depositaron $15,806 en la cuenta de Genset el 12 de noviembre. SERVPRO completó la encapsulación de paredes y, según lo informado, pasó las inspecciones mecánica, eléctrica y de framing el 17 de noviembre. Se recibió un cheque del seguro del gimnasio por $25,312.68, aún pendiente de depósito. Estos montos corresponden a transacciones distintas, no al costo total ni a la recuperación completa del seguro."
+        "en": "Management reports that Genset's $15,806 gym remediation proposal was approved for payment November 5, Genset visited for a prewire assessment November 10, and $15,806 was deposited to Genset's account November 12. SERVPRO completed wall encapsulation and reportedly passed mechanical, electrical and framing inspections November 17. A $25,312.68 gym insurance check was received but has not yet been deposited. These figures are separate transactions, not a total project cost or confirmation of full insurance recovery. The required electrical conduits and boxes for the gym fire alarm devices have been installed. On December 7, MTD contacted Jensen Fire (Proposal #75108) to confirm readiness and request device installation. Jensen will assign a technician; the installation date is pending confirmation. Required approvals, testing and inspections remain to be coordinated as applicable. The gym remains closed, with no confirmed reopening date.",
+        "es": "Administración informa que el pago de la propuesta de remediación del gimnasio de Genset por $15,806 fue aprobado el 5 de noviembre, Genset visitó el 10 de noviembre para evaluar el precableado y se depositaron $15,806 en la cuenta de Genset el 12 de noviembre. SERVPRO completó la encapsulación de paredes y, según lo informado, pasó las inspecciones mecánica, eléctrica y de framing el 17 de noviembre. Se recibió un cheque del seguro del gimnasio por $25,312.68, aún pendiente de depósito. Estos montos corresponden a transacciones distintas, no al costo total ni a la recuperación completa del seguro. Se instalaron los conductos y cajas eléctricas requeridos para los dispositivos de alarma contra incendios del gimnasio. El 7 de diciembre, MTD contactó a Jensen Fire (propuesta #75108) para confirmar que el área está lista y solicitar la instalación de los dispositivos. Jensen asignará un técnico; la fecha de instalación está pendiente de confirmación. Se deberán coordinar las aprobaciones, pruebas e inspecciones que correspondan. El gimnasio permanece cerrado, sin fecha confirmada de reapertura."
       },
       "next": {
-        "en": "Angeltronics was scheduled to assess electrical work excluded from Genset's proposal on November 19; completion/results are not yet confirmed. Sciens' gym fire alarm plans await City approval. A meeting with Norman Goldberg, Vic Ruggiero and Genset's John Bryant remains pending to finalize the remaining scope. SERVPRO estimates reopening in approximately 2½ months, conditional on remaining work and coordination; this is not a confirmed reopening date. Verify November 19 assessment and City inspection records.",
-        "es": "Angeltronics tenía programada para el 19 de noviembre una evaluación del trabajo eléctrico excluido de la propuesta de Genset; no se ha confirmado su realización ni resultados. Los planos de alarma contra incendios del gimnasio de Sciens esperan aprobación municipal. Está pendiente una reunión con Norman Goldberg, Vic Ruggiero y John Bryant de Genset para definir el alcance restante. SERVPRO estima una reapertura en aproximadamente 2½ meses, condicionada a los trabajos y coordinación pendientes; no es una fecha confirmada. Verificar la evaluación del 19 y los registros de inspecciones municipales."
+        "en": "Confirm technician assignment and installation date with Jensen Fire; verify applicable permit/plan approvals and coordinate required device testing and inspections. Remaining restoration and closeout must be completed before reopening; no reopening date is confirmed.",
+        "es": "Confirmar con Jensen Fire la asignación del técnico y la fecha de instalación; verificar las aprobaciones de permisos y planos aplicables y coordinar las pruebas e inspecciones requeridas. La restauración y el cierre de obra pendientes deberán completarse antes de reabrir; no hay fecha confirmada."
       },
       "permit": "BC2627814",
-      "asOf": "2026-11-20"
+      "asOf": "2026-12-07"
     },
     {
       "id": "boilers",
@@ -408,8 +408,8 @@
         "es": "¿Cuándo reabrirá el gimnasio?"
       },
       "answer": {
-        "en": "No reopening date is confirmed. Three trade inspections (Electrical, Mechanical and Plumbing) are being coordinated for November 3, 2026, with results pending. Encapsulation is a tentative next step on November 4, subject to approvals. Desiccant equipment installation is not yet scheduled.",
-        "es": "No hay fecha confirmada de reapertura. Se coordinan tres inspecciones (Electrical, Mechanical y Plumbing) para el 3 de noviembre de 2026, sin resultados confirmados. La encapsulación es tentativa para el 4 y depende de autorizaciones. La instalación del desiccant todavía no está programada."
+        "en": "No reopening date is confirmed. Electrical conduits and boxes for the fire alarm devices have been installed; Jensen Fire will assign a technician for installation. Installation scheduling, applicable approvals, testing, inspections and remaining restoration/closeout are pending.",
+        "es": "No hay fecha confirmada de reapertura. Los conductos y cajas eléctricas de los dispositivos de alarma están instalados; Jensen Fire asignará un técnico para instalarlos. Quedan pendientes la programación, las aprobaciones aplicables, las pruebas, inspecciones y el cierre de los trabajos de restauración."
       }
     },
     {
