@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "20261207-project-update-tracking-v22",
-  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status. December 7 MTD gym fire alarm coordination update. December 7 MTD update on Coastal environmental sampling. December 7 MTD update confirming temporary hallway remediation pause. December 4 Class V package supplied by MTD on December 7.",
+  "version": "20261207-elevator-permit-v23",
+  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status. December 7 MTD gym fire alarm coordination update. December 7 MTD update on Coastal environmental sampling. December 7 MTD update confirming temporary hallway remediation pause. December 4 Class V package supplied by MTD on December 7. December 7 VTS correspondence, City elevator permit EVC1026-3372 issued November 24 and MTD funding confirmation.",
   "asOf": "2026-12-07",
   "isLiveSync": false,
-  "notice": "December 2 field-report update. Floor-specific carpet removal and treatment are documented on Floors 6–8. Not a live City or Google Drive sync. Gym electrical preparation and fire alarm coordination updated December 7. Coastal environmental sampling across building floors reported December 7; laboratory reports pending. SERVPRO hallway remediation paused pending Coastal’s written protocol; revised schedule pending. Class V temporary garage flood relief application package prepared; submittal and issuance not confirmed.",
+  "notice": "December 2 field-report update. Floor-specific carpet removal and treatment are documented on Floors 6–8. Not a live City or Google Drive sync. Gym electrical preparation and fire alarm coordination updated December 7. Coastal environmental sampling across building floors reported December 7; laboratory reports pending. SERVPRO hallway remediation paused pending Coastal’s written protocol; revised schedule pending. Class V temporary garage flood relief application package prepared; submittal and issuance not confirmed. Service elevator permanent repair permit issued; materials and scheduling pending.",
   "projects": [
     {
       "id": "corridor",
@@ -34,18 +34,19 @@
         "es": "Elevador de servicio y carga"
       },
       "status": {
-        "en": "Operational following emergency repairs",
-        "es": "Operativo tras reparación de emergencia"
+        "en": "Permanent repair permit issued · funded by insurance · scheduling pending",
+        "es": "Permiso de reparación permanente emitido · fondos del seguro · programación pendiente"
       },
       "summary": {
-        "en": "VTS confirmed on October 26 that emergency corrective repairs were complete, required safety tests passed, and the service elevator had returned to operation. Remaining permanent repairs are a separate permit and work phase; no issued permit for that phase was confirmed.",
-        "es": "VTS confirmó el 26 de octubre que terminaron las reparaciones de emergencia, pasaron las pruebas de seguridad y el elevador volvió a operar. Las reparaciones permanentes son una fase separada sin permiso emitido confirmado."
+        "en": "VTS confirmed emergency repairs and safety testing complete, with the elevator returned to operation on October 26. The City of Miami Beach issued commercial elevator repair permit EVC1026-3372 on November 24, 2026, valid through May 23, 2027. Funding source: insurance proceeds, as reported by MTD. VTS Elevator Services reports that remaining materials are expected on site around Wednesday, December 9. Permanent repairs are estimated to take 2–3 days, with the goal of completion before the holidays. VTS proposes coordinating the work backward from a confirmed morning City inspection to minimize downtime. Regular-hours work and a weekend option are under consideration; the weekend option would target a Monday morning inspection on December 14 or 21, subject to approval and availability. No material delivery, shutdown, work start, inspection booking or return-to-service date for this phase has been confirmed. Permit scope includes a new pit inspection station, pit flood device, pit stop switch, governor rope, final limit switch and pit GFCI; refurbishment of the governor tail sheave, pit buffer and counterweight buffer.",
+        "es": "VTS confirmó las reparaciones de emergencia y pruebas de seguridad completadas, con retorno a operación el 26 de octubre. La Ciudad de Miami Beach emitió el permiso comercial de reparación de elevador EVC1026-3372 el 24 de noviembre de 2026, vigente hasta el 23 de mayo de 2027. Fuente de financiación: fondos del seguro, según informa MTD. VTS Elevator Services informa que los materiales restantes se esperan en el edificio alrededor del miércoles 9 de diciembre. La reparación permanente tomaría de 2 a 3 días, con el objetivo de terminar antes de las fiestas. VTS propone coordinar el trabajo a partir de una inspección municipal matutina confirmada para minimizar la interrupción. Se consideran el horario regular y una opción de fin de semana; esta última contemplaría una inspección el lunes 14 o 21 de diciembre por la mañana, sujeta a autorización y disponibilidad. No están confirmados la entrega de materiales, la suspensión del servicio, el inicio, la cita de inspección ni la fecha de retorno al servicio de esta fase. El alcance del permiso incluye una estación de inspección de foso, dispositivo de inundación, interruptor de parada del foso, cable del gobernador, interruptor de límite final y GFCI en el foso; reacondicionamiento de la polea tensora del gobernador, amortiguador del foso y amortiguador del contrapeso."
       },
       "next": {
-        "en": "Coordinate use restrictions with Building Management and await the signed City permit package for permanent repairs.",
-        "es": "Consultar restricciones con Administración y esperar el paquete firmado para el permiso de reparaciones permanentes."
+        "en": "Confirm materials delivery around December 9, select the approved execution option with the Association, obtain a confirmed City inspection appointment, then coordinate the 2–3 day shutdown/work window and notify residents. Verify inspection acceptance and safe return to service. Insurance proceeds are the reported funding source; no final payment reconciliation is stated.",
+        "es": "Confirmar entrega de materiales alrededor del 9 de diciembre, acordar la opción de ejecución autorizada con la Asociación, obtener una cita de inspección municipal confirmada, coordinar la ventana de interrupción/trabajo de 2 a 3 días y avisar a residentes. Verificar aprobación de la inspección y retorno seguro al servicio. Los fondos del seguro son la fuente de financiación informada; no se afirma conciliación final de pagos."
       },
-      "permit": ""
+      "permit": "EVC1026-3372",
+      "asOf": "2026-12-07"
     },
     {
       "id": "lighting",
@@ -614,8 +615,8 @@
         "es": "¿Ya funciona el elevador de servicio?"
       },
       "answer": {
-        "en": "Yes. VTS confirmed October 26 that emergency repairs and required safety tests were completed and the elevator was operational. Follow Building Management instructions for use.",
-        "es": "Sí. VTS confirmó el 26 de octubre que las reparaciones de emergencia y pruebas de seguridad terminaron y estaba operativo. Siga instrucciones de Administración."
+        "en": "VTS confirmed the elevator returned to operation on October 26 after emergency repairs. Permanent repair permit EVC1026-3372 was issued November 24. Insurance proceeds are the reported funding source. Remaining materials are expected around December 9; a 2–3 day work window and final City inspection remain to be scheduled. Check Management for current availability and confirmed interruptions.",
+        "es": "VTS confirmó que el elevador volvió a operar el 26 de octubre tras reparaciones de emergencia. El permiso de reparación permanente EVC1026-3372 se emitió el 24 de noviembre. La fuente de financiación informada son fondos del seguro. Se esperan materiales alrededor del 9 de diciembre; falta programar una ventana de trabajo de 2 a 3 días y la inspección municipal final. Consulte a Administración por disponibilidad actual e interrupciones confirmadas."
       }
     },
     {

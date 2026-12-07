@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-30-corridor-sequence-v16",
-  "updatedAt": "2026-11-30",
+  "version": "20261207-elevator-permit-v23",
+  "updatedAt": "2026-12-07",
   "approvalStatus": "draft",
-  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications.",
+  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses.",
   "display": {
     "showCodeCases": false
   },
@@ -57,7 +57,7 @@
       "scope": "Hallway remediation / drywall",
       "number": "BC2628687",
       "status": "Issued November 6, 2026",
-      "next": "Floor 2 pilot underway. Verify current Air MD written area clearance and City framing inspection before drywall closure. Planned carpet removal may advance in other areas during reporting windows; floor-specific access remains to be confirmed.",
+      "next": "SERVPRO hallway remediation temporarily paused pending Coastal’s written protocol. Verify area-specific clearance and applicable City framing inspections before affected reconstruction.",
       "bond": "Yes",
       "duration": "Approximately 17-week remediation plan reported; not a final flooring or sprinkler completion date",
       "completion": "Remediation projection only; final flooring installation date unconfirmed",
@@ -120,11 +120,50 @@
         },
         {
           "label": "Current corridor sequence",
-          "detail": "November 30 PM update: planned carpet removal is being advanced in other areas during Air MD reporting windows. No floor-specific new start or written area clearance has been confirmed by this record.",
+          "detail": "December 7 update: SERVPRO hallway remediation temporarily paused pending Coastal written protocol and revised schedule.",
           "state": "next"
         }
       ],
       "asOf": "2026-11-30"
+    },
+    {
+      "id": "elevator",
+      "group": "issued",
+      "scope": "Service / freight elevator · permanent repairs",
+      "number": "EVC1026-3372",
+      "status": "Issued November 24, 2026 · expires May 23, 2027",
+      "next": "Materials expected around December 9; 2–3 days of repairs and City inspection to be coordinated. Funding: insurance proceeds (MTD-reported).",
+      "duration": "2–3 days estimated",
+      "completion": "Before holidays — target only",
+      "note": "City of Miami Beach Work Permit EVC1026-3372, Elevator - Commercial, contractor Vertical Transportation Services, LLC. Applied October 28; issued November 24, 2026; expires May 23, 2027. Permit scope includes a new pit inspection station, pit flood device, pit stop switch, governor rope, final limit switch and pit GFCI; refurbishment of the governor tail sheave, pit buffer and counterweight buffer. Funding source: insurance proceeds, as reported by MTD. No work completion or inspection acceptance is confirmed.",
+      "asOf": "2026-12-07",
+      "reviewPath": [
+        {
+          "label": "Application filed",
+          "detail": "October 28, 2026",
+          "state": "done"
+        },
+        {
+          "label": "City permit issued",
+          "detail": "November 24, 2026; expires May 23, 2027",
+          "state": "done"
+        },
+        {
+          "label": "Remaining materials",
+          "detail": "December 9 estimated; delivery not confirmed",
+          "state": "current"
+        },
+        {
+          "label": "Repair work and inspection coordination",
+          "detail": "2–3 days estimated; City appointment and work window pending",
+          "state": "pending"
+        },
+        {
+          "label": "Inspection and return to service",
+          "detail": "Pending confirmed completion and acceptance",
+          "state": "pending"
+        }
+      ]
     },
     {
       "id": "garage",
@@ -383,6 +422,7 @@
     "City portal screenshots BC2628687 supplied Oct 31, 2026; completed reviews Oct 29–30",
     "Jany Martinez (Sciens | Empire Division), RE: FIRE ALARM APPLICATION email received Nov 3, 2026; FP1126-7824 supplied; City issuance unverified",
     "Building Permit Card BC2628687 dated 11/06/2026 (supplied Nov 6, 2026)",
-    "City of Miami Beach Building Permit and Inspection Record, MEC2605440, dated 11/10/2026 (supplied Nov 16, 2026; original PDF repository upload pending)"
+    "City of Miami Beach Building Permit and Inspection Record, MEC2605440, dated 11/10/2026 (supplied Nov 16, 2026; original PDF repository upload pending)",
+    "City of Miami Beach Work Permit EVC1026-3372 issued 11/24/2026; VTS status correspondence supplied Dec 7; MTD reports insurance funding."
   ]
 }

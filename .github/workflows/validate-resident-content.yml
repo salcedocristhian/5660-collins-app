@@ -61,6 +61,11 @@ jobs:
           notice_backup = re.search(r'<script type="application/json" id="residentNoticesBackup">(.*?)</script>',html,re.S)
           assert notice_backup and json.loads(notice_backup.group(1))==notices
           assert 'No dated post' in js and 'Last posted: ' in js
+          elevator = next(x for x in permits['items'] if x['number']=='EVC1026-3372')
+          assert elevator['group']=='issued' and 'November 24' in elevator['status']
+          elevator_notice = next(x for x in notices['notices'] if x['id']=='elevator-permanent-repairs-2026-12-07')
+          assert 'insurance proceeds' in elevator_notice['message']['en'] and '2–3 days' in elevator_notice['message']['en']
+          assert any(x['date']=='2026-12-09' and 'VTS' in x['title']['en'] for x in schedule['milestones'])
           assert notices['approvalStatus']=='draft'
           assert any(x['id']=='corridor-containment-sidea-field-2026-11-13' for x in notices['notices'])
           assert any(x['id']=='firewatch-weekend-2026-11-13' and 'November 14' in x['message']['en'] for x in notices['notices'])

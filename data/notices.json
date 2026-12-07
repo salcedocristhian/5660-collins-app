@@ -1,15 +1,34 @@
 {
   "schemaVersion": 1,
-  "version": "20261207-project-update-tracking-v22",
+  "version": "20261207-elevator-permit-v23",
   "publishedAt": "2026-12-07",
   "approvalStatus": "draft",
-  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review. December 7 gym update based on MTD's reported electrical preparation and GENSET coordination; no installation date or reopening confirmed. December 7 Coastal sampling visit reported by MTD; collection completion, laboratory submission and report delivery are pending confirmation. MTD reports SERVPRO hallway mold remediation temporarily paused pending Coastal’s written protocol; restart and revised schedule not yet confirmed. Class V package information is based on six PDFs dated December 4; signature, submission and permit issuance pending. No discharge authorization implied. Project tracking shows dated posts by project, including related scopes; undated projects are not assigned artificial publication dates.",
+  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review. December 7 gym update based on MTD's reported electrical preparation and GENSET coordination; no installation date or reopening confirmed. December 7 Coastal sampling visit reported by MTD; collection completion, laboratory submission and report delivery are pending confirmation. MTD reports SERVPRO hallway mold remediation temporarily paused pending Coastal’s written protocol; restart and revised schedule not yet confirmed. Class V package information is based on six PDFs dated December 4; signature, submission and permit issuance pending. No discharge authorization implied. Project tracking shows dated posts by project, including related scopes; undated projects are not assigned artificial publication dates. December 7 VTS correspondence and supplied City elevator permit; insurance funding reported by MTD. Dates for permanent repairs remain tentative.",
   "property": {
     "name": "5660 Collins Avenue",
     "location": "Miami Beach, Florida",
     "managementEmail": "Manager@5660condo.com"
   },
   "notices": [
+    {
+      "id": "elevator-permanent-repairs-2026-12-07",
+      "date": "2026-12-07",
+      "category": "access",
+      "priority": "important",
+      "projectId": "elevator",
+      "title": {
+        "en": "Service elevator · permanent repair permit issued; materials expected",
+        "es": "Elevador de servicio · permiso de reparación permanente emitido; materiales previstos"
+      },
+      "message": {
+        "en": "The City of Miami Beach issued commercial elevator repair permit EVC1026-3372 on November 24, 2026, valid through May 23, 2027. Funding source: insurance proceeds, as reported by MTD. VTS Elevator Services reports that remaining materials are expected on site around Wednesday, December 9. Permanent repairs are estimated to take 2–3 days, with the goal of completion before the holidays. VTS proposes coordinating the work backward from a confirmed morning City inspection to minimize downtime. Regular-hours work and a weekend option are under consideration; the weekend option would target a Monday morning inspection on December 14 or 21, subject to approval and availability. No material delivery, shutdown, work start, inspection booking or return-to-service date for this phase has been confirmed.",
+        "es": "La Ciudad de Miami Beach emitió el permiso comercial de reparación de elevador EVC1026-3372 el 24 de noviembre de 2026, vigente hasta el 23 de mayo de 2027. Fuente de financiación: fondos del seguro, según informa MTD. VTS Elevator Services informa que los materiales restantes se esperan en el edificio alrededor del miércoles 9 de diciembre. La reparación permanente tomaría de 2 a 3 días, con el objetivo de terminar antes de las fiestas. VTS propone coordinar el trabajo a partir de una inspección municipal matutina confirmada para minimizar la interrupción. Se consideran el horario regular y una opción de fin de semana; esta última contemplaría una inspección el lunes 14 o 21 de diciembre por la mañana, sujeta a autorización y disponibilidad. No están confirmados la entrega de materiales, la suspensión del servicio, el inicio, la cita de inspección ni la fecha de retorno al servicio de esta fase."
+      },
+      "residentAction": {
+        "en": "Follow Building Management notices for elevator availability and any planned temporary interruption. The revised work and inspection schedule will be shared when confirmed.",
+        "es": "Siga los avisos de Administración sobre disponibilidad del elevador y cualquier interrupción temporal prevista. Se compartirá el cronograma de trabajos e inspección una vez confirmado."
+      }
+    },
     {
       "id": "corridor-coastal-sampling-2026-12-07",
       "date": "2026-12-07",
@@ -519,15 +538,15 @@
     {
       "id": "elevator",
       "category": "access",
-      "permit": "",
+      "permit": "EVC1026-3372",
       "status": "operational",
       "title": {
         "en": "Service / freight elevator",
         "es": "Elevador de servicio y carga"
       },
       "summary": {
-        "en": "Emergency repair completed and safety tests passed per VTS October 26 confirmation; permanent repair phase remains.",
-        "es": "Reparación de emergencia completada y pruebas satisfactorias según VTS el 26 de octubre; queda una fase de reparación permanente."
+        "en": "The City of Miami Beach issued commercial elevator repair permit EVC1026-3372 on November 24, 2026, valid through May 23, 2027. Funding source: insurance proceeds, as reported by MTD. VTS Elevator Services reports that remaining materials are expected on site around Wednesday, December 9. Permanent repairs are estimated to take 2–3 days, with the goal of completion before the holidays. VTS proposes coordinating the work backward from a confirmed morning City inspection to minimize downtime. Regular-hours work and a weekend option are under consideration; the weekend option would target a Monday morning inspection on December 14 or 21, subject to approval and availability. No material delivery, shutdown, work start, inspection booking or return-to-service date for this phase has been confirmed.",
+        "es": "La Ciudad de Miami Beach emitió el permiso comercial de reparación de elevador EVC1026-3372 el 24 de noviembre de 2026, vigente hasta el 23 de mayo de 2027. Fuente de financiación: fondos del seguro, según informa MTD. VTS Elevator Services informa que los materiales restantes se esperan en el edificio alrededor del miércoles 9 de diciembre. La reparación permanente tomaría de 2 a 3 días, con el objetivo de terminar antes de las fiestas. VTS propone coordinar el trabajo a partir de una inspección municipal matutina confirmada para minimizar la interrupción. Se consideran el horario regular y una opción de fin de semana; esta última contemplaría una inspección el lunes 14 o 21 de diciembre por la mañana, sujeta a autorización y disponibilidad. No están confirmados la entrega de materiales, la suspensión del servicio, el inicio, la cita de inspección ni la fecha de retorno al servicio de esta fase."
       }
     },
     {
@@ -617,8 +636,8 @@
         "es": "¿Está disponible el elevador de servicio?"
       },
       "answer": {
-        "en": "VTS confirmed on October 26 that emergency repairs and required testing had been completed and the elevator was operational at that time. Check with Management for current operational or access restrictions.",
-        "es": "VTS confirmó el 26 de octubre que las reparaciones de emergencia y pruebas habían terminado y que el elevador estaba operativo en ese momento. Consulte con Administración por cualquier restricción actual."
+        "en": "VTS confirmed the elevator returned to operation on October 26 after emergency repairs. Permanent repair permit EVC1026-3372 was issued November 24. Insurance proceeds are the reported funding source. Remaining materials are expected around December 9; a 2–3 day work window and final City inspection remain to be scheduled. Check Management for current availability and confirmed interruptions.",
+        "es": "VTS confirmó que el elevador volvió a operar el 26 de octubre tras reparaciones de emergencia. El permiso de reparación permanente EVC1026-3372 se emitió el 24 de noviembre. La fuente de financiación informada son fondos del seguro. Se esperan materiales alrededor del 9 de diciembre; falta programar una ventana de trabajo de 2 a 3 días y la inspección municipal final. Consulte a Administración por disponibilidad actual e interrupciones confirmadas."
       }
     },
     {

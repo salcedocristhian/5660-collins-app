@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-12-07",
-  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol.",
+  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372.",
   "isVerifiedCalendar": false,
   "timeline": [
     {
@@ -93,6 +93,16 @@
       "length": 1,
       "group": "review",
       "note": "Nov 26 reported possible administrative action; verify"
+    },
+    {
+      "name": {
+        "en": "Elevator repair permit · issued Nov 24",
+        "es": "Permiso de elevador · emitido 24 nov"
+      },
+      "start": 1,
+      "length": 1,
+      "group": "issued",
+      "note": "EVC1026-3372 issued November 24; repair schedule pending"
     }
   ],
   "milestones": [
@@ -207,6 +217,20 @@
         "es": "Fin histórico de la ventana ilustrativa original de dos semanas; no era fecha de terminación. La secuencia ahora se ajusta a la entrega de informes de Air MD."
       },
       "status": "tentative"
+    },
+    {
+      "date": "2026-11-24",
+      "month": "NOV",
+      "day": "24",
+      "title": {
+        "en": "Service elevator · permanent repair permit issued",
+        "es": "Elevador de servicio · permiso de reparación permanente emitido"
+      },
+      "detail": {
+        "en": "City permit EVC1026-3372 issued; expires May 23, 2027.",
+        "es": "Permiso municipal EVC1026-3372 emitido; vence el 23 de mayo de 2027."
+      },
+      "status": "verified"
     },
     {
       "date": "2026-11-26",
@@ -331,6 +355,34 @@
       "detail": {
         "en": "Subject to laboratory turnaround and consultant review. Share with SERVPRO upon receipt; coordinate and publish the revised schedule. Not a confirmed restart date.",
         "es": "Sujeto a los tiempos del laboratorio y revisión del consultor. Compartir con SERVPRO al recibirlo; coordinar y publicar el nuevo cronograma. No es fecha confirmada de reanudación."
+      },
+      "status": "tentative"
+    },
+    {
+      "date": "2026-12-09",
+      "month": "DEC",
+      "day": "09",
+      "title": {
+        "en": "VTS elevator · remaining materials delivery target",
+        "es": "Elevador VTS · entrega prevista de materiales restantes"
+      },
+      "detail": {
+        "en": "Estimated delivery; permanent repairs expected to take 2–3 days. Confirm work and inspection dates before scheduling downtime.",
+        "es": "Entrega estimada; reparaciones permanentes de 2 a 3 días. Confirmar fechas de obra e inspección antes de programar la interrupción."
+      },
+      "status": "tentative"
+    },
+    {
+      "date": "2026-12-14",
+      "month": "DEC",
+      "day": "14",
+      "title": {
+        "en": "VTS · possible weekend-option inspection",
+        "es": "VTS · posible inspección de opción de fin de semana"
+      },
+      "detail": {
+        "en": "December 14 OR 21 are alternative tentative Monday AM targets only if weekend option is authorized and City availability confirmed. No inspection booked.",
+        "es": "El 14 O 21 de diciembre son alternativas tentativas de lunes por la mañana, solo si se autoriza la opción de fin de semana y se confirma disponibilidad municipal. Sin cita confirmada."
       },
       "status": "tentative"
     },
