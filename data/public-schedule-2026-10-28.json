@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-02",
-  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar.",
+  "asOf": "2026-12-07",
+  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol.",
   "isVerifiedCalendar": false,
   "timeline": [
     {
@@ -293,6 +293,48 @@
       "status": "follow-up"
     },
     {
+      "date": "2026-12-07",
+      "month": "DEC",
+      "day": "07",
+      "title": {
+        "en": "SERVPRO hallway remediation · temporary pause",
+        "es": "Remediación de pasillos SERVPRO · pausa temporal"
+      },
+      "detail": {
+        "en": "Coastal mobilized for building-wide sampling. SERVPRO hallway mold remediation is paused pending the written protocol.",
+        "es": "Coastal acudió para el muestreo en todos los pisos. La remediación de moho de SERVPRO en pasillos queda en pausa hasta recibir el protocolo escrito."
+      },
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-08",
+      "month": "DEC",
+      "day": "08",
+      "title": {
+        "en": "Coastal samples · laboratory submission target",
+        "es": "Muestras de Coastal · envío previsto al laboratorio"
+      },
+      "detail": {
+        "en": "Planned submission; completion not yet confirmed.",
+        "es": "Envío previsto; aún no confirmado."
+      },
+      "status": "tentative"
+    },
+    {
+      "date": "2026-12-09",
+      "month": "DEC",
+      "day": "09",
+      "title": {
+        "en": "Coastal remediation protocol · tentative report delivery",
+        "es": "Protocolo de Coastal · entrega tentativa del informe"
+      },
+      "detail": {
+        "en": "Subject to laboratory turnaround and consultant review. Share with SERVPRO upon receipt; coordinate and publish the revised schedule. Not a confirmed restart date.",
+        "es": "Sujeto a los tiempos del laboratorio y revisión del consultor. Compartir con SERVPRO al recibirlo; coordinar y publicar el nuevo cronograma. No es fecha confirmada de reanudación."
+      },
+      "status": "tentative"
+    },
+    {
       "date": "2027-03-17",
       "month": "MAR",
       "day": "17",
@@ -334,8 +376,8 @@
     }
   ],
   "scheduleNotice": {
-    "en": "Remediation and final flooring follow different timelines. Planned carpet removal is being advanced in other areas during Air MD reporting windows; floor-specific access and protection require confirmation. The team discussed an approximately 17-week remediation plan, but this is a planning projection, not a final flooring or sprinkler completion date. Flooring selection and ordering remain pending. SERVPRO daily field reports dated December 1 and 2, 2026 (project 26-0698 MLD) report carpet and padding removal, tack strip and nail removal, debris collection, antimicrobial cleaning and encapsulation of affected subfloor areas as 100% complete on Floors 6, 7 and 8. Floor 6 was reported complete December 1; Floor 7 advanced from 35% on December 1 to 100% on December 2; Floor 8 was reported complete December 2. This is completion of the reported scope only, not environmental clearance, drywall completion or final flooring installation.",
-    "es": "La remediación y el piso definitivo tienen cronogramas distintos. Se adelanta el retiro de alfombra previsto en otras áreas durante la espera de informes de Air MD; se deben confirmar acceso y protección por piso. El equipo habló de un plan de remediación de unas 17 semanas, una proyección que no es fecha de fin del piso definitivo ni de los rociadores. La selección y el pedido del piso siguen pendientes. Los reportes diarios de SERVPRO del 1 y 2 de diciembre de 2026 (proyecto 26-0698 MLD) reportan al 100% el retiro de alfombra, padding, tack strips y clavos, retiro de escombros, limpieza antimicrobiana y encapsulación de áreas afectadas del subfloor en los pisos 6, 7 y 8. El piso 6 se reportó completo el 1 de diciembre; el piso 7 pasó del 35% el 1 de diciembre al 100% el 2 de diciembre; el piso 8 se reportó completo el 2 de diciembre. El porcentaje corresponde únicamente al alcance reportado, no al clearance ambiental, drywall o instalación del piso definitivo."
+    "en": "SERVPRO has temporarily paused hallway mold remediation activities pending Coastal Indoor Environmental Consultants’ written report. The report is expected to establish the definitive remediation protocol for the remaining hallway work. Once received, the report will be shared with SERVPRO, which will coordinate resumption in accordance with Coastal’s instructions. The revised work schedule will be published promptly in this app once coordinated. No restart date is confirmed. Remediation and final flooring follow different timelines. The earlier plan to advance carpet removal during Air MD reporting windows is superseded by this temporary pause. The previously discussed 17-week remediation projection is historical and subject to revision; it is not a confirmed completion date. Flooring selection and ordering remain pending. SERVPRO daily field reports dated December 1 and 2, 2026 (project 26-0698 MLD) report carpet and padding removal, tack strip and nail removal, debris collection, antimicrobial cleaning and encapsulation of affected subfloor areas as 100% complete on Floors 6, 7 and 8. Floor 6 was reported complete December 1; Floor 7 advanced from 35% on December 1 to 100% on December 2; Floor 8 was reported complete December 2. This is completion of the reported scope only, not environmental clearance, drywall completion or final flooring installation.",
+    "es": "SERVPRO ha suspendido temporalmente las actividades de remediación de moho en los pasillos a la espera del informe escrito de Coastal Indoor Environmental Consultants. Se espera que el informe establezca el protocolo definitivo de remediación para los trabajos restantes. Una vez recibido, se compartirá con SERVPRO para coordinar la reanudación conforme a las instrucciones de Coastal. El cronograma actualizado se publicará de inmediato en esta aplicación una vez coordinado. No hay fecha confirmada de reanudación. La remediación y el piso definitivo tienen cronogramas distintos. El plan anterior de adelantar el retiro de alfombra durante la espera de informes de Air MD queda sustituido por esta pausa temporal. La proyección anterior de unas 17 semanas es histórica y está sujeta a revisión; no es una fecha confirmada de terminación. La selección y el pedido del piso siguen pendientes. Los reportes diarios de SERVPRO del 1 y 2 de diciembre de 2026 (proyecto 26-0698 MLD) reportan al 100% el retiro de alfombra, padding, tack strips y clavos, retiro de escombros, limpieza antimicrobiana y encapsulación de áreas afectadas del subfloor en los pisos 6, 7 y 8. El piso 6 se reportó completo el 1 de diciembre; el piso 7 pasó del 35% el 1 de diciembre al 100% el 2 de diciembre; el piso 8 se reportó completo el 2 de diciembre. El porcentaje corresponde únicamente al alcance reportado, no al clearance ambiental, drywall o instalación del piso definitivo."
   },
   "carpetFieldReports": {
     "project": "26-0698 MLD",
