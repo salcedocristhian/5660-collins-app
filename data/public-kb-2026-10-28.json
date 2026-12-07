@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "20261207-elevator-permit-v23",
-  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status. December 7 MTD gym fire alarm coordination update. December 7 MTD update on Coastal environmental sampling. December 7 MTD update confirming temporary hallway remediation pause. December 4 Class V package supplied by MTD on December 7. December 7 VTS correspondence, City elevator permit EVC1026-3372 issued November 24 and MTD funding confirmation.",
+  "version": "20261207-relats-engineering-v24",
+  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status. December 7 MTD gym fire alarm coordination update. December 7 MTD update on Coastal environmental sampling. December 7 MTD update confirming temporary hallway remediation pause. December 4 Class V package supplied by MTD on December 7. December 7 VTS correspondence, City elevator permit EVC1026-3372 issued November 24 and MTD funding confirmation. December 7 MTD coordination update on Relats Engineering package.",
   "asOf": "2026-12-07",
   "isLiveSync": false,
-  "notice": "December 2 field-report update. Floor-specific carpet removal and treatment are documented on Floors 6–8. Not a live City or Google Drive sync. Gym electrical preparation and fire alarm coordination updated December 7. Coastal environmental sampling across building floors reported December 7; laboratory reports pending. SERVPRO hallway remediation paused pending Coastal’s written protocol; revised schedule pending. Class V temporary garage flood relief application package prepared; submittal and issuance not confirmed. Service elevator permanent repair permit issued; materials and scheduling pending.",
+  "notice": "December 2 field-report update. Floor-specific carpet removal and treatment are documented on Floors 6–8. Not a live City or Google Drive sync. Gym electrical preparation and fire alarm coordination updated December 7. Coastal environmental sampling across building floors reported December 7; laboratory reports pending. SERVPRO hallway remediation paused pending Coastal’s written protocol; revised schedule pending. Class V temporary garage flood relief application package prepared; submittal and issuance not confirmed. Service elevator permanent repair permit issued; materials and scheduling pending. Relats engineering package expected December 11; delivery pending.",
   "projects": [
     {
       "id": "corridor",
@@ -135,19 +135,19 @@
         "es": "Presurización de escaleras y dampers"
       },
       "status": {
-        "en": "Relats design development · target early December",
-        "es": "Diseño en desarrollo por Relats · meta principios de diciembre"
+        "en": "Engineering package expected Dec 11 · delivery pending",
+        "es": "Paquete de ingeniería previsto para el 11 dic. · entrega pendiente"
       },
       "summary": {
-        "en": "Relats is developing pressurization of both stairways, controlled pressure relief and a coordinated corridor smoke-extraction concept. Existing chases/plenum and access through common areas are being evaluated; equipment, damper arrangement, emergency power, airflows and routing remain subject to detailed engineering and AHJ review. The engineering package is targeted for early December 2026, not a confirmed installation date.",
-        "es": "Relats desarrolla la presurización de ambas escaleras, alivio controlado de presión y un concepto coordinado de extracción de humo de pasillos. Se evalúan ductos/plenum existentes y rutas por áreas comunes; equipos, dampers, energía de emergencia, caudales y trazados requieren ingeniería detallada y revisión del AHJ. El paquete de ingeniería tiene meta para principios de diciembre de 2026, no una fecha de instalación confirmada."
+        "en": "Relats is developing pressurization of both stairways, controlled pressure relief and a coordinated corridor smoke-extraction concept. Existing chases/plenum and access through common areas are being evaluated; equipment, damper arrangement, emergency power, airflows and routing remain subject to detailed engineering and AHJ review. Relats Engineering is expected to deliver the engineering package for the coordinated stair pressurization and hallway smoke-control project on Friday, December 11, 2026, according to MTD’s December 7 coordination update. Once received, the project team will review the design package, coordinate the applicable permitting and approvals, and evaluate interfaces with hallway restoration before establishing the construction schedule. Delivery remains pending; this is an engineering milestone, not a confirmed installation date or permit approval.",
+        "es": "Relats desarrolla la presurización de ambas escaleras, alivio controlado de presión y un concepto coordinado de extracción de humo de pasillos. Se evalúan ductos/plenum existentes y rutas por áreas comunes; equipos, dampers, energía de emergencia, caudales y trazados requieren ingeniería detallada y revisión del AHJ. Según la actualización de coordinación de MTD del 7 de diciembre, se espera que Relats Engineering entregue el paquete de ingeniería del proyecto coordinado de presurización de escaleras y control de humo en pasillos el viernes 11 de diciembre de 2026. Una vez recibido, el equipo revisará el diseño, coordinará los permisos y aprobaciones aplicables y evaluará las interfaces con la restauración de pasillos antes de establecer el cronograma de construcción. La entrega sigue pendiente; es un hito de ingeniería, no una fecha confirmada de instalación ni una aprobación del permiso."
       },
       "next": {
-        "en": "Coordinate preliminary damper-access locations with hallway drywall restoration to minimize rework; receive engineered package, reviews, permits and construction proposals before setting installation dates.",
-        "es": "Coordinar accesos previstos a dampers con la reconstrucción de drywall para reducir retrabajos; obtener ingeniería, revisiones, permisos y propuestas antes de fijar fechas de instalación."
+        "en": "Follow up with Relats on Friday, December 11; obtain the engineering package, confirm completeness and review requirements, coordinate corridor interfaces and applicable permit submission. Installation dates remain unconfirmed.",
+        "es": "Dar seguimiento a Relats el viernes 11 de diciembre; obtener el paquete de ingeniería, confirmar su integridad y requisitos de revisión, coordinar interfaces con los pasillos y la radicación de permisos aplicables. No hay fechas de instalación confirmadas."
       },
       "permit": "",
-      "asOf": "2026-11-06"
+      "asOf": "2026-12-07"
     },
     {
       "id": "garage",
@@ -745,8 +745,8 @@
         "es": "¿Cuál es el estado del diseño de presurización de escaleras?"
       },
       "answer": {
-        "en": "Relats is developing dual-stair pressurization with pressure relief and coordinated corridor extraction. The design package is targeted for early December 2026. No construction start or final damper configuration is approved or confirmed.",
-        "es": "Relats desarrolla la presurización de ambas escaleras con alivio de presión y extracción coordinada en pasillos. El paquete de diseño se espera para principios de diciembre de 2026. No hay inicio de obra ni configuración final de dampers aprobada o confirmada."
+        "en": "Relats Engineering is expected to deliver its coordinated pressurization and hallway smoke-control engineering package on Friday, December 11, 2026. Delivery, design review, applicable permitting and construction scheduling remain pending. No final installation or damper configuration approval is confirmed.",
+        "es": "Se espera que Relats Engineering entregue el paquete coordinado de ingeniería de presurización y control de humo en pasillos el viernes 11 de diciembre de 2026. Están pendientes la entrega, revisión del diseño, permisos aplicables y programación de construcción. No se ha confirmado la aprobación de instalación ni de la configuración definitiva de dampers."
       }
     },
     {

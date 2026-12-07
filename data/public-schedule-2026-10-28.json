@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-12-07",
-  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372.",
+  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372. December 7 MTD coordination reports Relats package delivery target December 11.",
   "isVerifiedCalendar": false,
   "timeline": [
     {
@@ -82,7 +82,7 @@
       "start": 2,
       "length": 1,
       "group": "notfiled",
-      "note": "Engineering package targeted early December 2026; design only, no approved construction date."
+      "note": "Engineering package expected December 11, 2026; receipt, review and permitting pending. No approved construction date."
     },
     {
       "name": {
@@ -269,8 +269,8 @@
         "es": "Ingeniería de escaleras Relats · meta principios de diciembre"
       },
       "detail": {
-        "en": "Early December planning TARGET for engineered design package; specific delivery day, City review and construction start are not confirmed.",
-        "es": "Meta tentativa de principios de diciembre para el paquete de ingeniería; no hay día exacto, revisión municipal ni comienzo de obra confirmados."
+        "en": "Earlier planning target superseded by the December 7 coordination update identifying Friday, December 11 as the expected delivery date. Neither delivery nor construction is confirmed.",
+        "es": "Meta anterior sustituida por la actualización del 7 de diciembre, que identifica el viernes 11 de diciembre como fecha prevista de entrega. No se confirma entrega ni construcción."
       },
       "status": "tentative"
     },
@@ -369,6 +369,20 @@
       "detail": {
         "en": "Estimated delivery; permanent repairs expected to take 2–3 days. Confirm work and inspection dates before scheduling downtime.",
         "es": "Entrega estimada; reparaciones permanentes de 2 a 3 días. Confirmar fechas de obra e inspección antes de programar la interrupción."
+      },
+      "status": "tentative"
+    },
+    {
+      "date": "2026-12-11",
+      "month": "DEC",
+      "day": "11",
+      "title": {
+        "en": "Relats Engineering · design package delivery target",
+        "es": "Relats Engineering · entrega prevista del paquete de diseño"
+      },
+      "detail": {
+        "en": "Expected engineering package for coordinated stair pressurization and hallway smoke control. Receipt, review and permitting pending; not an installation date.",
+        "es": "Paquete de ingeniería previsto para la presurización de escaleras y control de humo en pasillos. Pendientes recepción, revisión y permisos; no es fecha de instalación."
       },
       "status": "tentative"
     },

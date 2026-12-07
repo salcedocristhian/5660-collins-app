@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "20261207-elevator-permit-v23",
+  "version": "20261207-relats-engineering-v24",
   "updatedAt": "2026-12-07",
   "approvalStatus": "draft",
   "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses.",
@@ -296,11 +296,13 @@
       "group": "notfiled",
       "scope": "Stair pressurization / dampers",
       "number": "Not assigned",
-      "status": "Engineering in progress",
-      "next": "Jan–Feb 2027, est.",
+      "status": "Engineering package expected December 11, 2026; permit not filed/confirmed",
+      "next": "Receive Relats design package Dec 11 (target); review and coordinate applicable permit submission.",
       "bond": "TBD",
       "duration": "4–6 months, est.",
-      "completion": "Q3 2027, est."
+      "completion": "Q3 2027, est.",
+      "asOf": "2026-12-07",
+      "note": "December 7 MTD coordination update: engineering package expected Friday, December 11; receipt and approvals pending."
     },
     {
       "id": "gymalarm",
@@ -423,6 +425,7 @@
     "Jany Martinez (Sciens | Empire Division), RE: FIRE ALARM APPLICATION email received Nov 3, 2026; FP1126-7824 supplied; City issuance unverified",
     "Building Permit Card BC2628687 dated 11/06/2026 (supplied Nov 6, 2026)",
     "City of Miami Beach Building Permit and Inspection Record, MEC2605440, dated 11/10/2026 (supplied Nov 16, 2026; original PDF repository upload pending)",
-    "City of Miami Beach Work Permit EVC1026-3372 issued 11/24/2026; VTS status correspondence supplied Dec 7; MTD reports insurance funding."
+    "City of Miami Beach Work Permit EVC1026-3372 issued 11/24/2026; VTS status correspondence supplied Dec 7; MTD reports insurance funding.",
+    "MTD coordination update December 7, 2026: Relats Engineering package delivery expected December 11."
   ]
 }

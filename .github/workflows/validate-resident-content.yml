@@ -66,6 +66,9 @@ jobs:
           elevator_notice = next(x for x in notices['notices'] if x['id']=='elevator-permanent-repairs-2026-12-07')
           assert 'insurance proceeds' in elevator_notice['message']['en'] and '2–3 days' in elevator_notice['message']['en']
           assert any(x['date']=='2026-12-09' and 'VTS' in x['title']['en'] for x in schedule['milestones'])
+          relats = next(x for x in notices['notices'] if x['id']=='relats-pressurization-package-2026-12-07')
+          assert 'December 11' in relats['message']['en'] and 'Delivery remains pending' in relats['message']['en']
+          assert any(x['date']=='2026-12-11' and 'Relats' in x['title']['en'] and x['status']=='tentative' for x in schedule['milestones'])
           assert notices['approvalStatus']=='draft'
           assert any(x['id']=='corridor-containment-sidea-field-2026-11-13' for x in notices['notices'])
           assert any(x['id']=='firewatch-weekend-2026-11-13' and 'November 14' in x['message']['en'] for x in notices['notices'])

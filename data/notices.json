@@ -1,15 +1,34 @@
 {
   "schemaVersion": 1,
-  "version": "20261207-elevator-permit-v23",
+  "version": "20261207-relats-engineering-v24",
   "publishedAt": "2026-12-07",
   "approvalStatus": "draft",
-  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review. December 7 gym update based on MTD's reported electrical preparation and GENSET coordination; no installation date or reopening confirmed. December 7 Coastal sampling visit reported by MTD; collection completion, laboratory submission and report delivery are pending confirmation. MTD reports SERVPRO hallway mold remediation temporarily paused pending Coastal’s written protocol; restart and revised schedule not yet confirmed. Class V package information is based on six PDFs dated December 4; signature, submission and permit issuance pending. No discharge authorization implied. Project tracking shows dated posts by project, including related scopes; undated projects are not assigned artificial publication dates. December 7 VTS correspondence and supplied City elevator permit; insurance funding reported by MTD. Dates for permanent repairs remain tentative.",
+  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review. December 7 gym update based on MTD's reported electrical preparation and GENSET coordination; no installation date or reopening confirmed. December 7 Coastal sampling visit reported by MTD; collection completion, laboratory submission and report delivery are pending confirmation. MTD reports SERVPRO hallway mold remediation temporarily paused pending Coastal’s written protocol; restart and revised schedule not yet confirmed. Class V package information is based on six PDFs dated December 4; signature, submission and permit issuance pending. No discharge authorization implied. Project tracking shows dated posts by project, including related scopes; undated projects are not assigned artificial publication dates. December 7 VTS correspondence and supplied City elevator permit; insurance funding reported by MTD. Dates for permanent repairs remain tentative. December 7 MTD reports Relats Engineering delivery target December 11; receipt and approvals unconfirmed.",
   "property": {
     "name": "5660 Collins Avenue",
     "location": "Miami Beach, Florida",
     "managementEmail": "Manager@5660condo.com"
   },
   "notices": [
+    {
+      "id": "relats-pressurization-package-2026-12-07",
+      "date": "2026-12-07",
+      "category": "life-safety",
+      "priority": "normal",
+      "projectId": "pressurization",
+      "title": {
+        "en": "Relats Engineering · pressurization design package expected Friday",
+        "es": "Relats Engineering · paquete de diseño de presurización previsto para el viernes"
+      },
+      "message": {
+        "en": "Relats Engineering is expected to deliver the engineering package for the coordinated stair pressurization and hallway smoke-control project on Friday, December 11, 2026, according to MTD’s December 7 coordination update. Once received, the project team will review the design package, coordinate the applicable permitting and approvals, and evaluate interfaces with hallway restoration before establishing the construction schedule. Delivery remains pending; this is an engineering milestone, not a confirmed installation date or permit approval.",
+        "es": "Según la actualización de coordinación de MTD del 7 de diciembre, se espera que Relats Engineering entregue el paquete de ingeniería del proyecto coordinado de presurización de escaleras y control de humo en pasillos el viernes 11 de diciembre de 2026. Una vez recibido, el equipo revisará el diseño, coordinará los permisos y aprobaciones aplicables y evaluará las interfaces con la restauración de pasillos antes de establecer el cronograma de construcción. La entrega sigue pendiente; es un hito de ingeniería, no una fecha confirmada de instalación ni una aprobación del permiso."
+      },
+      "residentAction": {
+        "en": "No resident action required. Construction and access notices will be shared when confirmed.",
+        "es": "No se requiere acción de los residentes. Se compartirán avisos de construcción y acceso cuando se confirmen."
+      }
+    },
     {
       "id": "elevator-permanent-repairs-2026-12-07",
       "date": "2026-12-07",
@@ -517,8 +536,8 @@
         "es": "Presurización de escaleras y control de humo"
       },
       "summary": {
-        "en": "Relats is developing dual-stair pressurization, pressure-relief and corridor extraction concepts, with engineering package targeted early December 2026. Final design, review, permits and installation dates pending.",
-        "es": "Relats desarrolla conceptos de presurización de ambas escaleras, alivio de presión y extracción de pasillos, con meta de ingeniería para principios de diciembre de 2026. Pendientes diseño final, revisión, permisos y fechas de instalación."
+        "en": "Relats Engineering is expected to deliver the engineering package for the coordinated stair pressurization and hallway smoke-control project on Friday, December 11, 2026, according to MTD’s December 7 coordination update. Once received, the project team will review the design package, coordinate the applicable permitting and approvals, and evaluate interfaces with hallway restoration before establishing the construction schedule. Delivery remains pending; this is an engineering milestone, not a confirmed installation date or permit approval.",
+        "es": "Según la actualización de coordinación de MTD del 7 de diciembre, se espera que Relats Engineering entregue el paquete de ingeniería del proyecto coordinado de presurización de escaleras y control de humo en pasillos el viernes 11 de diciembre de 2026. Una vez recibido, el equipo revisará el diseño, coordinará los permisos y aprobaciones aplicables y evaluará las interfaces con la restauración de pasillos antes de establecer el cronograma de construcción. La entrega sigue pendiente; es un hito de ingeniería, no una fecha confirmada de instalación ni una aprobación del permiso."
       }
     },
     {
@@ -724,8 +743,8 @@
         "es": "¿Qué sucede con la presurización de las escaleras?"
       },
       "answer": {
-        "en": "Relats is developing the design for both stairways and related corridor smoke extraction. Engineering is targeted for early December 2026. That is not an installation date; permitting, approvals and construction scheduling are pending.",
-        "es": "Relats desarrolla el diseño de ambas escaleras y la extracción de humo de pasillos. La meta de ingeniería es principios de diciembre de 2026. No es fecha de instalación; faltan permisos, aprobaciones y programación de construcción."
+        "en": "Relats Engineering is expected to deliver its coordinated pressurization and hallway smoke-control engineering package on Friday, December 11, 2026. Delivery, design review, applicable permitting and construction scheduling remain pending. No final installation or damper configuration approval is confirmed.",
+        "es": "Se espera que Relats Engineering entregue el paquete coordinado de ingeniería de presurización y control de humo en pasillos el viernes 11 de diciembre de 2026. Están pendientes la entrega, revisión del diseño, permisos aplicables y programación de construcción. No se ha confirmado la aprobación de instalación ni de la configuración definitiva de dampers."
       }
     },
     {
