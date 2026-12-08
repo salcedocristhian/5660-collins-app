@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "20261207-relats-engineering-v24",
-  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status. December 7 MTD gym fire alarm coordination update. December 7 MTD update on Coastal environmental sampling. December 7 MTD update confirming temporary hallway remediation pause. December 4 Class V package supplied by MTD on December 7. December 7 VTS correspondence, City elevator permit EVC1026-3372 issued November 24 and MTD funding confirmation. December 7 MTD coordination update on Relats Engineering package.",
-  "asOf": "2026-12-07",
+  "version": "20261208-chiller-pump-permit-v25",
+  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status. December 7 MTD gym fire alarm coordination update. December 7 MTD update on Coastal environmental sampling. December 7 MTD update confirming temporary hallway remediation pause. December 4 Class V package supplied by MTD on December 7. December 7 VTS correspondence, City elevator permit EVC1026-3372 issued November 24 and MTD funding confirmation. December 7 MTD coordination update on Relats Engineering package. December 8 permit record synchronization; City permit card MEC2605440 dated November 10, previously supplied November 16.",
+  "asOf": "2026-12-08",
   "isLiveSync": false,
-  "notice": "December 2 field-report update. Floor-specific carpet removal and treatment are documented on Floors 6–8. Not a live City or Google Drive sync. Gym electrical preparation and fire alarm coordination updated December 7. Coastal environmental sampling across building floors reported December 7; laboratory reports pending. SERVPRO hallway remediation paused pending Coastal’s written protocol; revised schedule pending. Class V temporary garage flood relief application package prepared; submittal and issuance not confirmed. Service elevator permanent repair permit issued; materials and scheduling pending. Relats engineering package expected December 11; delivery pending.",
+  "notice": "December 2 field-report update. Floor-specific carpet removal and treatment are documented on Floors 6–8. Not a live City or Google Drive sync. Gym electrical preparation and fire alarm coordination updated December 7. Coastal environmental sampling across building floors reported December 7; laboratory reports pending. SERVPRO hallway remediation paused pending Coastal’s written protocol; revised schedule pending. Class V temporary garage flood relief application package prepared; submittal and issuance not confirmed. Service elevator permanent repair permit issued; materials and scheduling pending. Relats engineering package expected December 11; delivery pending. Chiller pump permit MEC2605440 issued November 10; inspection results unverified.",
   "projects": [
     {
       "id": "corridor",
@@ -443,18 +443,18 @@
         "es": "Chiller y controles mecánicos"
       },
       "status": {
-        "en": "Verification pending",
-        "es": "Verificación pendiente"
+        "en": "Pump permit issued · inspections to verify",
+        "es": "Permiso de bombas emitido · inspecciones por verificar"
       },
       "summary": {
-        "en": "Trane and communications vendors were coordinating equipment connectivity. Management reported a chiller-pump permit application but no official City number or receipt was available for independent verification. A completed or issued permit cannot be presumed.",
-        "es": "Trane y proveedores coordinaban conectividad de equipos. Administración reportó una solicitud de permiso para bombas, pero no hay número municipal ni recibo verificado. No se debe presumir permiso emitido."
+        "en": "City of Miami Beach permit MEC2605440 was issued November 10, 2026, to Trane US Inc. (CAC023485) for replacement of four 15 HP chiller pumps. The permit card lists Mechanical Rough (1430), Fire Final (3099) and Mechanical Final (1499). Inspection dates and results, work completion, and permits for other chiller mechanical, electrical or controls work remain unverified.",
+        "es": "El permiso MEC2605440 de la Ciudad de Miami Beach fue emitido el 10 de noviembre de 2026 a Trane US Inc. (CAC023485) para reemplazar cuatro bombas de chiller de 15 HP. La tarjeta del permiso indica las inspecciones Mechanical Rough (1430), Fire Final (3099) y Mechanical Final (1499). No se han verificado fechas ni resultados de inspecciones, finalización de obra ni permisos de otros trabajos mecánicos, eléctricos o de controles del chiller."
       },
       "next": {
-        "en": "Confirm permit number and official City status; coordinate a single approved controls/communications layout.",
-        "es": "Confirmar número y estado municipal y coordinar un solo diseño aprobado de comunicaciones."
+        "en": "Confirm inspection scheduling and results with Trane and the City; verify other mechanical, electrical and controls permits separately.",
+        "es": "Confirmar con Trane y la Ciudad la programación y resultados de inspecciones; verificar por separado otros permisos mecánicos, eléctricos y de controles."
       },
-      "permit": ""
+      "permit": "MEC2605440"
     },
     {
       "id": "planters",

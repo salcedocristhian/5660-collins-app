@@ -69,6 +69,12 @@ jobs:
           relats = next(x for x in notices['notices'] if x['id']=='relats-pressurization-package-2026-12-07')
           assert 'December 11' in relats['message']['en'] and 'Delivery remains pending' in relats['message']['en']
           assert any(x['date']=='2026-12-11' and 'Relats' in x['title']['en'] and x['status']=='tentative' for x in schedule['milestones'])
+          pump = next(x for x in permits['items'] if x['id']=='chillerpump')
+          assert pump['number']=='MEC2605440' and pump['group']=='issued' and 'November 10' in pump['status']
+          chiller = next(x for x in kb['projects'] if x['id']=='chiller')
+          assert chiller['permit']=='MEC2605440' and 'four 15 HP' in chiller['summary']['en'] and 'unverified' in chiller['summary']['en']
+          assert any(x['id']=='chiller-pump-permit-issued-2026-12-08' and x['projectId']=='chiller' for x in notices['notices'])
+          assert "id:'chillerpump',scope:'Chiller pump replacement',number:'MEC2605440',group:'issued'" in js
           assert notices['approvalStatus']=='draft'
           assert any(x['id']=='corridor-containment-sidea-field-2026-11-13' for x in notices['notices'])
           assert any(x['id']=='firewatch-weekend-2026-11-13' and 'November 14' in x['message']['en'] for x in notices['notices'])

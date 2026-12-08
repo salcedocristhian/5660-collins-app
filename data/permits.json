@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "20261207-relats-engineering-v24",
-  "updatedAt": "2026-12-07",
+  "version": "20261208-chiller-pump-permit-v25",
+  "updatedAt": "2026-12-08",
   "approvalStatus": "draft",
-  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses.",
+  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified.",
   "display": {
     "showCodeCases": false
   },
@@ -367,7 +367,8 @@
         "receivedDate": "2026-11-16",
         "repositoryPdfUploaded": false,
         "submittalRecord": "submittals/chiller-pumps/MEC2605440.md"
-      }
+      },
+      "asOf": "2026-12-08"
     },
     {
       "id": "elss",

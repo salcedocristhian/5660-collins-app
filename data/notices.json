@@ -1,15 +1,34 @@
 {
   "schemaVersion": 1,
-  "version": "20261207-relats-engineering-v24",
-  "publishedAt": "2026-12-07",
+  "version": "20261208-chiller-pump-permit-v25",
+  "publishedAt": "2026-12-08",
   "approvalStatus": "draft",
-  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review. December 7 gym update based on MTD's reported electrical preparation and GENSET coordination; no installation date or reopening confirmed. December 7 Coastal sampling visit reported by MTD; collection completion, laboratory submission and report delivery are pending confirmation. MTD reports SERVPRO hallway mold remediation temporarily paused pending Coastal’s written protocol; restart and revised schedule not yet confirmed. Class V package information is based on six PDFs dated December 4; signature, submission and permit issuance pending. No discharge authorization implied. Project tracking shows dated posts by project, including related scopes; undated projects are not assigned artificial publication dates. December 7 VTS correspondence and supplied City elevator permit; insurance funding reported by MTD. Dates for permanent repairs remain tentative. December 7 MTD reports Relats Engineering delivery target December 11; receipt and approvals unconfirmed.",
+  "approvalNote": "December 1 and 2 SERVPRO daily reports document floor-specific carpet removal and treatment. Management approval remains pending; no push notification sent. Photo gallery assets supplied separately for review. December 7 gym update based on MTD's reported electrical preparation and GENSET coordination; no installation date or reopening confirmed. December 7 Coastal sampling visit reported by MTD; collection completion, laboratory submission and report delivery are pending confirmation. MTD reports SERVPRO hallway mold remediation temporarily paused pending Coastal’s written protocol; restart and revised schedule not yet confirmed. Class V package information is based on six PDFs dated December 4; signature, submission and permit issuance pending. No discharge authorization implied. Project tracking shows dated posts by project, including related scopes; undated projects are not assigned artificial publication dates. December 7 VTS correspondence and supplied City elevator permit; insurance funding reported by MTD. Dates for permanent repairs remain tentative. December 7 MTD reports Relats Engineering delivery target December 11; receipt and approvals unconfirmed. December 8 synchronization of existing Trane pump permit MEC2605440; no inspection results or completion confirmed. No push notification sent.",
   "property": {
     "name": "5660 Collins Avenue",
     "location": "Miami Beach, Florida",
     "managementEmail": "Manager@5660condo.com"
   },
   "notices": [
+    {
+      "id": "chiller-pump-permit-issued-2026-12-08",
+      "date": "2026-12-08",
+      "category": "infrastructure",
+      "priority": "normal",
+      "projectId": "chiller",
+      "title": {
+        "en": "Trane chiller pump replacement · permit issued",
+        "es": "Reemplazo de bombas del chiller por Trane · permiso emitido"
+      },
+      "message": {
+        "en": "City of Miami Beach permit MEC2605440 was issued November 10, 2026, to Trane US Inc. (CAC023485) for replacement of four 15 HP chiller pumps. The permit card lists Mechanical Rough (1430), Fire Final (3099) and Mechanical Final (1499). Inspection dates and results, work completion, and permits for other chiller mechanical, electrical or controls work remain unverified.",
+        "es": "El permiso MEC2605440 de la Ciudad de Miami Beach fue emitido el 10 de noviembre de 2026 a Trane US Inc. (CAC023485) para reemplazar cuatro bombas de chiller de 15 HP. La tarjeta del permiso indica las inspecciones Mechanical Rough (1430), Fire Final (3099) y Mechanical Final (1499). No se han verificado fechas ni resultados de inspecciones, finalización de obra ni permisos de otros trabajos mecánicos, eléctricos o de controles del chiller."
+      },
+      "residentAction": {
+        "en": "No resident action required. Inspection or access notices will be shared when confirmed.",
+        "es": "No se requiere acción de los residentes. Se compartirán avisos de inspección o acceso cuando se confirmen."
+      }
+    },
     {
       "id": "relats-pressurization-package-2026-12-07",
       "date": "2026-12-07",
@@ -599,15 +618,15 @@
     {
       "id": "chiller",
       "category": "infrastructure",
-      "permit": "",
+      "permit": "MEC2605440",
       "status": "in-progress",
       "title": {
         "en": "Chiller / communications",
         "es": "Chiller y comunicaciones"
       },
       "summary": {
-        "en": "Cooling tower network connection was reported completed; basement controller connection requirements are under coordination.",
-        "es": "Se informó la conexión de red en la torre de enfriamiento; sigue la coordinación de los requisitos de los controladores del sótano."
+        "en": "Cooling tower network connection was reported completed; basement controller connection requirements are under coordination. City of Miami Beach permit MEC2605440 was issued November 10, 2026, to Trane US Inc. (CAC023485) for replacement of four 15 HP chiller pumps. The permit card lists Mechanical Rough (1430), Fire Final (3099) and Mechanical Final (1499). Inspection dates and results, work completion, and permits for other chiller mechanical, electrical or controls work remain unverified.",
+        "es": "Se informó la conexión de red en la torre de enfriamiento; sigue la coordinación de los requisitos de los controladores del sótano. El permiso MEC2605440 de la Ciudad de Miami Beach fue emitido el 10 de noviembre de 2026 a Trane US Inc. (CAC023485) para reemplazar cuatro bombas de chiller de 15 HP. La tarjeta del permiso indica las inspecciones Mechanical Rough (1430), Fire Final (3099) y Mechanical Final (1499). No se han verificado fechas ni resultados de inspecciones, finalización de obra ni permisos de otros trabajos mecánicos, eléctricos o de controles del chiller."
       }
     },
     {
