@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "20261208-chiller-pump-permit-v25",
-  "updatedAt": "2026-12-08",
+  "version": "20261209-elevator-firewatch-v26",
+  "updatedAt": "2026-12-09",
   "approvalStatus": "draft",
   "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified.",
   "display": {
@@ -131,12 +131,12 @@
       "group": "issued",
       "scope": "Service / freight elevator · permanent repairs",
       "number": "EVC1026-3372",
-      "status": "Issued November 24, 2026 · expires May 23, 2027",
-      "next": "Materials expected around December 9; 2–3 days of repairs and City inspection to be coordinated. Funding: insurance proceeds (MTD-reported).",
-      "duration": "2–3 days estimated",
-      "completion": "Before holidays — target only",
-      "note": "City of Miami Beach Work Permit EVC1026-3372, Elevator - Commercial, contractor Vertical Transportation Services, LLC. Applied October 28; issued November 24, 2026; expires May 23, 2027. Permit scope includes a new pit inspection station, pit flood device, pit stop switch, governor rope, final limit switch and pit GFCI; refurbishment of the governor tail sheave, pit buffer and counterweight buffer. Funding source: insurance proceeds, as reported by MTD. No work completion or inspection acceptance is confirmed.",
-      "asOf": "2026-12-07",
+      "status": "Issued November 24, 2026 · shutdown begins December 18 at 6:00 p.m.",
+      "next": "Freight elevator will be out of service beginning Friday, December 18, 2026 at 6:00 p.m. through completion of refurbishment and final City of Miami Beach inspection.",
+      "duration": "From December 18 at 6:00 p.m. until work completion and final City inspection approval",
+      "completion": "Return to service pending completed work and final City inspection",
+      "note": "City of Miami Beach Work Permit EVC1026-3372, Elevator - Commercial, contractor Vertical Transportation Services, LLC (ID-000152553). Applied October 28; issued November 24, 2026; expires May 23, 2027. Declared job value: $93,294.45. Permit scope includes a new pit inspection station, pit flood device, pit stop switch, governor rope, final limit switch and pit GFCI; refurbishment of the governor tail sheave, pit buffer and counterweight buffer. The Association's December 9 resident notice states the freight elevator will be taken out of service Friday, December 18 at 6:00 p.m. and remain unavailable until the work is complete and the elevator passes final City inspection.",
+      "asOf": "2026-12-09",
       "reviewPath": [
         {
           "label": "Application filed",
@@ -149,18 +149,23 @@
           "state": "done"
         },
         {
-          "label": "Remaining materials",
-          "detail": "December 9 estimated; delivery not confirmed",
-          "state": "current"
+          "label": "Resident shutdown notice",
+          "detail": "Freight elevator out of service beginning Friday, December 18, 2026 at 6:00 p.m.",
+          "state": "done"
         },
         {
-          "label": "Repair work and inspection coordination",
-          "detail": "2–3 days estimated; City appointment and work window pending",
+          "label": "Refurbishment work",
+          "detail": "VTS work begins during the announced shutdown; completion date not yet confirmed",
+          "state": "next"
+        },
+        {
+          "label": "Final City inspection",
+          "detail": "Required before return to service",
           "state": "pending"
         },
         {
-          "label": "Inspection and return to service",
-          "detail": "Pending confirmed completion and acceptance",
+          "label": "Return to service",
+          "detail": "Management will notify residents after inspection acceptance",
           "state": "pending"
         }
       ]
