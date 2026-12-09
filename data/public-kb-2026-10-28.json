@@ -571,12 +571,12 @@
     },
     {
       "question": {
-        "en": "Will Fire Watch remain over the November 14–15 weekend?",
-        "es": "¿Se mantendrá el Fire Watch el fin de semana del 14–15?"
+        "en": "When is Fire Watch coverage active?",
+        "es": "¿Cuándo está activa la cobertura de Fire Watch?"
       },
       "answer": {
-        "en": "Yes. Fire Watch is scheduled to continue through Saturday and Sunday, November 14–15. Required fire safety and emergency egress protections remain in force; no release has been reported.",
-        "es": "Sí. Está previsto mantener el Fire Watch durante el sábado 14 y domingo 15 de noviembre. Continúan las medidas de seguridad contra incendio y salidas de emergencia; no se ha informado liberación del servicio."
+        "en": "Fire Watch remains active under the Fire Marshal requirement Monday through Friday from 5:00 p.m. to 8:00 a.m., with 24-hour coverage on weekends. The coverage remains in effect until formally released by the Fire Marshal or other authority having jurisdiction.",
+        "es": "Fire Watch continúa activo por requerimiento del Fire Marshal de lunes a viernes de 5:00 p. m. a 8:00 a. m., con cobertura de 24 horas los fines de semana. La cobertura seguirá vigente hasta que el Fire Marshal u otra autoridad competente la libere formalmente."
       }
     },
     {
@@ -611,12 +611,12 @@
     },
     {
       "question": {
-        "en": "Is the service elevator back in service?",
-        "es": "¿Ya funciona el elevador de servicio?"
+        "en": "When will the freight elevator be out of service?",
+        "es": "¿Cuándo estará fuera de servicio el elevador de carga?"
       },
       "answer": {
-        "en": "VTS confirmed the elevator returned to operation on October 26 after emergency repairs. Permanent repair permit EVC1026-3372 was issued November 24. Insurance proceeds are the reported funding source. Remaining materials are expected around December 9; a 2–3 day work window and final City inspection remain to be scheduled. Check Management for current availability and confirmed interruptions.",
-        "es": "VTS confirmó que el elevador volvió a operar el 26 de octubre tras reparaciones de emergencia. El permiso de reparación permanente EVC1026-3372 se emitió el 24 de noviembre. La fuente de financiación informada son fondos del seguro. Se esperan materiales alrededor del 9 de diciembre; falta programar una ventana de trabajo de 2 a 3 días y la inspección municipal final. Consulte a Administración por disponibilidad actual e interrupciones confirmadas."
+        "en": "The freight elevator is scheduled to go out of service Friday, December 18, 2026, at 6:00 p.m. for further refurbishment. It will remain unavailable until the work is complete and it passes the final City of Miami Beach inspection under permit EVC1026-3372. Management will notify residents when it returns to service.",
+        "es": "El elevador de carga está programado para salir de servicio el viernes 18 de diciembre de 2026 a las 6:00 p. m. para trabajos adicionales de rehabilitación. Permanecerá fuera de servicio hasta completar los trabajos y aprobar la inspección final de la Ciudad de Miami Beach bajo el permiso EVC1026-3372. La Administración avisará cuando vuelva a funcionar."
       }
     },
     {
