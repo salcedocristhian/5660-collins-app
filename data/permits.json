@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "20261209-elevator-firewatch-v26",
-  "updatedAt": "2026-12-09",
+  "version": "20261210-permit-sync-v27",
+  "updatedAt": "2026-12-10",
   "approvalStatus": "draft",
-  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified.",
+  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified. December 10: City correction report dated December 3 for BC2628393 and City application dated November 25 for BPI2650811 reconciled; live portal verification remains unavailable.",
   "display": {
     "showCodeCases": false
   },
@@ -127,6 +127,19 @@
       "asOf": "2026-11-30"
     },
     {
+      "id": "corridor-electrical",
+      "group": "review",
+      "scope": "Hallway lighting electrical sub-permit intake",
+      "number": "BPI2650811",
+      "status": "Application submitted November 25, 2026 — electrical permit issuance unverified",
+      "next": "Confirm City intake and electrical trade permit number; coordinate required electrical inspection before affected drywall closure.",
+      "bond": "TBD",
+      "duration": "TBD",
+      "completion": "TBD",
+      "note": "City permit application dated Nov 25 identifies BPI2650811 (IVR 412711) as an electrical alteration request under issued master BC2628687. Existing corridor lights are to be temporarily removed and reinstalled in original locations, floors 2 through penthouse; no new wiring. This is an intake, not issuance. Separate from parking lighting ELC2617980.",
+      "asOf": "2026-11-25"
+    },
+    {
       "id": "elevator",
       "group": "issued",
       "scope": "Service / freight elevator · permanent repairs",
@@ -199,12 +212,50 @@
       "group": "review",
       "scope": "Stairwell guardrails",
       "number": "BC2628393",
-      "status": "Building, Fire Building, Public Works and Structural reviews pending",
-      "next": "City review deadline December 3, 2026 (reported); Leonor following up Building and Structural",
+      "status": "Corrections required — City review cycle 2 failed December 3, 2026",
+      "next": "Design team to combine A-1.0 and A1.1 into one complete discipline PDF, provide response narrative and cloud numbered revisions; resubmit and confirm City acceptance.",
       "bond": "TBD",
       "duration": "TBD",
       "completion": "TBD",
-      "note": "City review pending with four disciplines listed November 18. December 3 is a reported review due date, not a confirmed issuance or construction deadline."
+      "note": "City Permit Corrections Report BC2628393 dated December 3, 2026: cycle 2 received November 17, completed December 3 (Fail). Building Fail November 25; Fire Building Pass December 2; Permit Intake Pass November 17; Public Works Pass November 24; Structural Pass November 23; Urban Forestry Pass November 18; Submittal Version Complete Fail December 3 (pending uploads). Building requires complete discipline sheets in one PDF including A-1.0 and A1.1. Earlier comments require narrative responses and numbered bold clouds. No later resubmittal, issuance or inspection confirmed.",
+      "asOf": "2026-12-03",
+      "reviewPath": [
+        {
+          "label": "Permit Intake",
+          "detail": "Pass — Nov 17",
+          "state": "done"
+        },
+        {
+          "label": "Urban Forestry",
+          "detail": "Pass — Nov 18",
+          "state": "done"
+        },
+        {
+          "label": "Structural",
+          "detail": "Pass — Nov 23",
+          "state": "done"
+        },
+        {
+          "label": "Public Works",
+          "detail": "Pass — Nov 24",
+          "state": "done"
+        },
+        {
+          "label": "Fire Building",
+          "detail": "Pass — Dec 2",
+          "state": "done"
+        },
+        {
+          "label": "Building",
+          "detail": "Fail — Nov 25; consolidate A-1.0/A1.1",
+          "state": "next"
+        },
+        {
+          "label": "Submittal Version Complete",
+          "detail": "Fail — Dec 3; resubmit complete discipline PDF",
+          "state": "next"
+        }
+      ]
     },
     {
       "id": "boiler",
@@ -432,6 +483,8 @@
     "Building Permit Card BC2628687 dated 11/06/2026 (supplied Nov 6, 2026)",
     "City of Miami Beach Building Permit and Inspection Record, MEC2605440, dated 11/10/2026 (supplied Nov 16, 2026; original PDF repository upload pending)",
     "City of Miami Beach Work Permit EVC1026-3372 issued 11/24/2026; VTS status correspondence supplied Dec 7; MTD reports insurance funding.",
-    "MTD coordination update December 7, 2026: Relats Engineering package delivery expected December 11."
+    "MTD coordination update December 7, 2026: Relats Engineering package delivery expected December 11.",
+    "City of Miami Beach Permit Corrections Report BC2628393, December 3, 2026",
+    "City of Miami Beach Permit Application BPI2650811, November 25, 2026"
   ]
 }
