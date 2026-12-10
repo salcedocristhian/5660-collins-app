@@ -1,0 +1,14 @@
+name: 5660 proactive project audit
+on:
+  schedule:
+    - cron: '0 12 * * 1-5'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit project update freshness
+        run: python3 scripts/audit_project_freshness.py
