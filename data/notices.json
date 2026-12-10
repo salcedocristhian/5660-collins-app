@@ -1,15 +1,72 @@
 {
   "schemaVersion": 1,
-  "version": "20261209-elevator-firewatch-v26",
-  "publishedAt": "2026-12-09",
+  "version": "20261210-boiler-permit-sync-v28",
+  "publishedAt": "2026-12-10",
   "approvalStatus": "draft",
-  "approvalNote": "December 9 resident update: freight elevator shutdown confirmed for Friday, December 18, 2026 at 6:00 p.m. under City permit EVC1026-3372; return to service requires completion and final City of Miami Beach inspection. Fire Watch coverage confirmed active per Fire Marshal requirement: Monday–Friday 5:00 p.m.–8:00 a.m. and 24-hour coverage on weekends. No push notification sent.",
+  "approvalNote": "December 9 resident update: freight elevator shutdown confirmed for Friday, December 18, 2026 at 6:00 p.m. under City permit EVC1026-3372; return to service requires completion and final City of Miami Beach inspection. Fire Watch coverage confirmed active per Fire Marshal requirement: Monday–Friday 5:00 p.m.–8:00 a.m. and 24-hour coverage on weekends. No push notification sent. December 10 PM-authorized publication of Boiler #2 coordination and documented permit reconciliation; no resident push sent.",
   "property": {
     "name": "5660 Collins Avenue",
     "location": "Miami Beach, Florida",
     "managementEmail": "Manager@5660condo.com"
   },
   "notices": [
+    {
+      "id": "boiler2-estimate-request-2026-12-10",
+      "date": "2026-12-10",
+      "category": "permits",
+      "priority": "normal",
+      "projectId": "boilers",
+      "title": {
+        "en": "Boiler #2 replacement · cost estimate requested",
+        "es": "Reemplazo de caldera n.º 2 · cotización solicitada"
+      },
+      "message": {
+        "en": "On December 10, STONE requested a comprehensive cost estimate from Coral Gables Plumbing for an in-kind replacement of Boiler #2 and associated code-compliance work. The referenced RJ Miranda Consultants design scope includes updated as-builts, mechanical ventilation, electrical services and plumbing plans with boiler specifications. The contractor's estimate, exclusions and delivery date are pending; no award, construction start, permit issuance or violation closure is confirmed.",
+        "es": "El 10 de diciembre, STONE solicitó a Coral Gables Plumbing una cotización integral para el reemplazo equivalente de la caldera n.º 2 y trabajos asociados de cumplimiento normativo. El alcance de diseño de RJ Miranda Consultants referido incluye planos as-built actualizados, ventilación mecánica, servicios eléctricos y planos de plomería con especificaciones de la caldera. Están pendientes la cotización, exclusiones y fecha de entrega; no se confirma adjudicación, inicio de obra, emisión de permiso ni cierre de infracciones."
+      },
+      "residentAction": {
+        "en": "No construction date or service interruption has been confirmed; follow Management notices.",
+        "es": "No se confirma fecha de obra ni interrupción de servicio; siga los avisos de Administración."
+      }
+    },
+    {
+      "id": "guardrail-corrections-reconciled-2026-12-10",
+      "date": "2026-12-10",
+      "category": "permits",
+      "priority": "normal",
+      "projectId": "guardrails",
+      "title": {
+        "en": "Stairwell guardrails · City corrections required",
+        "es": "Barandas de escaleras · correcciones municipales requeridas"
+      },
+      "message": {
+        "en": "City correction report BC2628393 dated December 3, 2026 confirms cycle 2 failed. Building failed November 25; Fire Building passed December 2, Permit Intake November 17, Public Works November 24, Structural November 23 and Urban Forestry November 18. Submittal Version Complete failed December 3. Later acceptance, issuance and inspection are unverified.",
+        "es": "El informe municipal BC2628393 del 3 de diciembre de 2026 confirma que el ciclo 2 falló. Building falló el 25 de noviembre; Fire Building aprobó el 2 de diciembre, Permit Intake el 17 de noviembre, Public Works el 24, Structural el 23 y Urban Forestry el 18. El cierre del ciclo falló el 3 de diciembre. Aceptación posterior, emisión e inspección sin verificar."
+      },
+      "residentAction": {
+        "en": "Combine A-1.0 and A1.1 in one complete discipline PDF, include narrative responses and numbered bold clouds, resubmit and confirm City acceptance.",
+        "es": "Unificar A-1.0 y A1.1 en un PDF completo de la disciplina, incluir narrativa de respuestas y nubes numeradas, reenviar y confirmar aceptación municipal."
+      }
+    },
+    {
+      "id": "corridor-electrical-intake-reconciled-2026-12-10",
+      "date": "2026-12-10",
+      "category": "permits",
+      "priority": "normal",
+      "projectId": "corridor",
+      "title": {
+        "en": "Hallway lighting · separate electrical intake",
+        "es": "Luminarias de pasillos · trámite eléctrico separado"
+      },
+      "message": {
+        "en": "The City application dated November 25, 2026 documents separate electrical intake BPI2650811 under BC2628687 for temporary removal and reinstallation of existing corridor lights, with no new wiring. Electrical trade permit issuance and inspection results remain unverified.",
+        "es": "La solicitud municipal del 25 de noviembre de 2026 documenta el trámite eléctrico separado BPI2650811 bajo BC2628687 para retiro temporal y reinstalación de luminarias existentes, sin cableado nuevo. La emisión del permiso eléctrico y resultados de inspección siguen sin verificar."
+      },
+      "residentAction": {
+        "en": "No additional permit authorization or inspection approval is confirmed.",
+        "es": "No se confirma autorización adicional ni aprobación de inspecciones."
+      }
+    },
     {
       "id": "firewatch-active-coverage-2026-12-09",
       "date": "2026-12-09",

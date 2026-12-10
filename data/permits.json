@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "20261210-permit-sync-v27",
+  "version": "20261210-boiler-permit-sync-v28",
   "updatedAt": "2026-12-10",
   "approvalStatus": "draft",
-  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified. December 10: City correction report dated December 3 for BC2628393 and City application dated November 25 for BPI2650811 reconciled; live portal verification remains unavailable.",
+  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified. December 10: City correction report dated December 3 for BC2628393 and City application dated November 25 for BPI2650811 reconciled; live portal verification remains unavailable. December 10 Boiler #2 estimate request recorded as coordination only; no permit status changed.",
   "display": {
     "showCodeCases": false
   },
@@ -263,11 +263,12 @@
       "scope": "Boiler / storage tank corrections",
       "number": "MEC2605382",
       "status": "Corrections; issuance unverified",
-      "next": "TBD",
+      "next": "Obtain the comprehensive estimate and delivery date; confirm engineering authorization and the applicable City permit and violation requirements before scheduling work.",
       "bond": "TBD",
       "duration": "4–8 weeks, est.",
       "completion": "TBD",
-      "note": "Related to code cases BVM26000605 and BVC26001809."
+      "note": "Related to code cases BVM26000605 and BVC26001809. December 10 project coordination (not a City status update): On December 10, STONE requested a comprehensive cost estimate from Coral Gables Plumbing for an in-kind replacement of Boiler #2 and associated code-compliance work. The referenced RJ Miranda Consultants design scope includes updated as-builts, mechanical ventilation, electrical services and plumbing plans with boiler specifications. The contractor's estimate, exclusions and delivery date are pending; no award, construction start, permit issuance or violation closure is confirmed. The specific applicability of MEC2605382, BVM26000605 and BVC26001809 to the replacement must be verified.",
+      "coordinationAsOf": "2026-12-10"
     },
     {
       "id": "rer",
@@ -485,6 +486,7 @@
     "City of Miami Beach Work Permit EVC1026-3372 issued 11/24/2026; VTS status correspondence supplied Dec 7; MTD reports insurance funding.",
     "MTD coordination update December 7, 2026: Relats Engineering package delivery expected December 11.",
     "City of Miami Beach Permit Corrections Report BC2628393, December 3, 2026",
-    "City of Miami Beach Permit Application BPI2650811, November 25, 2026"
+    "City of Miami Beach Permit Application BPI2650811, November 25, 2026",
+    "STONE coordination email dated December 10, 2026 — Boiler #2 Replacement, Request for Cost Estimate (project correspondence, not AHJ approval)"
   ]
 }

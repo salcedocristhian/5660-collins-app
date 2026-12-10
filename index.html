@@ -7,8 +7,8 @@
 <meta name="description" content="Resident updates, 3D project progress, permits, schedule and contacts at 5660 Collins Avenue.">
 <link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icons/icon-192.png">
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
-<link rel="stylesheet" href="./assets/resident-ios.css?v=20261209-elevator-firewatch-v26">
-<script src="./assets/resident-ios.js?v=20261209-elevator-firewatch-v26" defer></script>
+<link rel="stylesheet" href="./assets/resident-ios.css?v=20261210-boiler-permit-sync-v28">
+<script src="./assets/resident-ios.js?v=20261210-boiler-permit-sync-v28" defer></script>
 <title>5660 Collins · Resident Progress</title>
 <style>
 #tab-schedule #scheduleSegment,#tab-schedule #timelinePanel,#tab-schedule #milestonePanel,#tab-schedule>.quiet-foot{display:none!important}
@@ -232,8 +232,8 @@ const projectDefs=[
 {name:{en:"Parking Lot Lighting",es:"Iluminación de estacionamientos"},weeks:null,start:null,statusKey:"Permitting",status:{en:"Initial process only",es:"Solo trámite inicial"},rate:{en:"BPI2650249 is intake only. Approximately three weeks of field installation after an issued trade permit and mobilization.",es:"BPI2650249 es solo trámite inicial. Aproximadamente tres semanas de instalación después de permiso y movilización."},permit:"BPI2650249 · not issued",pilot:false},
 {name:{en:"Gym & Sauna Restoration",es:"Restauración gimnasio y sauna"},weeks:null,start:null,statusKey:"In Progress",status:{en:"Work / inspection verification",es:"Verificación de obra e inspecciones"},rate:{en:"BC2627814 issued October 1; November 3 inspection results and reopening are not verified.",es:"BC2627814 emitido el 1 de octubre; no están verificados resultados del 3 de noviembre ni reapertura."},permit:"BC2627814 · issued",pilot:false},
 {name:{en:"Chiller / Controls",es:"Chiller y controles"},weeks:null,start:null,statusKey:"In Progress",status:{en:"Pump permit issued; other work to verify",es:"Permiso de bombas emitido; resto por verificar"},rate:{en:"MEC2605440, issued Nov 10, covers four 15 HP pumps only. Other controls/trade permits and inspection results are unverified.",es:"MEC2605440, emitido el 10 de noviembre, cubre solo cuatro bombas de 15 HP. Otros permisos e inspecciones sin verificar."},permit:"MEC2605440 · pumps only",pilot:false},
-{name:{en:"Boiler / Storage Tank",es:"Calderas y tanque"},weeks:null,start:null,statusKey:"Permitting",status:{en:"Corrections pending",es:"Correcciones pendientes"},rate:{en:"No confirmed construction start.",es:"Sin inicio de construcción confirmado."},permit:"MEC2605382 · corrections",pilot:false},
-{name:{en:"Stairwell Guardrails",es:"Barandas de escaleras"},weeks:null,start:null,statusKey:"Permitting",status:{en:"Review / corrections",es:"Revisión / correcciones"},rate:{en:"Installation not scheduled.",es:"Instalación sin programar."},permit:"BC2628393 · review",pilot:false},
+{name:{en:"Boiler / Storage Tank",es:"Calderas y tanque"},weeks:null,start:null,statusKey:"Permitting",status:{en:"Estimate requested; corrections pending",es:"Cotización solicitada; correcciones pendientes"},rate:{en:"Boiler #2 estimate pending; no construction start confirmed.",es:"Cotización caldera n.º 2 pendiente; sin inicio confirmado."},permit:"MEC2605382 · corrections",pilot:false},
+{name:{en:"Stairwell Guardrails",es:"Barandas de escaleras"},weeks:null,start:null,statusKey:"Permitting",status:{en:"Cycle 2 failed · Dec 3",es:"Ciclo 2 falló · 3 dic."},rate:{en:"Complete drawing resubmittal; installation not scheduled.",es:"Reenviar planos completos; instalación sin programar."},permit:"BC2628393 · corrections",pilot:false},
 {name:{en:"Planter Restoration",es:"Restauración de jardineras"},weeks:null,start:null,statusKey:"Planning",status:{en:"Engineering pending",es:"Ingeniería pendiente"},rate:{en:"Survey/engineering deliverables pending. No start confirmed.",es:"Pendiente entrega de levantamiento/ingeniería. Sin fecha confirmada."},permit:"No permit confirmed",pilot:false}
 ];
 let view="gantt";const root=document.getElementById("masterSchedule"),out=document.getElementById("msContent");if(!root||!out)return;
@@ -248,11 +248,11 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
 </script><script type="application/json" id="residentKBBackup">
 {
   "schemaVersion": 1,
-  "version": "20261209-elevator-firewatch-v26",
-  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status. December 7 MTD gym fire alarm coordination update. December 7 MTD update on Coastal environmental sampling. December 7 MTD update confirming temporary hallway remediation pause. December 4 Class V package supplied by MTD on December 7. December 7 VTS correspondence, City elevator permit EVC1026-3372 issued November 24 and MTD funding confirmation. December 7 MTD coordination update on Relats Engineering package. December 8 permit record synchronization; City permit card MEC2605440 dated November 10, previously supplied November 16. December 9 confirmed resident notice for the freight elevator shutdown beginning December 18 at 6:00 p.m., together with the supplied City work permit. December 9 MTD confirmation of active Fire Watch coverage hours required by the Fire Marshal.",
-  "asOf": "2026-12-09",
+  "version": "20261210-boiler-permit-sync-v28",
+  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status. December 7 MTD gym fire alarm coordination update. December 7 MTD update on Coastal environmental sampling. December 7 MTD update confirming temporary hallway remediation pause. December 4 Class V package supplied by MTD on December 7. December 7 VTS correspondence, City elevator permit EVC1026-3372 issued November 24 and MTD funding confirmation. December 7 MTD coordination update on Relats Engineering package. December 8 permit record synchronization; City permit card MEC2605440 dated November 10, previously supplied November 16. December 9 confirmed resident notice for the freight elevator shutdown beginning December 18 at 6:00 p.m., together with the supplied City work permit. December 9 MTD confirmation of active Fire Watch coverage hours required by the Fire Marshal. December 10 STONE Boiler #2 estimate request and reconciliation of City correction report BC2628393 dated December 3 and City application BPI2650811 dated November 25.",
+  "asOf": "2026-12-10",
   "isLiveSync": false,
-  "notice": "December 9 update: freight elevator shutdown begins Friday, December 18 at 6:00 p.m. and continues through completion and final City inspection. Fire Watch remains active under the Fire Marshal schedule: Monday–Friday 5:00 p.m.–8:00 a.m. and weekends 24 hours. Other project scopes retain their last documented status. Not a live City or Google Drive sync.",
+  "notice": "December 9 update: freight elevator shutdown begins Friday, December 18 at 6:00 p.m. and continues through completion and final City inspection. Fire Watch remains active under the Fire Marshal schedule: Monday–Friday 5:00 p.m.–8:00 a.m. and weekends 24 hours. Other project scopes retain their last documented status. Not a live City or Google Drive sync. December 10: Boiler #2 estimate requested; guardrail review and separate corridor electrical intake reconciled from dated City documents. Live City portal status remains unverified.",
   "projects": [
     {
       "id": "corridor",
@@ -265,8 +265,8 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
         "es": "Remediación de pasillos de SERVPRO en pausa · pendiente del protocolo escrito de Coastal"
       },
       "summary": {
-        "en": "SERVPRO has temporarily paused hallway mold remediation activities pending Coastal Indoor Environmental Consultants’ written report. The report is expected to establish the definitive remediation protocol for the remaining hallway work. Once received, the report will be shared with SERVPRO, which will coordinate resumption in accordance with Coastal’s instructions. The revised work schedule will be published promptly in this app once coordinated. No restart date is confirmed. On Monday, December 7, Coastal Indoor Environmental Consultants arrived on site to collect environmental data and samples across all building floors as part of the hallway remediation assessment. The target is to complete sample collection today and submit the samples to the laboratory on Tuesday, December 8. Reports may be available as early as Wednesday, December 9, subject to laboratory turnaround and consultant review. Sample collection does not constitute environmental clearance; results and any required next steps will be confirmed after the written reports are reviewed. Permit BC2628687 was issued November 6. Floor 2 Side A remediation and Air MD sampling were reported complete in the November 18 update. The latest area-specific written clearance and City framing inspection outcomes have not been verified for this update. The earlier plan advanced carpet removal during Air MD reporting windows; that plan is now on hold pending Coastal’s written protocol. Final flooring selection and ordering are pending, and no installation date is confirmed. SERVPRO daily field reports dated December 1 and 2, 2026 (project 26-0698 MLD) report carpet and padding removal, tack strip and nail removal, debris collection, antimicrobial cleaning and encapsulation of affected subfloor areas as 100% complete on Floors 6, 7 and 8. Floor 6 was reported complete December 1; Floor 7 advanced from 35% on December 1 to 100% on December 2; Floor 8 was reported complete December 2. This is completion of the reported scope only, not environmental clearance, drywall completion or final flooring installation.",
-        "es": "SERVPRO ha suspendido temporalmente las actividades de remediación de moho en los pasillos a la espera del informe escrito de Coastal Indoor Environmental Consultants. Se espera que el informe establezca el protocolo definitivo de remediación para los trabajos restantes. Una vez recibido, se compartirá con SERVPRO para coordinar la reanudación conforme a las instrucciones de Coastal. El cronograma actualizado se publicará de inmediato en esta aplicación una vez coordinado. No hay fecha confirmada de reanudación. El lunes 7 de diciembre, Coastal Indoor Environmental Consultants acudió al edificio para recopilar datos y muestras ambientales en todos los pisos como parte de la evaluación de la remediación de pasillos. Se prevé completar la toma de muestras hoy y enviarlas al laboratorio el martes 8 de diciembre. Los informes podrían estar disponibles el miércoles 9 de diciembre, sujetos a los tiempos del laboratorio y a la revisión del consultor. La toma de muestras no constituye una liberación ambiental; los resultados y los pasos que correspondan se confirmarán tras revisar los informes escritos. El permiso BC2628687 se emitió el 6 de noviembre. La actualización del 18 de noviembre reportó la remediación y el muestreo de Air MD del lado A del piso 2. Esta actualización aún no verifica los resultados más recientes del clearance escrito por área ni de la inspección municipal de framing. El plan anterior adelantaba el retiro de alfombra durante la espera de informes de Air MD; ese plan queda ahora en pausa hasta recibir el protocolo escrito de Coastal. La selección y el pedido del piso definitivo están pendientes y no hay fecha de instalación confirmada. Los reportes diarios de SERVPRO del 1 y 2 de diciembre de 2026 (proyecto 26-0698 MLD) reportan al 100% el retiro de alfombra, padding, tack strips y clavos, retiro de escombros, limpieza antimicrobiana y encapsulación de áreas afectadas del subfloor en los pisos 6, 7 y 8. El piso 6 se reportó completo el 1 de diciembre; el piso 7 pasó del 35% el 1 de diciembre al 100% el 2 de diciembre; el piso 8 se reportó completo el 2 de diciembre. El porcentaje corresponde únicamente al alcance reportado, no al clearance ambiental, drywall o instalación del piso definitivo."
+        "en": "SERVPRO has temporarily paused hallway mold remediation activities pending Coastal Indoor Environmental Consultants’ written report. The report is expected to establish the definitive remediation protocol for the remaining hallway work. Once received, the report will be shared with SERVPRO, which will coordinate resumption in accordance with Coastal’s instructions. The revised work schedule will be published promptly in this app once coordinated. No restart date is confirmed. On Monday, December 7, Coastal Indoor Environmental Consultants arrived on site to collect environmental data and samples across all building floors as part of the hallway remediation assessment. The target is to complete sample collection today and submit the samples to the laboratory on Tuesday, December 8. Reports may be available as early as Wednesday, December 9, subject to laboratory turnaround and consultant review. Sample collection does not constitute environmental clearance; results and any required next steps will be confirmed after the written reports are reviewed. Permit BC2628687 was issued November 6. Floor 2 Side A remediation and Air MD sampling were reported complete in the November 18 update. The latest area-specific written clearance and City framing inspection outcomes have not been verified for this update. The earlier plan advanced carpet removal during Air MD reporting windows; that plan is now on hold pending Coastal’s written protocol. Final flooring selection and ordering are pending, and no installation date is confirmed. SERVPRO daily field reports dated December 1 and 2, 2026 (project 26-0698 MLD) report carpet and padding removal, tack strip and nail removal, debris collection, antimicrobial cleaning and encapsulation of affected subfloor areas as 100% complete on Floors 6, 7 and 8. Floor 6 was reported complete December 1; Floor 7 advanced from 35% on December 1 to 100% on December 2; Floor 8 was reported complete December 2. This is completion of the reported scope only, not environmental clearance, drywall completion or final flooring installation. The City application dated November 25, 2026 documents separate electrical intake BPI2650811 under BC2628687 for temporary removal and reinstallation of existing corridor lights, with no new wiring. Electrical trade permit issuance and inspection results remain unverified.",
+        "es": "SERVPRO ha suspendido temporalmente las actividades de remediación de moho en los pasillos a la espera del informe escrito de Coastal Indoor Environmental Consultants. Se espera que el informe establezca el protocolo definitivo de remediación para los trabajos restantes. Una vez recibido, se compartirá con SERVPRO para coordinar la reanudación conforme a las instrucciones de Coastal. El cronograma actualizado se publicará de inmediato en esta aplicación una vez coordinado. No hay fecha confirmada de reanudación. El lunes 7 de diciembre, Coastal Indoor Environmental Consultants acudió al edificio para recopilar datos y muestras ambientales en todos los pisos como parte de la evaluación de la remediación de pasillos. Se prevé completar la toma de muestras hoy y enviarlas al laboratorio el martes 8 de diciembre. Los informes podrían estar disponibles el miércoles 9 de diciembre, sujetos a los tiempos del laboratorio y a la revisión del consultor. La toma de muestras no constituye una liberación ambiental; los resultados y los pasos que correspondan se confirmarán tras revisar los informes escritos. El permiso BC2628687 se emitió el 6 de noviembre. La actualización del 18 de noviembre reportó la remediación y el muestreo de Air MD del lado A del piso 2. Esta actualización aún no verifica los resultados más recientes del clearance escrito por área ni de la inspección municipal de framing. El plan anterior adelantaba el retiro de alfombra durante la espera de informes de Air MD; ese plan queda ahora en pausa hasta recibir el protocolo escrito de Coastal. La selección y el pedido del piso definitivo están pendientes y no hay fecha de instalación confirmada. Los reportes diarios de SERVPRO del 1 y 2 de diciembre de 2026 (proyecto 26-0698 MLD) reportan al 100% el retiro de alfombra, padding, tack strips y clavos, retiro de escombros, limpieza antimicrobiana y encapsulación de áreas afectadas del subfloor en los pisos 6, 7 y 8. El piso 6 se reportó completo el 1 de diciembre; el piso 7 pasó del 35% el 1 de diciembre al 100% el 2 de diciembre; el piso 8 se reportó completo el 2 de diciembre. El porcentaje corresponde únicamente al alcance reportado, no al clearance ambiental, drywall o instalación del piso definitivo. La solicitud municipal del 25 de noviembre de 2026 documenta el trámite eléctrico separado BPI2650811 bajo BC2628687 para retiro temporal y reinstalación de luminarias existentes, sin cableado nuevo. La emisión del permiso eléctrico y resultados de inspección siguen sin verificar."
       },
       "next": {
         "en": "Confirm sample collection and laboratory submission on December 8; follow up on the tentative December 9 report delivery. Share Coastal’s written remediation protocol with SERVPRO immediately upon receipt, coordinate implementation and a revised floor-by-floor schedule, and publish the updated schedule in this app as soon as coordinated. Resume affected hallway work in accordance with the written protocol and applicable authorizations. Environmental clearance and applicable City framing inspections remain separate requirements before affected reconstruction. Final flooring selection and ordering remain pending.",
@@ -671,18 +671,19 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
         "es": "Calderas y tanques de almacenamiento"
       },
       "status": {
-        "en": "City corrections outstanding",
-        "es": "Correcciones municipales pendientes"
+        "en": "Boiler #2 estimate requested · City corrections outstanding",
+        "es": "Cotización caldera n.º 2 solicitada · correcciones municipales pendientes"
       },
       "summary": {
-        "en": "Boiler-related violations BVC26001809 and BVM26000605 remain under engineering and Fire review coordination. The latest management draft refers to an extension ending November 1, while older information says November 2; the actual City document must confirm the legal date. No violation closure was verified.",
-        "es": "Las infracciones BVC26001809 y BVM26000605 siguen en coordinación con ingeniería y Bomberos. Un borrador reciente indica vencimiento el 1 de noviembre; información anterior dice 2 de noviembre. Debe verificarse con el documento municipal. No hay cierre confirmado."
+        "en": "On December 10, STONE requested a comprehensive cost estimate from Coral Gables Plumbing for an in-kind replacement of Boiler #2 and associated code-compliance work. The referenced RJ Miranda Consultants design scope includes updated as-builts, mechanical ventilation, electrical services and plumbing plans with boiler specifications. The contractor's estimate, exclusions and delivery date are pending; no award, construction start, permit issuance or violation closure is confirmed. Related boiler/storage-tank cases BVC26001809 and BVM26000605 remain under coordination; exact applicability and written compliance terms must be confirmed.",
+        "es": "El 10 de diciembre, STONE solicitó a Coral Gables Plumbing una cotización integral para el reemplazo equivalente de la caldera n.º 2 y trabajos asociados de cumplimiento normativo. El alcance de diseño de RJ Miranda Consultants referido incluye planos as-built actualizados, ventilación mecánica, servicios eléctricos y planos de plomería con especificaciones de la caldera. Están pendientes la cotización, exclusiones y fecha de entrega; no se confirma adjudicación, inicio de obra, emisión de permiso ni cierre de infracciones. Las infracciones BVC26001809 y BVM26000605 siguen en coordinación; debe confirmarse su relación específica y los términos escritos de cumplimiento."
       },
       "next": {
-        "en": "Obtain the City's written extension, complete correction package and documented acceptance before the earlier potential deadline.",
-        "es": "Obtener prórroga municipal escrita, paquete de correcciones completo y aceptación antes de la fecha más temprana posible."
+        "en": "Obtain the comprehensive estimate and delivery date; confirm engineering authorization and the applicable City permit and violation requirements before scheduling work.",
+        "es": "Obtener la cotización integral y fecha de entrega; confirmar autorización de ingeniería y requisitos municipales de permisos e infracciones antes de programar la obra."
       },
-      "permit": "MEC2605382"
+      "permit": "MEC2605382",
+      "asOf": "2026-12-10"
     },
     {
       "id": "chiller",
@@ -731,18 +732,19 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
         "es": "Barandas de escaleras"
       },
       "status": {
-        "en": "Four City discipline reviews pending · December 3 review deadline",
-        "es": "Cuatro revisiones municipales pendientes · fecha límite 3 de diciembre"
+        "en": "Corrections required · review cycle 2 failed December 3",
+        "es": "Correcciones requeridas · ciclo 2 falló el 3 de diciembre"
       },
       "summary": {
-        "en": "Handrail BC2628393 remains in City review. Building, Fire Building, Public Works and Structural are outstanding. The project team reports a December 3, 2026 review deadline; issuance is not confirmed.",
-        "es": "Handrail BC2628393 sigue en revisión municipal. Faltan Building, Fire Building, Public Works y Structural. El equipo reporta fecha límite de revisión el 3 de diciembre de 2026; no se confirma emisión."
+        "en": "City correction report BC2628393 dated December 3, 2026 confirms cycle 2 failed. Building failed November 25; Fire Building passed December 2, Permit Intake November 17, Public Works November 24, Structural November 23 and Urban Forestry November 18. Submittal Version Complete failed December 3. Later acceptance, issuance and inspection are unverified.",
+        "es": "El informe municipal BC2628393 del 3 de diciembre de 2026 confirma que el ciclo 2 falló. Building falló el 25 de noviembre; Fire Building aprobó el 2 de diciembre, Permit Intake el 17 de noviembre, Public Works el 24, Structural el 23 y Urban Forestry el 18. El cierre del ciclo falló el 3 de diciembre. Aceptación posterior, emisión e inspección sin verificar."
       },
       "next": {
-        "en": "Leonor will request Building and Structural reviews; verify progress in Fire Building and Public Works before December 3.",
-        "es": "Leonor pedirá las revisiones de Building y Structural; verificar avances de Fire Building y Public Works antes del 3 de diciembre."
+        "en": "Combine A-1.0 and A1.1 in one complete discipline PDF, include narrative responses and numbered bold clouds, resubmit and confirm City acceptance.",
+        "es": "Unificar A-1.0 y A1.1 en un PDF completo de la disciplina, incluir narrativa de respuestas y nubes numeradas, reenviar y confirmar aceptación municipal."
       },
-      "permit": "BC2628393"
+      "permit": "BC2628393",
+      "asOf": "2026-12-03"
     },
     {
       "id": "humidity",
@@ -1065,16 +1067,73 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
 <script type="application/json" id="residentNoticesBackup">
 {
   "schemaVersion": 1,
-  "version": "20261209-elevator-firewatch-v26",
-  "publishedAt": "2026-12-09",
+  "version": "20261210-boiler-permit-sync-v28",
+  "publishedAt": "2026-12-10",
   "approvalStatus": "draft",
-  "approvalNote": "December 9 resident update: freight elevator shutdown confirmed for Friday, December 18, 2026 at 6:00 p.m. under City permit EVC1026-3372; return to service requires completion and final City of Miami Beach inspection. Fire Watch coverage confirmed active per Fire Marshal requirement: Monday–Friday 5:00 p.m.–8:00 a.m. and 24-hour coverage on weekends. No push notification sent.",
+  "approvalNote": "December 9 resident update: freight elevator shutdown confirmed for Friday, December 18, 2026 at 6:00 p.m. under City permit EVC1026-3372; return to service requires completion and final City of Miami Beach inspection. Fire Watch coverage confirmed active per Fire Marshal requirement: Monday–Friday 5:00 p.m.–8:00 a.m. and 24-hour coverage on weekends. No push notification sent. December 10 PM-authorized publication of Boiler #2 coordination and documented permit reconciliation; no resident push sent.",
   "property": {
     "name": "5660 Collins Avenue",
     "location": "Miami Beach, Florida",
     "managementEmail": "Manager@5660condo.com"
   },
   "notices": [
+    {
+      "id": "boiler2-estimate-request-2026-12-10",
+      "date": "2026-12-10",
+      "category": "permits",
+      "priority": "normal",
+      "projectId": "boilers",
+      "title": {
+        "en": "Boiler #2 replacement · cost estimate requested",
+        "es": "Reemplazo de caldera n.º 2 · cotización solicitada"
+      },
+      "message": {
+        "en": "On December 10, STONE requested a comprehensive cost estimate from Coral Gables Plumbing for an in-kind replacement of Boiler #2 and associated code-compliance work. The referenced RJ Miranda Consultants design scope includes updated as-builts, mechanical ventilation, electrical services and plumbing plans with boiler specifications. The contractor's estimate, exclusions and delivery date are pending; no award, construction start, permit issuance or violation closure is confirmed.",
+        "es": "El 10 de diciembre, STONE solicitó a Coral Gables Plumbing una cotización integral para el reemplazo equivalente de la caldera n.º 2 y trabajos asociados de cumplimiento normativo. El alcance de diseño de RJ Miranda Consultants referido incluye planos as-built actualizados, ventilación mecánica, servicios eléctricos y planos de plomería con especificaciones de la caldera. Están pendientes la cotización, exclusiones y fecha de entrega; no se confirma adjudicación, inicio de obra, emisión de permiso ni cierre de infracciones."
+      },
+      "residentAction": {
+        "en": "No construction date or service interruption has been confirmed; follow Management notices.",
+        "es": "No se confirma fecha de obra ni interrupción de servicio; siga los avisos de Administración."
+      }
+    },
+    {
+      "id": "guardrail-corrections-reconciled-2026-12-10",
+      "date": "2026-12-10",
+      "category": "permits",
+      "priority": "normal",
+      "projectId": "guardrails",
+      "title": {
+        "en": "Stairwell guardrails · City corrections required",
+        "es": "Barandas de escaleras · correcciones municipales requeridas"
+      },
+      "message": {
+        "en": "City correction report BC2628393 dated December 3, 2026 confirms cycle 2 failed. Building failed November 25; Fire Building passed December 2, Permit Intake November 17, Public Works November 24, Structural November 23 and Urban Forestry November 18. Submittal Version Complete failed December 3. Later acceptance, issuance and inspection are unverified.",
+        "es": "El informe municipal BC2628393 del 3 de diciembre de 2026 confirma que el ciclo 2 falló. Building falló el 25 de noviembre; Fire Building aprobó el 2 de diciembre, Permit Intake el 17 de noviembre, Public Works el 24, Structural el 23 y Urban Forestry el 18. El cierre del ciclo falló el 3 de diciembre. Aceptación posterior, emisión e inspección sin verificar."
+      },
+      "residentAction": {
+        "en": "Combine A-1.0 and A1.1 in one complete discipline PDF, include narrative responses and numbered bold clouds, resubmit and confirm City acceptance.",
+        "es": "Unificar A-1.0 y A1.1 en un PDF completo de la disciplina, incluir narrativa de respuestas y nubes numeradas, reenviar y confirmar aceptación municipal."
+      }
+    },
+    {
+      "id": "corridor-electrical-intake-reconciled-2026-12-10",
+      "date": "2026-12-10",
+      "category": "permits",
+      "priority": "normal",
+      "projectId": "corridor",
+      "title": {
+        "en": "Hallway lighting · separate electrical intake",
+        "es": "Luminarias de pasillos · trámite eléctrico separado"
+      },
+      "message": {
+        "en": "The City application dated November 25, 2026 documents separate electrical intake BPI2650811 under BC2628687 for temporary removal and reinstallation of existing corridor lights, with no new wiring. Electrical trade permit issuance and inspection results remain unverified.",
+        "es": "La solicitud municipal del 25 de noviembre de 2026 documenta el trámite eléctrico separado BPI2650811 bajo BC2628687 para retiro temporal y reinstalación de luminarias existentes, sin cableado nuevo. La emisión del permiso eléctrico y resultados de inspección siguen sin verificar."
+      },
+      "residentAction": {
+        "en": "No additional permit authorization or inspection approval is confirmed.",
+        "es": "No se confirma autorización adicional ni aprobación de inspecciones."
+      }
+    },
     {
       "id": "firewatch-active-coverage-2026-12-09",
       "date": "2026-12-09",
