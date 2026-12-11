@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "20261210-boiler-permit-sync-v28",
+  "version": "20261210-coastal-update-v29",
   "updatedAt": "2026-12-10",
   "approvalStatus": "draft",
   "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified. December 10: City correction report dated December 3 for BC2628393 and City application dated November 25 for BPI2650811 reconciled; live portal verification remains unavailable. December 10 Boiler #2 estimate request recorded as coordination only; no permit status changed.",
@@ -212,13 +212,13 @@
       "group": "review",
       "scope": "Stairwell guardrails",
       "number": "BC2628393",
-      "status": "Corrections required — City review cycle 2 failed December 3, 2026",
-      "next": "Design team to combine A-1.0 and A1.1 into one complete discipline PDF, provide response narrative and cloud numbered revisions; resubmit and confirm City acceptance.",
+      "status": "Signed combined plans received Dec 10; City corrections remain pending",
+      "next": "Confirm response narrative and complete resubmittal; track Building acceptance and permit issuance before scheduling installation.",
       "bond": "TBD",
       "duration": "TBD",
       "completion": "TBD",
-      "note": "City Permit Corrections Report BC2628393 dated December 3, 2026: cycle 2 received November 17, completed December 3 (Fail). Building Fail November 25; Fire Building Pass December 2; Permit Intake Pass November 17; Public Works Pass November 24; Structural Pass November 23; Urban Forestry Pass November 18; Submittal Version Complete Fail December 3 (pending uploads). Building requires complete discipline sheets in one PDF including A-1.0 and A1.1. Earlier comments require narrative responses and numbered bold clouds. No later resubmittal, issuance or inspection confirmed.",
-      "asOf": "2026-12-03",
+      "note": "City Permit Corrections Report BC2628393 dated December 3, 2026: cycle 2 received November 17, completed December 3 (Fail). Building Fail November 25; Fire Building Pass December 2; Permit Intake Pass November 17; Public Works Pass November 24; Structural Pass November 23; Urban Forestry Pass November 18; Submittal Version Complete Fail December 3 (pending uploads). Building requires complete discipline sheets in one PDF including A-1.0 and A1.1. Earlier comments require narrative responses and numbered bold clouds. No later resubmittal, issuance or inspection confirmed. Relats Engineering’s revised two-sheet PDF A1.0 and A1.1, signed December 10, addresses the City’s request to consolidate both sheets in one file under BC2628393. The December 3 correction report remains the last verified City review outcome; narrative response, resubmittal, acceptance and permit issuance are not confirmed. Fire and Structural passed their December review cycle as recorded in the report.",
+      "asOf": "2026-12-10",
       "reviewPath": [
         {
           "label": "Permit Intake",
@@ -247,7 +247,7 @@
         },
         {
           "label": "Building",
-          "detail": "Fail — Nov 25; consolidate A-1.0/A1.1",
+          "detail": "Fail Nov 25; combined signed A1.0/A1.1 received Dec 10; City acceptance pending",
           "state": "next"
         },
         {
