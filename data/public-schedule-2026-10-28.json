@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-12-11",
-  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372. December 7 MTD coordination reports Relats package delivery target December 11. December 8 chiller permit record synchronization only; no new construction or inspection dates confirmed. December 10 Boiler #2 estimate request and City guardrail correction report dated December 3; no construction start confirmed. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393. December 11 City portal upload confirmation and Fire Department email; no new construction start or compliance deadline confirmed.",
+  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372. December 7 MTD coordination reports Relats package delivery target December 11. December 8 chiller permit record synchronization only; no new construction or inspection dates confirmed. December 10 Boiler #2 estimate request and City guardrail correction report dated December 3; no construction start confirmed. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393. December 11 City portal upload confirmation and Fire Department email; no new construction start or compliance deadline confirmed. December 11 floor selector synchronized with MTD Rev01 pages 3–5 conditional capacity planning; not an authorized schedule.",
   "isVerifiedCalendar": false,
   "timeline": [
     {
@@ -62,7 +62,7 @@
       "start": 1,
       "length": 1,
       "group": "pilot",
-      "note": "Floor 2 Side A work and November 16 Air MD sampling reported; the original two-week window is historical. Latest written clearance and framing result unverified. Other floors do not have confirmed remediation dates."
+      "note": "Historical November pilot; current proposed Dec 14 stabilization of existing Floors 2/3, subject to authorization and readiness. See floor-specific Rev01 planning windows."
     },
     {
       "name": {
@@ -575,5 +575,340 @@
       }
     ]
   },
-  "version": "20261211-elss-guardrails-v30"
+  "version": "20261211-floor-schedule-v31",
+  "residentFloorSchedule": {
+    "asOf": "2026-12-11",
+    "basis": "MTD Hallway Mold Remediation Integrated Execution Plan Rev01, Dec 10, 2026, pp. 3–5; MTD Dec 10 coordination and Dec 1–2 SERVPRO field reports.",
+    "authorization": "proposed",
+    "notice": {
+      "en": "Planning model only — not a confirmed resident access schedule or notice to proceed. Dec 14 mobilization is conditional. Freight elevator shutdown begins Dec 18 at 6 PM; return requires VTS/City release. Jan 4 is an assumption, not a confirmed return. Dates require Board authorization, Coastal protocol, permits, crew and fire/life-safety readiness, and may change after weekly reforecast.",
+      "es": "Modelo de planificación — no es un calendario confirmado de acceso ni autorización de inicio. Movilización del 14 dic. condicionada. El elevador de carga sale de servicio el 18 dic. a las 6 PM; el retorno requiere liberación de VTS/Ciudad. El 4 ene. es una hipótesis, no retorno confirmado. Fechas sujetas a autorización del Board, protocolo Coastal, permisos, cuadrillas, seguridad y revisión semanal."
+    },
+    "drywall": {
+      "en": "After written Coastal area clearance, moisture correction, approved rated assembly and required pre-concealment inspections. No separate installation date confirmed.",
+      "es": "Después de clearance escrito de Coastal, corrección de humedad, ensamble resistente al fuego aprobado e inspecciones requeridas antes de cerrar. Sin fecha de instalación confirmada."
+    },
+    "finishes": {
+      "en": "Final painting and flooring follow accepted ELSS and reconstruction; flooring selection/order and installation dates remain pending.",
+      "es": "Pintura y piso definitivo después de aceptación de ELSS y reconstrucción; selección, pedido y fechas de instalación pendientes."
+    },
+    "floors": {
+      "2": {
+        "start": "2026-12-14",
+        "end": "2027-01-15",
+        "front": "A",
+        "status": {
+          "en": "Existing work · priority stabilization and verification",
+          "es": "Trabajo existente · estabilización y verificación prioritarias"
+        },
+        "detail": {
+          "en": "Corrective work and independent Coastal verification are pending; no current clearance or restart date confirmed. Historical Floor 2 Side A Air MD sampling on Nov 16 is not current clearance.",
+          "es": "Rectificación y verificación independiente de Coastal pendientes; no hay clearance vigente ni reinicio confirmado. El muestreo histórico de Air MD del lado A del piso 2 del 16 nov. no constituye clearance vigente."
+        },
+        "priority": null
+      },
+      "3": {
+        "start": "2026-12-14",
+        "end": "2027-01-15",
+        "front": "A",
+        "status": {
+          "en": "Existing work · priority stabilization and verification",
+          "es": "Trabajo existente · estabilización y verificación prioritarias"
+        },
+        "detail": {
+          "en": "Corrective work and independent Coastal verification are pending; no current clearance or restart date confirmed.",
+          "es": "Rectificación y verificación independiente de Coastal pendientes; no hay clearance vigente ni reinicio confirmado."
+        },
+        "priority": {
+          "en": "Additional air indicator; West corridor listed for proposed interim controls.",
+          "es": "Indicador adicional de aire; pasillo oeste incluido en controles provisionales propuestos."
+        }
+      },
+      "4": {
+        "start": "2027-01-18",
+        "end": "2027-02-05",
+        "front": "A",
+        "status": {
+          "en": "Priority corrective evaluation · proposed next lower front",
+          "es": "Evaluación correctiva prioritaria · próximo frente inferior propuesto"
+        },
+        "detail": {
+          "en": "Corrective work and independent Coastal verification are pending; no current clearance or restart date confirmed.",
+          "es": "Rectificación y verificación independiente de Coastal pendientes; no hay clearance vigente ni reinicio confirmado."
+        },
+        "priority": {
+          "en": "Surface finding reported; priority corrective evaluation.",
+          "es": "Hallazgo superficial reportado; evaluación correctiva prioritaria."
+        }
+      },
+      "5": {
+        "start": "2027-01-25",
+        "end": "2027-02-12",
+        "front": "A",
+        "status": {
+          "en": "Lower front · proposed sequential work",
+          "es": "Frente inferior · trabajo secuencial propuesto"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": {
+          "en": "South corridor: priority air-count location.",
+          "es": "Pasillo sur: ubicación prioritaria por recuento de aire."
+        }
+      },
+      "6": {
+        "start": "2027-02-08",
+        "end": "2027-02-26",
+        "front": "A",
+        "status": {
+          "en": "Lower front · proposed sequential work",
+          "es": "Frente inferior · trabajo secuencial propuesto"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": {
+          "en": "Additional air indicator reported; carpet removal and subfloor treatment reported complete Dec 1, not clearance.",
+          "es": "Indicador adicional de aire; retiro de alfombra y tratamiento del contrapiso reportados completos el 1 dic., no equivale a clearance."
+        }
+      },
+      "7": {
+        "start": "2027-02-15",
+        "end": "2027-03-05",
+        "front": "A",
+        "status": {
+          "en": "Lower front · proposed sequential work",
+          "es": "Frente inferior · trabajo secuencial propuesto"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": {
+          "en": "West corridor: priority air-count location; surface finding. Carpet removal and subfloor treatment reported complete Dec 2, not clearance.",
+          "es": "Pasillo oeste: ubicación prioritaria por recuento de aire; hallazgo superficial. Retiro de alfombra y tratamiento del contrapiso reportados completos el 2 dic., no equivale a clearance."
+        }
+      },
+      "8": {
+        "start": "2027-03-01",
+        "end": "2027-03-19",
+        "front": "A",
+        "status": {
+          "en": "Lower front · proposed sequential work",
+          "es": "Frente inferior · trabajo secuencial propuesto"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": {
+          "en": "Carpet removal and subfloor treatment reported complete Dec 2; not environmental clearance.",
+          "es": "Retiro de alfombra y tratamiento del contrapiso reportados completos el 2 dic.; no equivale a clearance ambiental."
+        }
+      },
+      "9": {
+        "start": "2027-03-08",
+        "end": "2027-03-26",
+        "front": "A",
+        "status": {
+          "en": "Lower front · proposed sequential work",
+          "es": "Frente inferior · trabajo secuencial propuesto"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": null
+      },
+      "10": {
+        "start": "2027-03-22",
+        "end": "2027-04-09",
+        "front": "A",
+        "status": {
+          "en": "Lower front · proposed sequential work",
+          "es": "Frente inferior · trabajo secuencial propuesto"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": null
+      },
+      "11": {
+        "start": "2027-03-29",
+        "end": "2027-04-16",
+        "front": "A",
+        "status": {
+          "en": "Lower front · proposed sequential work",
+          "es": "Frente inferior · trabajo secuencial propuesto"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": null
+      },
+      "12": {
+        "start": "2027-04-12",
+        "end": "2027-04-30",
+        "front": "A",
+        "status": {
+          "en": "Lower front · proposed sequential work",
+          "es": "Frente inferior · trabajo secuencial propuesto"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": null
+      },
+      "14": {
+        "start": "2027-04-19",
+        "end": "2027-05-07",
+        "front": "A",
+        "status": {
+          "en": "Lower front · proposed sequential work",
+          "es": "Frente inferior · trabajo secuencial propuesto"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": null
+      },
+      "15": {
+        "start": "2027-05-03",
+        "end": "2027-05-21",
+        "front": "A",
+        "status": {
+          "en": "Lower front · proposed sequential work",
+          "es": "Frente inferior · trabajo secuencial propuesto"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": null
+      },
+      "16": {
+        "start": "2027-05-10",
+        "end": "2027-05-28",
+        "front": "A",
+        "status": {
+          "en": "Lower front · proposed sequential work",
+          "es": "Frente inferior · trabajo secuencial propuesto"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": null
+      },
+      "17": {
+        "start": "2027-01-25",
+        "end": "2027-02-12",
+        "front": "B",
+        "status": {
+          "en": "Upper front · moisture/readiness release required",
+          "es": "Frente superior · requiere liberación por humedad y preparación"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": {
+          "en": "North corridor: priority air-count location and reported surface finding.",
+          "es": "Pasillo norte: ubicación prioritaria por recuento de aire y hallazgo superficial reportado."
+        }
+      },
+      "18": {
+        "start": "2027-04-19",
+        "end": "2027-05-07",
+        "front": "B",
+        "status": {
+          "en": "Upper front · moisture/readiness release required",
+          "es": "Frente superior · requiere liberación por humedad y preparación"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": {
+          "en": "West window moisture concern reported; source correction and accepted retest required.",
+          "es": "Humedad reportada en ventana oeste; se requiere corregir fuente y repetir prueba con aceptación."
+        }
+      },
+      "19": {
+        "start": "2027-03-08",
+        "end": "2027-03-26",
+        "front": "B",
+        "status": {
+          "en": "Upper front · moisture/readiness release required",
+          "es": "Frente superior · requiere liberación por humedad y preparación"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": {
+          "en": "North corridor: additional air indicator reported.",
+          "es": "Pasillo norte: indicador adicional de aire reportado."
+        }
+      },
+      "20": {
+        "start": "2027-02-15",
+        "end": "2027-03-05",
+        "front": "B",
+        "status": {
+          "en": "Upper front · moisture/readiness release required",
+          "es": "Frente superior · requiere liberación por humedad y preparación"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": {
+          "en": "West corridor: priority air-count location and window moisture concern.",
+          "es": "Pasillo oeste: ubicación prioritaria por recuento de aire y humedad en ventana."
+        }
+      },
+      "21": {
+        "start": "2027-03-29",
+        "end": "2027-04-16",
+        "front": "B",
+        "status": {
+          "en": "Upper front · moisture/readiness release required",
+          "es": "Frente superior · requiere liberación por humedad y preparación"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": {
+          "en": "West subfloor moisture concern reported; source correction and accepted retest required.",
+          "es": "Humedad reportada en contrapiso oeste; se requiere corregir fuente y repetir prueba con aceptación."
+        }
+      },
+      "PH": {
+        "start": "2027-05-10",
+        "end": "2027-05-28",
+        "front": "B",
+        "status": {
+          "en": "Upper front · moisture/readiness release required",
+          "es": "Frente superior · requiere liberación por humedad y preparación"
+        },
+        "detail": {
+          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
+          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+        },
+        "priority": {
+          "en": "Coastal assessed the Penthouse Dec 10; supplemental report pending.",
+          "es": "Coastal evaluó el Penthouse el 10 dic.; informe complementario pendiente."
+        }
+      }
+    }
+  }
 }
