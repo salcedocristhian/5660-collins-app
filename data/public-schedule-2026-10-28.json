@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-12-10",
-  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372. December 7 MTD coordination reports Relats package delivery target December 11. December 8 chiller permit record synchronization only; no new construction or inspection dates confirmed. December 10 Boiler #2 estimate request and City guardrail correction report dated December 3; no construction start confirmed.",
+  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372. December 7 MTD coordination reports Relats package delivery target December 11. December 8 chiller permit record synchronization only; no new construction or inspection dates confirmed. December 10 Boiler #2 estimate request and City guardrail correction report dated December 3; no construction start confirmed. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393.",
   "isVerifiedCalendar": false,
   "timeline": [
     {
@@ -349,14 +349,14 @@
       "month": "DEC",
       "day": "09",
       "title": {
-        "en": "Coastal remediation protocol · tentative report delivery",
-        "es": "Protocolo de Coastal · entrega tentativa del informe"
+        "en": "Coastal assessment · report dated Dec 9",
+        "es": "Evaluación de Coastal · informe del 9 dic."
       },
       "detail": {
-        "en": "Subject to laboratory turnaround and consultant review. Share with SERVPRO upon receipt; coordinate and publish the revised schedule. Not a confirmed restart date.",
-        "es": "Sujeto a los tiempos del laboratorio y revisión del consultor. Compartir con SERVPRO al recibirlo; coordinar y publicar el nuevo cronograma. No es fecha confirmada de reanudación."
+        "en": "MTD received Coastal’s December 9 environmental assessment and submitted a proposed action plan to the Board on December 10. The assessment identified hallway areas requiring remediation and follow-up testing. No additional work authorization, environmental clearance or restart date is confirmed.",
+        "es": "MTD recibió la evaluación ambiental de Coastal del 9 de diciembre y presentó un plan propuesto al Board el 10 de diciembre. Se identificaron áreas de pasillos que requieren remediación y pruebas de seguimiento. No se confirma autorización de trabajos adicionales, liberación ambiental ni fecha de reanudación."
       },
-      "status": "tentative"
+      "status": "verified"
     },
     {
       "date": "2026-12-09",
@@ -427,6 +427,34 @@
         "es": "SMB2026-04192 requiere permiso ELC emitido e inspección final completada para esta fecha según el reporte de la audiencia del 17. Solicitar acta escrita; no significa caso cerrado."
       },
       "status": "follow-up"
+    },
+    {
+      "date": "2026-12-10",
+      "month": "DEC",
+      "day": "10",
+      "title": {
+        "en": "Coastal report reviewed · proposed plan sent to Board",
+        "es": "Informe de Coastal revisado · propuesta enviada al Board"
+      },
+      "detail": {
+        "en": "MTD received Coastal’s December 9 environmental assessment and submitted a proposed action plan to the Board on December 10. The assessment identified hallway areas requiring remediation and follow-up testing. No additional work authorization, environmental clearance or restart date is confirmed.",
+        "es": "MTD recibió la evaluación ambiental de Coastal del 9 de diciembre y presentó un plan propuesto al Board el 10 de diciembre. Se identificaron áreas de pasillos que requieren remediación y pruebas de seguimiento. No se confirma autorización de trabajos adicionales, liberación ambiental ni fecha de reanudación."
+      },
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-10",
+      "month": "DEC",
+      "day": "10",
+      "title": {
+        "en": "Stairway guardrails · signed combined plans received",
+        "es": "Barandas de escaleras · planos unificados firmados recibidos"
+      },
+      "detail": {
+        "en": "Relats Engineering’s revised two-sheet PDF A1.0 and A1.1, signed December 10, addresses the City’s request to consolidate both sheets in one file under BC2628393. The December 3 correction report remains the last verified City review outcome; narrative response, resubmittal, acceptance and permit issuance are not confirmed. Fire and Structural passed their December review cycle as recorded in the report.",
+        "es": "El PDF revisado de Relats Engineering contiene A1.0 y A1.1 y muestra firma del 10 de diciembre; atiende la solicitud municipal de unificar ambas láminas en BC2628393. El reporte del 3 de diciembre es el último resultado municipal verificado; no se confirma narrativa de respuestas, reenvío, aceptación ni emisión del permiso. Fire y Structural aprobaron según el reporte."
+      },
+      "status": "verified"
     }
   ],
   "gymUpcoming": [
@@ -456,8 +484,8 @@
     }
   ],
   "scheduleNotice": {
-    "en": "SERVPRO has temporarily paused hallway mold remediation activities pending Coastal Indoor Environmental Consultants’ written report. The report is expected to establish the definitive remediation protocol for the remaining hallway work. Once received, the report will be shared with SERVPRO, which will coordinate resumption in accordance with Coastal’s instructions. The revised work schedule will be published promptly in this app once coordinated. No restart date is confirmed. Remediation and final flooring follow different timelines. The earlier plan to advance carpet removal during Air MD reporting windows is superseded by this temporary pause. The previously discussed 17-week remediation projection is historical and subject to revision; it is not a confirmed completion date. Flooring selection and ordering remain pending. SERVPRO daily field reports dated December 1 and 2, 2026 (project 26-0698 MLD) report carpet and padding removal, tack strip and nail removal, debris collection, antimicrobial cleaning and encapsulation of affected subfloor areas as 100% complete on Floors 6, 7 and 8. Floor 6 was reported complete December 1; Floor 7 advanced from 35% on December 1 to 100% on December 2; Floor 8 was reported complete December 2. This is completion of the reported scope only, not environmental clearance, drywall completion or final flooring installation.",
-    "es": "SERVPRO ha suspendido temporalmente las actividades de remediación de moho en los pasillos a la espera del informe escrito de Coastal Indoor Environmental Consultants. Se espera que el informe establezca el protocolo definitivo de remediación para los trabajos restantes. Una vez recibido, se compartirá con SERVPRO para coordinar la reanudación conforme a las instrucciones de Coastal. El cronograma actualizado se publicará de inmediato en esta aplicación una vez coordinado. No hay fecha confirmada de reanudación. La remediación y el piso definitivo tienen cronogramas distintos. El plan anterior de adelantar el retiro de alfombra durante la espera de informes de Air MD queda sustituido por esta pausa temporal. La proyección anterior de unas 17 semanas es histórica y está sujeta a revisión; no es una fecha confirmada de terminación. La selección y el pedido del piso siguen pendientes. Los reportes diarios de SERVPRO del 1 y 2 de diciembre de 2026 (proyecto 26-0698 MLD) reportan al 100% el retiro de alfombra, padding, tack strips y clavos, retiro de escombros, limpieza antimicrobiana y encapsulación de áreas afectadas del subfloor en los pisos 6, 7 y 8. El piso 6 se reportó completo el 1 de diciembre; el piso 7 pasó del 35% el 1 de diciembre al 100% el 2 de diciembre; el piso 8 se reportó completo el 2 de diciembre. El porcentaje corresponde únicamente al alcance reportado, no al clearance ambiental, drywall o instalación del piso definitivo."
+    "en": "MTD received Coastal’s December 9 environmental assessment and submitted a proposed action plan to the Board on December 10. The assessment identified hallway areas requiring remediation and follow-up testing. No additional work authorization, environmental clearance or restart date is confirmed. The proposed plan includes corrective work and independent verification on Floors 2–4 followed by progressive remediation, and a separate priority micro-cleaning and HEPA-filtration effort for the four identified corridors with Coastal follow-up sampling. Window sealing and testing are proposed, not authorized. Applicable written clearance and required inspections must precede containment removal and wall closure. No additional authorization or schedule is confirmed. Fire Watch remains active under its existing schedule. Confirm Board direction, Coastal’s technical requirements and supplemental results, and the revised work sequence. Publish the confirmed floor-by-floor schedule after authorizations and coordination. No restart date is confirmed; flooring selection and ordering remain pending. December 1–2 field reports recorded carpet removal and subfloor treatment completion on Floors 6–8 only; this was not clearance or reconstruction. Previous schedules are historical.",
+    "es": "MTD recibió la evaluación ambiental de Coastal del 9 de diciembre y presentó un plan propuesto al Board el 10 de diciembre. Se identificaron áreas de pasillos que requieren remediación y pruebas de seguimiento. No se confirma autorización de trabajos adicionales, liberación ambiental ni fecha de reanudación. El plan propuesto incluye rectificación y verificación independiente en los pisos 2–4, seguidas de remediación progresiva, y una intervención prioritaria de limpieza especializada y filtración HEPA en los cuatro pasillos identificados, con nuevas muestras de Coastal. El sellado y pruebas de ventanas son propuestas, no autorizaciones. Se requieren liberación escrita e inspecciones aplicables antes de retirar containment y cerrar paredes. No hay autorización adicional ni cronograma confirmado. Fire Watch continúa activo según su horario vigente. Confirmar la dirección del Board, los requisitos técnicos y resultados complementarios de Coastal, y la secuencia revisada. Publicar el cronograma confirmado por piso tras las autorizaciones y coordinación. No hay fecha de reanudación confirmada; sigue pendiente la selección y pedido del piso. Los reportes del 1–2 de diciembre registraron la finalización de retiro de alfombra y tratamiento del contrapiso en pisos 6–8 únicamente; no fue liberación ni reconstrucción. Cronogramas anteriores son históricos."
   },
   "carpetFieldReports": {
     "project": "26-0698 MLD",
@@ -491,5 +519,5 @@
       }
     ]
   },
-  "version": "20261209-elevator-firewatch-v26"
+  "version": "20261210-coastal-update-v29"
 }
