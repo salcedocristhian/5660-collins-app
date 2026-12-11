@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "20261210-coastal-update-v29",
-  "updatedAt": "2026-12-10",
+  "version": "20261211-elss-guardrails-v30",
+  "updatedAt": "2026-12-11",
   "approvalStatus": "draft",
-  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified. December 10: City correction report dated December 3 for BC2628393 and City application dated November 25 for BPI2650811 reconciled; live portal verification remains unavailable. December 10 Boiler #2 estimate request recorded as coordination only; no permit status changed.",
+  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified. December 10: City correction report dated December 3 for BC2628393 and City application dated November 25 for BPI2650811 reconciled; live portal verification remains unavailable. December 10 Boiler #2 estimate request recorded as coordination only; no permit status changed. December 11: Fire Department confirms alarm and sprinkler under review; extension request referred, not approved. Stair guardrail file upload confirmed for matching scope; complete resubmittal and issuance pending.",
   "display": {
     "showCodeCases": false
   },
@@ -44,12 +44,13 @@
       "group": "review",
       "scope": "Fire sprinkler (ELSS)",
       "number": "FP0826-7612",
-      "status": "File uploaded November 17; City review pending",
-      "next": "Confirm review of November 17 upload and remaining City corrections",
+      "status": "Under review — Fire Department confirmed Dec 11",
+      "next": "Verify remaining City corrections. Continue both permit processes and obtain written extension decision and revised compliance deadline; no new deadline confirmed.",
       "bond": "Yes",
       "duration": "10 months",
       "completion": "Aug 2027, est.",
-      "note": "Submitted Aug 31. First City comments Sep 18. Updated fire pump flow test performed Sep 23. Project team reports one additional file uploaded November 17; no acceptance or issued permit confirmed."
+      "note": "Submitted Aug 31. First City comments Sep 18. Updated fire pump flow test performed Sep 23. Project team reports one additional file uploaded November 17; no acceptance or issued permit confirmed. On December 11, Chief Joseph Bacallao acknowledged the ELSS extension request for violation FD2025-06502 and referred it to the Fire Marshal and High-Rise Inspector. Fire Alarm FP1126-7824 and Fire Sprinkler FP0826-7612 are confirmed under review. The extension, revised compliance deadline, permit issuance and resolution of prior corrections remain unconfirmed.",
+      "asOf": "2026-12-11"
     },
     {
       "id": "corridor",
@@ -212,13 +213,13 @@
       "group": "review",
       "scope": "Stairwell guardrails",
       "number": "BC2628393",
-      "status": "Signed combined plans received Dec 10; City corrections remain pending",
-      "next": "Confirm response narrative and complete resubmittal; track Building acceptance and permit issuance before scheduling installation.",
+      "status": "File upload confirmed · approval pending",
+      "next": "Confirm complete resubmittal and response narrative; recheck City review and permit issuance before scheduling installation.",
       "bond": "TBD",
       "duration": "TBD",
       "completion": "TBD",
-      "note": "City Permit Corrections Report BC2628393 dated December 3, 2026: cycle 2 received November 17, completed December 3 (Fail). Building Fail November 25; Fire Building Pass December 2; Permit Intake Pass November 17; Public Works Pass November 24; Structural Pass November 23; Urban Forestry Pass November 18; Submittal Version Complete Fail December 3 (pending uploads). Building requires complete discipline sheets in one PDF including A-1.0 and A1.1. Earlier comments require narrative responses and numbered bold clouds. No later resubmittal, issuance or inspection confirmed. Relats Engineering’s revised two-sheet PDF A1.0 and A1.1, signed December 10, addresses the City’s request to consolidate both sheets in one file under BC2628393. The December 3 correction report remains the last verified City review outcome; narrative response, resubmittal, acceptance and permit issuance are not confirmed. Fire and Structural passed their December review cycle as recorded in the report.",
-      "asOf": "2026-12-10",
+      "note": "City Permit Corrections Report BC2628393 dated December 3, 2026: cycle 2 received November 17, completed December 3 (Fail). Building Fail November 25; Fire Building Pass December 2; Permit Intake Pass November 17; Public Works Pass November 24; Structural Pass November 23; Urban Forestry Pass November 18; Submittal Version Complete Fail December 3 (pending uploads). Building requires complete discipline sheets in one PDF including A-1.0 and A1.1. Earlier comments require narrative responses and numbered bold clouds. No later review outcome, issuance or inspection confirmed. Relats Engineering’s revised two-sheet PDF A1.0 and A1.1, signed December 10, addresses the City’s request to consolidate both sheets in one file under BC2628393. The December 3 correction report remains the last verified City review outcome; narrative response, complete resubmittal, acceptance and permit issuance are not confirmed. Fire and Structural passed their December review cycle as recorded in the report. December 11: City portal confirmed a successful file upload for the matching stair guardrail scope. Relats Engineering’s combined A1.0/A1.1 plans were signed December 10. The screenshot does not show the permit number or filename; BC2628393 is the matching permit in the project tracker. Full resubmittal, response narrative, new review cycle, acceptance and issuance remain unverified. The December 3 failed review remains the last documented outcome. Proposed sequence: stairs 1, 2, 3 top-down, one stair and one floor-to-floor segment at a time; reopen daily, maintain required egress, retain existing rails, no on-site hot work; stair 4 excluded. No installation date confirmed.",
+      "asOf": "2026-12-11",
       "reviewPath": [
         {
           "label": "Permit Intake",
@@ -247,12 +248,12 @@
         },
         {
           "label": "Building",
-          "detail": "Fail Nov 25; combined signed A1.0/A1.1 received Dec 10; City acceptance pending",
+          "detail": "Fail Nov 25; matching scope file upload confirmed Dec 11; City acceptance pending",
           "state": "next"
         },
         {
           "label": "Submittal Version Complete",
-          "detail": "Fail — Dec 3; resubmit complete discipline PDF",
+          "detail": "Fail Dec 3; file upload confirmed Dec 11; complete resubmittal and new review cycle unverified",
           "state": "next"
         }
       ]
@@ -330,12 +331,13 @@
       "group": "review",
       "scope": "Fire alarm (ELSS)",
       "number": "FP1126-7824",
-      "status": "32 pages/files uploaded; one combined PDF resubmittal required",
-      "next": "Sciens to consolidate all 32 pages into one ordered PDF and resubmit for City review",
+      "status": "Under review — Fire Department confirmed Dec 11",
+      "next": "Verify combined PDF correction and remaining review requirements. Continue both permit processes and obtain written extension decision and revised compliance deadline; no new deadline confirmed.",
       "bond": "Yes",
       "duration": "10 months",
       "completion": "Sep 2027, est.",
-      "note": "Sciens supplied FP1126-7824 Nov 3. As reported November 18, 32 separate files/pages are on the application and the City requested a single combined PDF upload. No issued permit card has been supplied. Separate from sprinkler FP0826-7612 and gym/Genset work."
+      "note": "Sciens supplied FP1126-7824 Nov 3. As reported November 18, 32 separate files/pages are on the application and the City requested a single combined PDF upload. No issued permit card has been supplied. Separate from sprinkler FP0826-7612 and gym/Genset work. On December 11, Chief Joseph Bacallao acknowledged the ELSS extension request for violation FD2025-06502 and referred it to the Fire Marshal and High-Rise Inspector. Fire Alarm FP1126-7824 and Fire Sprinkler FP0826-7612 are confirmed under review. The extension, revised compliance deadline, permit issuance and resolution of prior corrections remain unconfirmed.",
+      "asOf": "2026-12-11"
     },
     {
       "id": "doors",
@@ -487,6 +489,7 @@
     "MTD coordination update December 7, 2026: Relats Engineering package delivery expected December 11.",
     "City of Miami Beach Permit Corrections Report BC2628393, December 3, 2026",
     "City of Miami Beach Permit Application BPI2650811, November 25, 2026",
-    "STONE coordination email dated December 10, 2026 — Boiler #2 Replacement, Request for Cost Estimate (project correspondence, not AHJ approval)"
+    "STONE coordination email dated December 10, 2026 — Boiler #2 Replacement, Request for Cost Estimate (project correspondence, not AHJ approval)",
+    "December 11 Bacallao email, 7:31 AM, FD2025-06502; City portal upload screenshot, 7:42 AM; Relats combined A1.0/A1.1 signed December 10."
   ]
 }

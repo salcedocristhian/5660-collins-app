@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-10",
-  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372. December 7 MTD coordination reports Relats package delivery target December 11. December 8 chiller permit record synchronization only; no new construction or inspection dates confirmed. December 10 Boiler #2 estimate request and City guardrail correction report dated December 3; no construction start confirmed. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393.",
+  "asOf": "2026-12-11",
+  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372. December 7 MTD coordination reports Relats package delivery target December 11. December 8 chiller permit record synchronization only; no new construction or inspection dates confirmed. December 10 Boiler #2 estimate request and City guardrail correction report dated December 3; no construction start confirmed. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393. December 11 City portal upload confirmation and Fire Department email; no new construction start or compliance deadline confirmed.",
   "isVerifiedCalendar": false,
   "timeline": [
     {
@@ -22,7 +22,7 @@
       "start": 0,
       "length": 1,
       "group": "review",
-      "note": "FP0826-7612 City corrections; the Oct 30 release target passed without verified permit issuance."
+      "note": "Fire Department confirmed under review December 11; permit issuance unconfirmed."
     },
     {
       "name": {
@@ -32,7 +32,7 @@
       "start": 0,
       "length": 1,
       "group": "review",
-      "note": "Sciens FP1126-7824 application reference Nov 3; City approval/issuance unverified."
+      "note": "Fire Department confirmed under review December 11; permit issuance unconfirmed."
     },
     {
       "name": {
@@ -76,13 +76,13 @@
     },
     {
       "name": {
-        "en": "Stair design · Relats (tentative)",
-        "es": "Diseño escaleras · Relats (tentativo)"
+        "en": "Stair guardrails · file upload",
+        "es": "Barandas · carga de archivo"
       },
       "start": 2,
       "length": 1,
-      "group": "notfiled",
-      "note": "Engineering package expected December 11, 2026; receipt, review and permitting pending. No approved construction date."
+      "group": "review",
+      "note": "Matching scope file upload confirmed Dec 11; full resubmittal and approval pending. No construction start confirmed."
     },
     {
       "name": {
@@ -429,6 +429,34 @@
       "status": "tentative"
     },
     {
+      "date": "2026-12-11",
+      "month": "DEC",
+      "day": "11",
+      "title": {
+        "en": "Stairway guardrails · file upload confirmed",
+        "es": "Barandas de escaleras · carga de archivo confirmada"
+      },
+      "detail": {
+        "en": "December 11: City portal confirmed a successful file upload for the matching stair guardrail scope. Relats Engineering’s combined A1.0/A1.1 plans were signed December 10. The screenshot does not show the permit number or filename; BC2628393 is the matching permit in the project tracker. Full resubmittal, response narrative, new review cycle, acceptance and issuance remain unverified. The December 3 failed review remains the last documented outcome. Proposed sequence: stairs 1, 2, 3 top-down, one stair and one floor-to-floor segment at a time; reopen daily, maintain required egress, retain existing rails, no on-site hot work; stair 4 excluded. No installation date confirmed.",
+        "es": "11 de diciembre: el portal municipal confirmó carga exitosa de un archivo para el alcance correspondiente de barandas. Los planos unificados A1.0/A1.1 de Relats Engineering se firmaron el 10 de diciembre. La captura no muestra número de permiso ni nombre de archivo; BC2628393 es el permiso correspondiente del registro del proyecto. No se confirma radicación completa, narrativa, nuevo ciclo, aceptación ni emisión. El ciclo fallido del 3 de diciembre sigue siendo el último resultado documentado. Secuencia propuesta: escaleras 1, 2 y 3 de arriba hacia abajo, una escalera y un tramo entre pisos a la vez; reapertura diaria, mantener egreso requerido y barandas existentes, sin trabajo en caliente en sitio; escalera 4 excluida. Sin fecha de instalación confirmada."
+      },
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-11",
+      "month": "DEC",
+      "day": "11",
+      "title": {
+        "en": "ELSS · extension request referred; permits under review",
+        "es": "ELSS · solicitud de extensión remitida; permisos en revisión"
+      },
+      "detail": {
+        "en": "On December 11, Chief Joseph Bacallao acknowledged the ELSS extension request for violation FD2025-06502 and referred it to the Fire Marshal and High-Rise Inspector. Fire Alarm FP1126-7824 and Fire Sprinkler FP0826-7612 are confirmed under review. The extension, revised compliance deadline, permit issuance and resolution of prior corrections remain unconfirmed.",
+        "es": "El 11 de diciembre, Chief Joseph Bacallao acusó recibo de la solicitud de extensión ELSS de la violación FD2025-06502 y la remitió al Fire Marshal y al inspector de edificios altos. Fire Alarm FP1126-7824 y Fire Sprinkler FP0826-7612 están confirmados en revisión. No se confirma aprobación de extensión, nuevo plazo, emisión de permisos ni resolución de correcciones anteriores."
+      },
+      "status": "verified"
+    },
+    {
       "date": "2026-12-14",
       "month": "DEC",
       "day": "14",
@@ -441,6 +469,34 @@
         "es": "El 14 O 21 de diciembre son alternativas tentativas de lunes por la mañana, solo si se autoriza la opción de fin de semana y se confirma disponibilidad municipal. Sin cita confirmada."
       },
       "status": "tentative"
+    },
+    {
+      "date": "2026-12-14",
+      "month": "DEC",
+      "day": "14",
+      "title": {
+        "en": "Guardrails · review follow-up target",
+        "es": "Barandas · seguimiento de revisión"
+      },
+      "detail": {
+        "en": "Confirm complete resubmittal and response narrative; recheck City review and permit issuance before scheduling installation.",
+        "es": "Confirmar radicación completa y narrativa; verificar revisión y emisión antes de programar instalación."
+      },
+      "status": "follow-up"
+    },
+    {
+      "date": "2026-12-15",
+      "month": "DEC",
+      "day": "15",
+      "title": {
+        "en": "ELSS · extension follow-up if no response",
+        "es": "ELSS · seguimiento de extensión si no hay respuesta"
+      },
+      "detail": {
+        "en": "Continue both permit processes and obtain written extension decision and revised compliance deadline; no new deadline confirmed.",
+        "es": "Continuar ambos trámites y obtener decisión escrita de extensión y nuevo plazo; no hay nuevo plazo confirmado."
+      },
+      "status": "follow-up"
     },
     {
       "date": "2027-03-17",
@@ -519,5 +575,5 @@
       }
     ]
   },
-  "version": "20261210-coastal-update-v29"
+  "version": "20261211-elss-guardrails-v30"
 }

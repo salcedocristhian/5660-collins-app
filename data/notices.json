@@ -1,15 +1,56 @@
 {
   "schemaVersion": 1,
-  "version": "20261210-coastal-update-v29",
-  "publishedAt": "2026-12-10",
+  "version": "20261211-elss-guardrails-v30",
+  "publishedAt": "2026-12-11",
   "approvalStatus": "draft",
-  "approvalNote": "December 9 resident update: freight elevator shutdown confirmed for Friday, December 18, 2026 at 6:00 p.m. under City permit EVC1026-3372; return to service requires completion and final City of Miami Beach inspection. Fire Watch coverage confirmed active per Fire Marshal requirement: Monday–Friday 5:00 p.m.–8:00 a.m. and 24-hour coverage on weekends. No push notification sent. December 10 PM-authorized publication of Boiler #2 coordination and documented permit reconciliation; no resident push sent. Dec 10: MTD project-status information only; Board approval of the resident notice and new work remains pending. No push sent.",
+  "approvalNote": "December 9 resident update: freight elevator shutdown confirmed for Friday, December 18, 2026 at 6:00 p.m. under City permit EVC1026-3372; return to service requires completion and final City of Miami Beach inspection. Fire Watch coverage confirmed active per Fire Marshal requirement: Monday–Friday 5:00 p.m.–8:00 a.m. and 24-hour coverage on weekends. No push notification sent. December 10 PM-authorized publication of Boiler #2 coordination and documented permit reconciliation; no resident push sent. Dec 10: MTD project-status information only; Board approval of the resident notice and new work remains pending. No push sent. December 11: PM-authorized informational permit updates; no Board-approved resident notice or push notification implied.",
   "property": {
     "name": "5660 Collins Avenue",
     "location": "Miami Beach, Florida",
     "managementEmail": "Manager@5660condo.com"
   },
   "notices": [
+    {
+      "id": "guardrails-upload-2026-12-11",
+      "date": "2026-12-11",
+      "category": "permits",
+      "priority": "normal",
+      "projectId": "guardrails",
+      "title": {
+        "en": "Stairway guardrails · file upload confirmed",
+        "es": "Barandas de escaleras · carga de archivo confirmada"
+      },
+      "message": {
+        "en": "December 11: City portal confirmed a successful file upload for the matching stair guardrail scope. Relats Engineering’s combined A1.0/A1.1 plans were signed December 10. The screenshot does not show the permit number or filename; BC2628393 is the matching permit in the project tracker. Full resubmittal, response narrative, new review cycle, acceptance and issuance remain unverified. The December 3 failed review remains the last documented outcome. Proposed sequence: stairs 1, 2, 3 top-down, one stair and one floor-to-floor segment at a time; reopen daily, maintain required egress, retain existing rails, no on-site hot work; stair 4 excluded. No installation date confirmed.",
+        "es": "11 de diciembre: el portal municipal confirmó carga exitosa de un archivo para el alcance correspondiente de barandas. Los planos unificados A1.0/A1.1 de Relats Engineering se firmaron el 10 de diciembre. La captura no muestra número de permiso ni nombre de archivo; BC2628393 es el permiso correspondiente del registro del proyecto. No se confirma radicación completa, narrativa, nuevo ciclo, aceptación ni emisión. El ciclo fallido del 3 de diciembre sigue siendo el último resultado documentado. Secuencia propuesta: escaleras 1, 2 y 3 de arriba hacia abajo, una escalera y un tramo entre pisos a la vez; reapertura diaria, mantener egreso requerido y barandas existentes, sin trabajo en caliente en sitio; escalera 4 excluida. Sin fecha de instalación confirmada."
+      },
+      "residentAction": {
+        "en": "No resident action is required; continue following Building Management instructions.",
+        "es": "No se requiere acción de residentes; siga las instrucciones de Administración."
+      }
+    },
+    {
+      "id": "elss-extension-referred-2026-12-11",
+      "date": "2026-12-11",
+      "category": "permits",
+      "priority": "normal",
+      "projectId": "alarm",
+      "relatedProjectIds": [
+        "sprinkler"
+      ],
+      "title": {
+        "en": "ELSS · extension request referred; permits under review",
+        "es": "ELSS · solicitud de extensión remitida; permisos en revisión"
+      },
+      "message": {
+        "en": "On December 11, Chief Joseph Bacallao acknowledged the ELSS extension request for violation FD2025-06502 and referred it to the Fire Marshal and High-Rise Inspector. Fire Alarm FP1126-7824 and Fire Sprinkler FP0826-7612 are confirmed under review. The extension, revised compliance deadline, permit issuance and resolution of prior corrections remain unconfirmed.",
+        "es": "El 11 de diciembre, Chief Joseph Bacallao acusó recibo de la solicitud de extensión ELSS de la violación FD2025-06502 y la remitió al Fire Marshal y al inspector de edificios altos. Fire Alarm FP1126-7824 y Fire Sprinkler FP0826-7612 están confirmados en revisión. No se confirma aprobación de extensión, nuevo plazo, emisión de permisos ni resolución de correcciones anteriores."
+      },
+      "residentAction": {
+        "en": "No resident action is required; continue following Building Management instructions.",
+        "es": "No se requiere acción de residentes; siga las instrucciones de Administración."
+      }
+    },
     {
       "id": "corridor-coastal-assessment-2026-12-10",
       "date": "2026-12-10",
@@ -643,22 +684,22 @@
         "es": "Sistema de rociadores"
       },
       "summary": {
-        "en": "Fire Sprinkler FP0826-7612: an additional file was uploaded November 17, 2026 and remains pending City review; the permit is not confirmed issued.",
-        "es": "Fire Sprinkler FP0826-7612: se subió un archivo adicional el 17 de noviembre de 2026 y sigue pendiente de revisión municipal; no se confirma permiso emitido."
+        "en": "Fire Sprinkler FP0826-7612: an additional file was uploaded November 17, 2026 and remains pending City review; the permit is not confirmed issued. On December 11, Chief Joseph Bacallao acknowledged the ELSS extension request for violation FD2025-06502 and referred it to the Fire Marshal and High-Rise Inspector. Fire Alarm FP1126-7824 and Fire Sprinkler FP0826-7612 are confirmed under review. The extension, revised compliance deadline, permit issuance and resolution of prior corrections remain unconfirmed.",
+        "es": "Fire Sprinkler FP0826-7612: se subió un archivo adicional el 17 de noviembre de 2026 y sigue pendiente de revisión municipal; no se confirma permiso emitido. El 11 de diciembre, Chief Joseph Bacallao acusó recibo de la solicitud de extensión ELSS de la violación FD2025-06502 y la remitió al Fire Marshal y al inspector de edificios altos. Fire Alarm FP1126-7824 y Fire Sprinkler FP0826-7612 están confirmados en revisión. No se confirma aprobación de extensión, nuevo plazo, emisión de permisos ni resolución de correcciones anteriores."
       }
     },
     {
       "id": "alarm",
       "category": "life-safety",
       "permit": "FP1126-7824",
-      "status": "application-reference",
+      "status": "pending",
       "title": {
         "en": "Fire alarm modernization",
         "es": "Modernización de alarma de incendios"
       },
       "summary": {
-        "en": "Fire Alarm FP1126-7824: 32 files/pages were uploaded but must be resubmitted together as one PDF. City approval and permit issuance remain pending.",
-        "es": "Fire Alarm FP1126-7824: se subieron 32 archivos/páginas, pero deben volver a presentarse juntos en un solo PDF. Siguen pendientes la aprobación y emisión municipal."
+        "en": "Fire Alarm FP1126-7824: 32 files/pages were uploaded but must be resubmitted together as one PDF. City approval and permit issuance remain pending. On December 11, Chief Joseph Bacallao acknowledged the ELSS extension request for violation FD2025-06502 and referred it to the Fire Marshal and High-Rise Inspector. Fire Alarm FP1126-7824 and Fire Sprinkler FP0826-7612 are confirmed under review. The extension, revised compliance deadline, permit issuance and resolution of prior corrections remain unconfirmed.",
+        "es": "Fire Alarm FP1126-7824: se subieron 32 archivos/páginas, pero deben volver a presentarse juntos en un solo PDF. Siguen pendientes la aprobación y emisión municipal. El 11 de diciembre, Chief Joseph Bacallao acusó recibo de la solicitud de extensión ELSS de la violación FD2025-06502 y la remitió al Fire Marshal y al inspector de edificios altos. Fire Alarm FP1126-7824 y Fire Sprinkler FP0826-7612 están confirmados en revisión. No se confirma aprobación de extensión, nuevo plazo, emisión de permisos ni resolución de correcciones anteriores."
       }
     },
     {
@@ -758,9 +799,45 @@
         "en": "Survey field visit completed; engineering is awaiting the survey deliverable before advancing plans.",
         "es": "Se realizó la visita de levantamiento; ingeniería espera el documento final para avanzar con los planos."
       }
+    },
+    {
+      "id": "guardrails",
+      "category": "permits",
+      "permit": "BC2628393",
+      "status": "pending",
+      "title": {
+        "en": "Stairwell guardrails",
+        "es": "Barandas de escaleras"
+      },
+      "summary": {
+        "en": "December 11: City portal confirmed a successful file upload for the matching stair guardrail scope. Relats Engineering’s combined A1.0/A1.1 plans were signed December 10. The screenshot does not show the permit number or filename; BC2628393 is the matching permit in the project tracker. Full resubmittal, response narrative, new review cycle, acceptance and issuance remain unverified. The December 3 failed review remains the last documented outcome. Proposed sequence: stairs 1, 2, 3 top-down, one stair and one floor-to-floor segment at a time; reopen daily, maintain required egress, retain existing rails, no on-site hot work; stair 4 excluded. No installation date confirmed.",
+        "es": "11 de diciembre: el portal municipal confirmó carga exitosa de un archivo para el alcance correspondiente de barandas. Los planos unificados A1.0/A1.1 de Relats Engineering se firmaron el 10 de diciembre. La captura no muestra número de permiso ni nombre de archivo; BC2628393 es el permiso correspondiente del registro del proyecto. No se confirma radicación completa, narrativa, nuevo ciclo, aceptación ni emisión. El ciclo fallido del 3 de diciembre sigue siendo el último resultado documentado. Secuencia propuesta: escaleras 1, 2 y 3 de arriba hacia abajo, una escalera y un tramo entre pisos a la vez; reapertura diaria, mantener egreso requerido y barandas existentes, sin trabajo en caliente en sitio; escalera 4 excluida. Sin fecha de instalación confirmada."
+      }
     }
   ],
   "faq": [
+    {
+      "id": "q-elss-extension-dec11",
+      "question": {
+        "en": "Has the ELSS extension been approved?",
+        "es": "¿Se aprobó la extensión ELSS?"
+      },
+      "answer": {
+        "en": "On December 11, Chief Joseph Bacallao acknowledged the ELSS extension request for violation FD2025-06502 and referred it to the Fire Marshal and High-Rise Inspector. Fire Alarm FP1126-7824 and Fire Sprinkler FP0826-7612 are confirmed under review. The extension, revised compliance deadline, permit issuance and resolution of prior corrections remain unconfirmed.",
+        "es": "El 11 de diciembre, Chief Joseph Bacallao acusó recibo de la solicitud de extensión ELSS de la violación FD2025-06502 y la remitió al Fire Marshal y al inspector de edificios altos. Fire Alarm FP1126-7824 y Fire Sprinkler FP0826-7612 están confirmados en revisión. No se confirma aprobación de extensión, nuevo plazo, emisión de permisos ni resolución de correcciones anteriores."
+      }
+    },
+    {
+      "id": "q-guardrails-upload-dec11",
+      "question": {
+        "en": "Have the stair guardrail plans been submitted?",
+        "es": "¿Se presentaron los planos de barandas?"
+      },
+      "answer": {
+        "en": "December 11: City portal confirmed a successful file upload for the matching stair guardrail scope. Relats Engineering’s combined A1.0/A1.1 plans were signed December 10. The screenshot does not show the permit number or filename; BC2628393 is the matching permit in the project tracker. Full resubmittal, response narrative, new review cycle, acceptance and issuance remain unverified. The December 3 failed review remains the last documented outcome. Proposed sequence: stairs 1, 2, 3 top-down, one stair and one floor-to-floor segment at a time; reopen daily, maintain required egress, retain existing rails, no on-site hot work; stair 4 excluded. No installation date confirmed.",
+        "es": "11 de diciembre: el portal municipal confirmó carga exitosa de un archivo para el alcance correspondiente de barandas. Los planos unificados A1.0/A1.1 de Relats Engineering se firmaron el 10 de diciembre. La captura no muestra número de permiso ni nombre de archivo; BC2628393 es el permiso correspondiente del registro del proyecto. No se confirma radicación completa, narrativa, nuevo ciclo, aceptación ni emisión. El ciclo fallido del 3 de diciembre sigue siendo el último resultado documentado. Secuencia propuesta: escaleras 1, 2 y 3 de arriba hacia abajo, una escalera y un tramo entre pisos a la vez; reapertura diaria, mantener egreso requerido y barandas existentes, sin trabajo en caliente en sitio; escalera 4 excluida. Sin fecha de instalación confirmada."
+      }
+    },
     {
       "id": "q-coastal-dec10-findings",
       "question": {
