@@ -387,6 +387,34 @@
       "status": "follow-up"
     },
     {
+      "date": "2026-12-10",
+      "month": "DEC",
+      "day": "10",
+      "title": {
+        "en": "Coastal report reviewed · proposed plan sent to Board",
+        "es": "Informe de Coastal revisado · propuesta enviada al Board"
+      },
+      "detail": {
+        "en": "MTD received Coastal’s December 9 environmental assessment and submitted a proposed action plan to the Board on December 10. The assessment identified hallway areas requiring remediation and follow-up testing. No additional work authorization, environmental clearance or restart date is confirmed.",
+        "es": "MTD recibió la evaluación ambiental de Coastal del 9 de diciembre y presentó un plan propuesto al Board el 10 de diciembre. Se identificaron áreas de pasillos que requieren remediación y pruebas de seguimiento. No se confirma autorización de trabajos adicionales, liberación ambiental ni fecha de reanudación."
+      },
+      "status": "verified"
+    },
+    {
+      "date": "2026-12-10",
+      "month": "DEC",
+      "day": "10",
+      "title": {
+        "en": "Stairway guardrails · signed combined plans received",
+        "es": "Barandas de escaleras · planos unificados firmados recibidos"
+      },
+      "detail": {
+        "en": "Relats Engineering’s revised two-sheet PDF A1.0 and A1.1, signed December 10, addresses the City’s request to consolidate both sheets in one file under BC2628393. The December 3 correction report remains the last verified City review outcome; narrative response, resubmittal, acceptance and permit issuance are not confirmed. Fire and Structural passed their December review cycle as recorded in the report.",
+        "es": "El PDF revisado de Relats Engineering contiene A1.0 y A1.1 y muestra firma del 10 de diciembre; atiende la solicitud municipal de unificar ambas láminas en BC2628393. El reporte del 3 de diciembre es el último resultado municipal verificado; no se confirma narrativa de respuestas, reenvío, aceptación ni emisión del permiso. Fire y Structural aprobaron según el reporte."
+      },
+      "status": "verified"
+    },
+    {
       "date": "2026-12-11",
       "month": "DEC",
       "day": "11",
@@ -427,34 +455,6 @@
         "es": "SMB2026-04192 requiere permiso ELC emitido e inspección final completada para esta fecha según el reporte de la audiencia del 17. Solicitar acta escrita; no significa caso cerrado."
       },
       "status": "follow-up"
-    },
-    {
-      "date": "2026-12-10",
-      "month": "DEC",
-      "day": "10",
-      "title": {
-        "en": "Coastal report reviewed · proposed plan sent to Board",
-        "es": "Informe de Coastal revisado · propuesta enviada al Board"
-      },
-      "detail": {
-        "en": "MTD received Coastal’s December 9 environmental assessment and submitted a proposed action plan to the Board on December 10. The assessment identified hallway areas requiring remediation and follow-up testing. No additional work authorization, environmental clearance or restart date is confirmed.",
-        "es": "MTD recibió la evaluación ambiental de Coastal del 9 de diciembre y presentó un plan propuesto al Board el 10 de diciembre. Se identificaron áreas de pasillos que requieren remediación y pruebas de seguimiento. No se confirma autorización de trabajos adicionales, liberación ambiental ni fecha de reanudación."
-      },
-      "status": "verified"
-    },
-    {
-      "date": "2026-12-10",
-      "month": "DEC",
-      "day": "10",
-      "title": {
-        "en": "Stairway guardrails · signed combined plans received",
-        "es": "Barandas de escaleras · planos unificados firmados recibidos"
-      },
-      "detail": {
-        "en": "Relats Engineering’s revised two-sheet PDF A1.0 and A1.1, signed December 10, addresses the City’s request to consolidate both sheets in one file under BC2628393. The December 3 correction report remains the last verified City review outcome; narrative response, resubmittal, acceptance and permit issuance are not confirmed. Fire and Structural passed their December review cycle as recorded in the report.",
-        "es": "El PDF revisado de Relats Engineering contiene A1.0 y A1.1 y muestra firma del 10 de diciembre; atiende la solicitud municipal de unificar ambas láminas en BC2628393. El reporte del 3 de diciembre es el último resultado municipal verificado; no se confirma narrativa de respuestas, reenvío, aceptación ni emisión del permiso. Fire y Structural aprobaron según el reporte."
-      },
-      "status": "verified"
     }
   ],
   "gymUpcoming": [
