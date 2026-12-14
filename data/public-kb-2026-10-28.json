@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "20261211-floor-schedule-v31",
-  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status. December 7 MTD gym fire alarm coordination update. December 7 MTD update on Coastal environmental sampling. December 7 MTD update confirming temporary hallway remediation pause. December 4 Class V package supplied by MTD on December 7. December 7 VTS correspondence, City elevator permit EVC1026-3372 issued November 24 and MTD funding confirmation. December 7 MTD coordination update on Relats Engineering package. December 8 permit record synchronization; City permit card MEC2605440 dated November 10, previously supplied November 16. December 9 confirmed resident notice for the freight elevator shutdown beginning December 18 at 6:00 p.m., together with the supplied City work permit. December 9 MTD confirmation of active Fire Watch coverage hours required by the Fire Marshal. December 10 STONE Boiler #2 estimate request and reconciliation of City correction report BC2628393 dated December 3 and City application BPI2650811 dated November 25. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393. December 11 Bacallao correspondence and City portal upload confirmation; Relats A1.0/A1.1 signed Dec 10.",
-  "asOf": "2026-12-11",
+  "version": "20261214-classv-intake-v32",
+  "source": "SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status. December 7 MTD gym fire alarm coordination update. December 7 MTD update on Coastal environmental sampling. December 7 MTD update confirming temporary hallway remediation pause. December 4 Class V package supplied by MTD on December 7. December 7 VTS correspondence, City elevator permit EVC1026-3372 issued November 24 and MTD funding confirmation. December 7 MTD coordination update on Relats Engineering package. December 8 permit record synchronization; City permit card MEC2605440 dated November 10, previously supplied November 16. December 9 confirmed resident notice for the freight elevator shutdown beginning December 18 at 6:00 p.m., together with the supplied City work permit. December 9 MTD confirmation of active Fire Watch coverage hours required by the Fire Marshal. December 10 STONE Boiler #2 estimate request and reconciliation of City correction report BC2628393 dated December 3 and City application BPI2650811 dated November 25. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393. December 11 Bacallao correspondence and City portal upload confirmation; Relats A1.0/A1.1 signed Dec 10. Miami-Dade RER EPS application confirmation Dec 13; ePayment confirmation and Review Summary/Tracking screenshots Dec 14, 2026, 10:37–10:40 AM.",
+  "asOf": "2026-12-14",
   "isLiveSync": false,
-  "notice": "December 9 update: freight elevator shutdown begins Friday, December 18 at 6:00 p.m. and continues through completion and final City inspection. Fire Watch remains active under the Fire Marshal schedule: Monday–Friday 5:00 p.m.–8:00 a.m. and weekends 24 hours. Other project scopes retain their last documented status. Not a live City or Google Drive sync. December 10: Boiler #2 estimate requested; guardrail review and separate corridor electrical intake reconciled from dated City documents. Live City portal status remains unverified. December 10: Coastal assessment received; Board direction and schedule pending. Revised railing file upload confirmed Dec 11; complete resubmittal and issuance pending. On December 11, Chief Joseph Bacallao acknowledged the ELSS extension request for violation FD2025-06502 and referred it to the Fire Marshal and High-Rise Inspector. Fire Alarm FP1126-7824 and Fire Sprinkler FP0826-7612 are confirmed under review. The extension, revised compliance deadline, permit issuance and resolution of prior corrections remain unconfirmed.",
+  "notice": "December 9 update: freight elevator shutdown begins Friday, December 18 at 6:00 p.m. and continues through completion and final City inspection. Fire Watch remains active under the Fire Marshal schedule: Monday–Friday 5:00 p.m.–8:00 a.m. and weekends 24 hours. Other project scopes retain their last documented status. Not a live City or Google Drive sync. December 10: Boiler #2 estimate requested; guardrail review and separate corridor electrical intake reconciled from dated City documents. Live City portal status remains unverified. December 10: Coastal assessment received; Board direction and schedule pending. Revised railing file upload confirmed Dec 11; complete resubmittal and issuance pending. On December 11, Chief Joseph Bacallao acknowledged the ELSS extension request for violation FD2025-06502 and referred it to the Fire Marshal and High-Rise Inspector. Fire Alarm FP1126-7824 and Fire Sprinkler FP0826-7612 are confirmed under review. The extension, revised compliance deadline, permit issuance and resolution of prior corrections remain unconfirmed. December 14: Class V CLV-20260370 submitted, upfront fees paid and intake approved; technical review and issuance pending.",
   "projects": [
     {
       "id": "corridor",
@@ -178,19 +178,19 @@
         "es": "Permiso Clase V · alivio temporal de inundaciones del garaje"
       },
       "status": {
-        "en": "Package prepared · signatures and submission pending",
-        "es": "Paquete preparado · firmas y radicación pendientes"
+        "en": "Intake approved · permit review assigned · technical review pending",
+        "es": "Revisión inicial aprobada · revisor asignado · revisión técnica pendiente"
       },
       "summary": {
-        "en": "The December 4 Class V dewatering package is being prepared for submission to Miami-Dade RER/DERM Water Control Section as an after-the-fact flood-protection application requesting up to 365 days. Its purpose is to address recurring flooding in the below-grade garage during high tides and rainfall using temporary, removable equipment while the permanent stormwater repair is pursued separately under City permit BC2526722. The proposed design collects water from four existing pump pits and routes it to two treatment trains, each limited to 100 GPM (200 GPM combined design capacity). Treated discharge to Indian Creek through the existing PS-2 and PS-4 outfalls is requested, not authorized. The package is prepared for signature and review; there is no confirmed County submission, application number, approval or permit issuance.",
-        "es": "El paquete de desagüe Clase V del 4 de diciembre se prepara para radicación ante la sección Water Control de Miami-Dade RER/DERM como solicitud after-the-fact de protección contra inundaciones por hasta 365 días. Busca atender las inundaciones recurrentes del garaje bajo nivel durante marea alta y lluvia mediante equipos temporales y removibles, mientras se tramita por separado la reparación permanente del drenaje bajo el permiso municipal BC2526722. El diseño propuesto recoge agua de cuatro pozos existentes y la dirige a dos trenes de tratamiento de hasta 100 GPM cada uno (200 GPM de capacidad de diseño combinada). Se solicita la descarga tratada a Indian Creek mediante las salidas existentes PS-2 y PS-4; no está autorizada. El paquete se preparó para firma y revisión; no hay radicación, número de solicitud, aprobación ni emisión del permiso del Condado confirmados."
+        "en": "Miami-Dade RER/DERM received the Class V after-the-fact temporary garage flood-protection application CLV-20260370 on December 13, 2026 at 4:52 PM. Upfront fees were paid December 14 at 8:46 AM. Stacy Stewart approved intake at 9:11 AM; Class V Permit Review was assigned to Yaima Diaz Fabelo at 9:11 AM. The separate Technical Review is pending. The proposed 365-day period is January 1–December 31, 2027, subject to County authorization. The proposed temporary treatment system has a combined design capacity of 200 GPM; the permanent City stormwater repair application BC2526722 is separate. No technical approval, permit issuance, discharge authorization or review deadline is confirmed.",
+        "es": "Miami-Dade RER/DERM recibió la solicitud Clase V after-the-fact CLV-20260370 para protección temporal del garaje el 13 de diciembre de 2026 a las 4:52 PM. Se pagaron las tarifas iniciales el 14 de diciembre a las 8:46 AM. Stacy Stewart aprobó la revisión inicial a las 9:11 AM; la revisión del permiso se asignó a Yaima Diaz Fabelo a las 9:11 AM. La revisión técnica separada sigue pendiente. El período propuesto de 365 días es del 1 de enero al 31 de diciembre de 2027, sujeto a autorización del Condado. El sistema temporal propuesto tiene capacidad de diseño combinada de 200 GPM; la solicitud municipal permanente BC2526722 es independiente. No se confirma aprobación técnica, emisión, autorización de descarga ni plazo de revisión."
       },
       "next": {
-        "en": "Obtain required Association/agent signatures, Engineer of Record review and signed/sealed technical documents; submit through the County’s RER Electronic Permits and Reviews System. Record the County tracking number once assigned and address reviewer comments. Complete applicable field verification, pilot testing and engineering review before equipment procurement and operation as specified. No discharge to Indian Creek before Class V permit issuance and applicable authorization. The requested duration is not a guaranteed approval period.",
-        "es": "Obtener firmas de la Asociación y el agente, revisión del ingeniero responsable y documentos técnicos firmados/sellados; radicar en el sistema electrónico de permisos y revisiones RER del Condado. Registrar el número de trámite cuando se asigne y responder a los comentarios. Completar verificaciones de campo, pruebas piloto y revisión de ingeniería aplicables antes de adquirir y operar equipos según lo indicado. No descargar a Indian Creek antes de la emisión del permiso Clase V y la autorización aplicable. La duración solicitada no es un plazo de aprobación garantizado."
+        "en": "Internal follow-up December 15: check reviewer comments, Technical Review assignment, due dates and any additional fees. Complete required field verification and pilot testing as specified. No discharge to Indian Creek before permit issuance and applicable authorization.",
+        "es": "Seguimiento interno el 15 de diciembre: verificar comentarios, asignación de revisión técnica, plazos y posibles tarifas adicionales. Completar las verificaciones de campo y pruebas piloto requeridas. No descargar a Indian Creek antes de la emisión y autorización aplicable."
       },
-      "permit": "Class V · Miami-Dade RER/DERM",
-      "asOf": "2026-12-07",
+      "permit": "CLV-20260370",
+      "asOf": "2026-12-14",
       "classV": {
         "docs": [
           {
@@ -202,8 +202,8 @@
             "pages": 7,
             "kind": "submission",
             "stage": {
-              "en": "For signature · Rev. 02/25",
-              "es": "Para firma · Rev. 02/25"
+              "en": "Historical package reference · verify final County copy",
+              "es": "Referencia histórica · verificar copia final del Condado"
             },
             "description": {
               "en": "County flood-protection dewatering form. The 365-day and after-the-fact options are selected; applicant/owner signatures and County processing are pending.",
@@ -219,8 +219,8 @@
             "pages": 17,
             "kind": "submission",
             "stage": {
-              "en": "For engineering review & signature",
-              "es": "Para revisión y firma de ingeniería"
+              "en": "Historical package reference · verify final County copy",
+              "es": "Referencia histórica · verificar copia final del Condado"
             },
             "description": {
               "en": "Site layout, equipment, two treatment trains, electrical and controls, outfalls, monitoring, operating procedures and pre-construction verification requirements.",
@@ -236,8 +236,8 @@
             "pages": 12,
             "kind": "submission",
             "stage": {
-              "en": "For signature & seal · Dec 4",
-              "es": "Para firma y sello · 4 dic."
+              "en": "Historical package reference · verify final County copy",
+              "es": "Referencia histórica · verificar copia final del Condado"
             },
             "description": {
               "en": "Documents why on-site disposal is considered infeasible and requests conditional use of the existing Indian Creek outfalls under the proposed Retain–Treat–Test–Discharge system.",
@@ -253,8 +253,8 @@
             "pages": 1,
             "kind": "submission",
             "stage": {
-              "en": "For Association & agent signatures",
-              "es": "Para firma de la Asociación y el agente"
+              "en": "Historical package reference · verify final County copy",
+              "es": "Referencia histórica · verificar copia final del Condado"
             },
             "description": {
               "en": "Proposed authorization of Douglas Castillo, Stone Building Solutions, to submit and coordinate the County application on the Association’s behalf.",
@@ -270,8 +270,8 @@
             "pages": 1,
             "kind": "submission",
             "stage": {
-              "en": "Supporting document · Section 2B",
-              "es": "Documento de soporte · Sección 2B"
+              "en": "Historical package reference · verify final County copy",
+              "es": "Referencia histórica · verificar copia final del Condado"
             },
             "description": {
               "en": "Cross-reference of the proposed operation, equipment, treatment, discharge points, maintenance and monitoring responsibilities to the engineering sheets and response letter.",
@@ -346,52 +346,63 @@
               "es": "Paquete preparado"
             },
             "detail": {
-              "en": "Six files dated December 4; five proposed submittal documents and one review-only markup.",
-              "es": "Seis archivos del 4 de diciembre; cinco documentos propuestos para radicación y una revisión de referencia."
+              "en": "Engineering package prepared and application signed.",
+              "es": "Paquete técnico preparado y solicitud firmada."
             }
           },
           {
-            "state": "current",
-            "title": {
-              "en": "Signatures & engineering review",
-              "es": "Firmas y revisión de ingeniería"
-            },
-            "detail": {
-              "en": "Applicant/owner and agent authorization; Engineer of Record review, signature and seal as applicable.",
-              "es": "Solicitante/propietario y autorización del agente; revisión, firma y sello del ingeniero responsable según corresponda."
-            }
-          },
-          {
-            "state": "pending",
+            "state": "done",
             "title": {
               "en": "County submission",
               "es": "Radicación ante el Condado"
             },
             "detail": {
-              "en": "RER electronic portal; obtain application/tracking number and fee confirmation.",
-              "es": "Portal electrónico RER; obtener número de trámite y confirmación de tarifas."
+              "en": "December 13, 4:52 PM · CLV-20260370.",
+              "es": "13 de diciembre, 4:52 PM · CLV-20260370."
             }
           },
           {
-            "state": "pending",
+            "state": "done",
             "title": {
-              "en": "DERM review & permit decision",
-              "es": "Revisión de DERM y decisión"
+              "en": "Upfront fee and intake",
+              "es": "Pago y revisión inicial"
             },
             "detail": {
-              "en": "Respond to comments; proposed outfalls, release limits and monitoring conditions require County acceptance.",
-              "es": "Responder comentarios; las salidas, límites de descarga y condiciones de monitoreo propuestos requieren aceptación del Condado."
+              "en": "December 14: fee paid 8:46 AM; intake approved 9:11 AM.",
+              "es": "14 de diciembre: pago 8:46 AM; revisión aprobada 9:11 AM."
+            }
+          },
+          {
+            "state": "current",
+            "title": {
+              "en": "Permit review assigned",
+              "es": "Revisión del permiso asignada"
+            },
+            "detail": {
+              "en": "Yaima Diaz Fabelo · December 14, 9:11 AM; no disposition.",
+              "es": "Yaima Diaz Fabelo · 14 de diciembre, 9:11 AM; sin dictamen."
             }
           },
           {
             "state": "pending",
             "title": {
-              "en": "Field verification & authorized operation",
+              "en": "Technical review and issuance",
+              "es": "Revisión técnica y emisión"
+            },
+            "detail": {
+              "en": "Separate technical review pending; no permit or authorization confirmed.",
+              "es": "Revisión técnica separada pendiente; no se confirma permiso ni autorización."
+            }
+          },
+          {
+            "state": "pending",
+            "title": {
+              "en": "Field verification and authorized operation",
               "es": "Verificación de campo y operación autorizada"
             },
             "detail": {
-              "en": "Required pilot testing and technical verification; operation only under applicable issued authorizations.",
-              "es": "Pruebas piloto y verificación técnica requeridas; operación únicamente bajo las autorizaciones emitidas aplicables."
+              "en": "Complete required verification; operate only under applicable authorization.",
+              "es": "Completar verificaciones requeridas; operar solo con autorización aplicable."
             }
           }
         ]
@@ -809,8 +820,8 @@
         "es": "¿Está emitido el permiso Clase V?"
       },
       "answer": {
-        "en": "No. The December 4 package is being prepared for signatures, engineering review and County submission. Class V is distinct from the City permanent stormwater permit BC2526722. No Class V application number or issued authorization is confirmed.",
-        "es": "No. El paquete del 4 de diciembre se prepara para firmas, revisión de ingeniería y radicación ante el Condado. El Clase V es distinto del permiso municipal BC2526722 de drenaje permanente. No hay número de solicitud Clase V ni autorización emitida confirmados."
+        "en": "No. Application CLV-20260370 was submitted December 13; upfront fees were paid and intake approved December 14. Permit Review is assigned; separate Technical Review remains pending. No issued permit or discharge authorization is confirmed. City application BC2526722 is separate.",
+        "es": "No. La solicitud CLV-20260370 se radicó el 13 de diciembre; el pago y la revisión inicial se completaron el 14. Se asignó la revisión del permiso; sigue pendiente la revisión técnica separada. No se confirma emisión ni autorización de descarga. La solicitud municipal BC2526722 es independiente."
       }
     },
     {
