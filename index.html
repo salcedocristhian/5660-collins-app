@@ -93,6 +93,7 @@ button:active,nav a:active{transform:scale(.96)}
 <section id="tab-updates" class="screen current" data-tab="updates" aria-labelledby="heading-updates">
 <h1 id="heading-updates" data-t="updates">Updates</h1>
 <div class="feature-card" id="featured"><div class="feature-meta"><span data-t="latest">LATEST</span><time id="featureDate">Dec 10</time></div><h2 id="featureTitle">Hallways · Coastal assessment received; revised plan under review</h2><p id="featureBody">MTD received Coastal’s December 9 environmental assessment and submitted a proposed action plan to the Board on December 10. The assessment identified hallway areas requiring remediation and follow-up testing. No additional work authorization, environmental clearance or restart date is confirmed.</p></div>
+<a id="coastalQuick" onclick="this.href='./coastal.html?report=coastal&amp;lang='+document.documentElement.lang+'#findings'"  style="display:block;padding:16px;border-radius:14px;background:#174842;color:white;margin:12px 0;text-decoration:none;font-weight:600" href="./coastal.html?report=coastal#findings">Coastal · Dec 14 &nbsp; | &nbsp; Key findings / Hallazgos →</a>
 <h2 class="section-heading" data-t="recent">Recent</h2>
 <div class="group-list" id="recentList" aria-live="polite"><div class="empty">Loading current project updates…</div></div>
 <h2 class="section-heading" data-t="allprojects">All project updates</h2>
@@ -2156,7 +2157,7 @@ root.querySelectorAll("[data-msview]").forEach(b=>b.addEventListener("click",()=
 <script>
 (function(){function init(){
  const tab=document.getElementById('tab-progress'),picture=document.getElementById('modelPicture');
- const frame=document.createElement('iframe');frame.id='reconstructionFrame';frame.title='Reconstrucción interactiva de pasillos · planos Relats';frame.loading='lazy';frame.src='./reconstruction.html?v=20261202-carpet-field-report-v17';picture.appendChild(frame);
+ const frame=document.createElement('iframe');frame.id='reconstructionFrame';frame.title='Reconstrucción interactiva de pasillos · planos Relats';frame.loading='lazy';frame.src='./reconstruction.html?v=20261214-env-twin-v33';picture.appendChild(frame);
  function currentFloor(){const select=document.getElementById('myFloorNumber');return select?select.value:'19';}
  function floorKey(f){return f==='PH'?'21':Number(f)<=16?'2-15':Number(f)<=21?'16-20':'21';}
  function sync(){const v=document.querySelector('#progressSegment [data-view].active')?.dataset.view;const active=v!=='storm';tab.classList.toggle('has-reconstruction',active);const visible=!tab.hidden&&active;

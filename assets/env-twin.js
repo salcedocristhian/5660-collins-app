@@ -1,0 +1,280 @@
+/* 5660 Collins · Environmental Digital Twin layer.
+   Runs on top of the EXISTING building and corridor model in reconstruction.html (no new model).
+   Everything shown is derived from data/project-state.json: colors, tours, cards, clearance tracker,
+   permit tracker, summary, timeline. To update, edit scripts/build_project_state.py and rerun it. */
+(function () {
+  'use strict';
+  var B = window.__B5660; if (!B || !B.THREE) return;
+  var T = B.THREE, ENV = window.ENV5660 = { on: false, tick: function () { } };
+  var VER = '20261214-env-twin-v33';
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var L = function (es, en) { return B.lang === 'en' ? en : es; };
+  fetch('./data/project-state.json?v=' + VER).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(init).catch(function () { });
+
+  function init(DATA) {
+    var ST = DATA.statuses, SNAPS = DATA.snapshots, LAST = SNAPS.length - 1, ARM = DATA.building.armMap, ARMN = DATA.building.armNames;
+    var ST_ES = { completed: 'Completado', in_progress: 'En curso', pending_review: 'Pendiente de aprobación / revisión', critical: 'Atención crítica', upcoming: 'Próximo / sin iniciar', finding: 'Hallazgo ambiental' };
+    var color = function (s) { return ST[s] ? ST[s].color : '#999'; }, label = function (s) { return ST[s] ? L(ST_ES[s] || ST[s].label, ST[s].label) : (s || '—'); };
+    var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    var fmt = function (d) { if (!d) return '—'; var p = d.split('-'); return MON[+p[1] - 1] + ' ' + (+p[2]) + ', ' + p[0]; };
+    var toF = function (lbl) { if (lbl === 'PH') return 21; var n = parseInt(lbl, 10); return n <= 12 ? n : n - 1; };
+    var floorName = function (lbl) { return lbl === 'PH' ? 'Penthouse' : L('Piso ', 'Floor ') + lbl; };
+    var MODULES = [], seen = {}; SNAPS[LAST].activities.forEach(function (a) { if (!seen[a.project]) { seen[a.project] = 1; MODULES.push(a.project); } });
+    var view = { index: LAST, planned: false };
+    function planned() {
+      return SNAPS[LAST].activities.map(function (a) {
+        var b = Object.assign({}, a, { previousStatus: a.currentStatus, currentStatus: 'completed', projected: true, nextAction: '—' });
+        if (a.stages) { b.stages = {}; Object.keys(a.stages).forEach(function (k) { b.stages[k] = 'completed'; }); }
+        b.description = 'Projected condition at planned completion. Not a verified status. Subject to approvals, permits, inspections and Coastal’s written clearance.'; return b;
+      });
+    }
+    function acts() { return view.planned ? planned() : SNAPS[view.index].activities; }
+    function byId(l) { var m = {}; l.forEach(function (a) { m[a.id] = a; }); return m; }
+    function diff(prev, cur) {
+      var p = byId(prev), out = [];
+      cur.forEach(function (a) { var b = p[a.id]; if (!b) { out.push(Object.assign({}, a, { changeType: 'new' })); return; } if (b.currentStatus !== a.currentStatus || b.description !== a.description || b.nextAction !== a.nextAction || (b.quantity || '') !== (a.quantity || '')) out.push(Object.assign({}, a, { previousStatus: b.currentStatus, changeType: b.currentStatus !== a.currentStatus ? 'status' : 'update' })); });
+      return out.sort(function (x, y) { return y.tourPriority - x.tourPriority; });
+    }
+
+    /* ---------- per-arm overlays on the existing corridor geometry ---------- */
+    var geoC = {}, JUNC = new T.Vector3(78 - B.CX, 0, 90 - B.CZ);
+    function armGeo(key, arm) {
+      var id = key + arm; if (geoC[id]) return geoC[id];
+      var v = [], cx = 0, cz = 0, n = 0, tip = null, tipD = -1;
+      ((B.PLAN[key] || {}).carpet || []).forEach(function (c) {
+        if (c[5] !== arm) return; var q = c.slice(0, 4).map(function (p) { return [p[0] - B.CX, 1.5, p[1] - B.CZ]; });
+        [0, 1, 2, 0, 2, 3].forEach(function (i) { v.push(q[i][0], q[i][1], q[i][2]); });
+        var mx = (q[0][0] + q[2][0]) / 2, mz = (q[0][2] + q[2][2]) / 2, d = Math.hypot(mx - JUNC.x, mz - JUNC.z); cx += mx; cz += mz; n++; if (d > tipD) { tipD = d; tip = [mx, mz]; }
+      });
+      var g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(v, 3));
+      return geoC[id] = { g: g, c: n ? new T.Vector3(cx / n, 0, cz / n) : JUNC.clone(), tip: tip ? new T.Vector3(tip[0], 0, tip[1]) : JUNC.clone() };
+    }
+    var F = {}; // internal floor number -> existing floor object + overlays
+    B.floors.forEach(function (fl) {
+      if (!fl || fl.f < 2) return; var arms = {};
+      ['left', 'spine', 'right'].forEach(function (a) {
+        var G = armGeo(fl.k, a), m = new T.Mesh(G.g, new T.MeshBasicMaterial({ color: 0x8b5cf6, transparent: true, opacity: 0.9, side: T.DoubleSide, depthWrite: false, depthTest: false }));
+        m.renderOrder = 6; m.visible = false; fl.g.add(m); arms[a] = { m: m, G: G };
+      });
+      F[fl.f] = { fl: fl, arms: arms };
+    });
+    var ring = new T.Mesh(new T.TorusGeometry(4.2, 0.7, 8, 40), new T.MeshBasicMaterial({ color: 0xd64545, transparent: true, opacity: 0.95, depthTest: false })); ring.rotation.x = Math.PI / 2; ring.renderOrder = 8; ring.visible = false; B.bG.add(ring);
+    var WHITE = new T.Color(0xffffff), TMP = new T.Color();
+
+    /* ---------- UI (injected next to the existing viewer) ---------- */
+    var viewer = document.querySelector('.viewer'); if (!viewer) return;
+    var css = document.createElement('style');
+    css.textContent = '.envbar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px;grid-column:1/-1}.envbar button,.envx button,.envseg button{font:inherit;font-weight:600;font-size:.86rem;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}' +
+      '.envbar button.pri,.envx button.pri{background:#1F5A5C;border-color:#1F5A5C;color:#fff}.envbar button[aria-pressed=true]{background:#17231F;border-color:#17231F;color:#fff}' +
+      '.envcard{position:absolute;right:10px;top:10px;z-index:7;width:min(340px,calc(100% - 20px));max-height:calc(100% - 76px);overflow:auto;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:12px 14px;box-shadow:0 10px 30px rgba(0,0,0,.14);font-size:.84rem;line-height:1.42}' +
+      '.envcard .k{font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}.envcard h4{margin:2px 0 4px;font-size:1rem;line-height:1.25}.envcard p{margin:6px 0}.envcard dl{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;margin:8px 0 0;font-size:.78rem}.envcard dt{color:var(--muted)}.envcard dd{margin:0}' +
+      '.envpill{display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:.78rem}.envpill i,.envrow i,.envleg i{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}.envproj{font-size:.68rem;font-weight:700;color:#8E6A3E;border:1px dashed #8E6A3E;border-radius:6px;padding:1px 6px;margin-left:6px}' +
+      '.envsteps{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:4px}.envsteps li{display:flex;gap:8px;align-items:center;font-size:.78rem;opacity:0;animation:envin .5s forwards}@keyframes envin{to{opacity:1}}' +
+      '.envx{position:absolute;left:10px;right:10px;bottom:10px;z-index:7;display:flex;gap:6px;align-items:center;flex-wrap:wrap}.envx button{min-height:38px;padding:0 12px;background:rgba(255,255,255,.94);color:#17231F}.envx select{font:inherit;min-height:38px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.94);color:#17231F;padding:0 8px}.envx .bar{flex:1;min-width:60px;height:6px;border-radius:3px;background:rgba(23,35,31,.18);overflow:hidden}.envx .bar i{display:block;height:100%;width:0;background:#1F5A5C}.envx .inf{font-size:.72rem;font-weight:600;background:rgba(255,255,255,.9);color:#17231F;border-radius:999px;padding:4px 9px}' +
+      '.envleg{position:absolute;left:10px;top:10px;z-index:6;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:8px 10px;font-size:.72rem;max-width:210px}.envleg div{display:flex;gap:7px;align-items:center;margin:2px 0}.envleg small{display:block;color:var(--muted);margin-top:4px;line-height:1.3}' +
+      '.envtag{position:absolute;z-index:6;transform:translate(-50%,-50%);font-size:.72rem;font-weight:700;color:#fff;background:rgba(23,35,31,.82);border-radius:999px;padding:3px 9px;pointer-events:none;white-space:nowrap}' +
+      '.envpanel{margin-top:12px;border:1px solid var(--line);border-radius:18px;background:var(--surface);color:var(--ink);padding:10px 12px}.envtabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-bottom:8px}.envtabs button{font:inherit;font-weight:600;font-size:.82rem;border:0;background:none;color:var(--muted);padding:8px 10px;border-bottom:2px solid transparent;white-space:nowrap;cursor:pointer;min-height:40px}.envtabs button[aria-selected=true]{color:var(--ink);border-bottom-color:#1F5A5C}' +
+      '.envseg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:0 0 8px}.envseg button{border:0;border-radius:0;min-height:36px;font-size:.78rem}.envseg button[aria-pressed=true]{background:#1F5A5C;color:#fff}' +
+      '.envrow{display:flex;gap:8px;align-items:flex-start;width:100%;text-align:left;font:inherit;color:inherit;border:1px solid transparent;background:none;border-radius:10px;padding:6px 8px;cursor:pointer}.envrow:hover{background:rgba(23,35,31,.05)}.envrow i{margin-top:5px}.envrow small{display:block;color:var(--muted)}.envpanel h5{font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px}' +
+      '.envtbl{width:100%;border-collapse:collapse;font-size:.76rem}.envtbl th,.envtbl td{padding:5px 4px;border-bottom:1px solid var(--line);text-align:center}.envtbl th:first-child,.envtbl td:first-child{text-align:left;font-weight:600}.envtbl th{font-weight:600;color:var(--muted);font-size:.66rem}.envtbl td i{width:11px;height:11px;border-radius:50%;display:inline-block}.envnote{font-size:.76rem;color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:8px 10px;margin:8px 0}' +
+      '.envkpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:4px 0 8px}.envkpis div{border:1px solid var(--line);border-radius:12px;padding:6px 8px}.envkpis b{display:block;font-size:1.25rem;line-height:1.1}.envkpis span{font-size:.68rem;color:var(--muted)}' +
+      'body.envmode #bldPanel,body.envmode #intPanel,body.envmode .vtools,body.envmode .phud,body.envmode .stamp,body.envmode .cappill,body.envmode #bChip,body.envmode .psim,body.envmode .pcard,body.envmode .pchap,body.envmode .fa-sim,body.envmode .fa-banner,body.envmode #pLeg,body.envmode #pZz,body.envmode .tourcard,body.envmode #floorSeg{display:none!important}' +
+      '@media (max-width:640px){.envcard{top:auto;bottom:104px;left:8px;right:8px;width:auto;max-height:42%;padding:10px 12px}.envleg{display:none}.envleg.open{display:block}.envkpis{grid-template-columns:repeat(2,1fr)}}';
+    document.head.appendChild(css);
+    var bar = document.createElement('div'); bar.className = 'envbar';
+    bar.innerHTML = '<button type="button" id="envToggle" aria-pressed="false"></button><button type="button" class="pri" id="envChanged"></button><button type="button" id="envTour"></button>';
+    viewer.parentNode.insertBefore(bar, viewer);
+    var ov = document.createElement('div'); ov.hidden = true;
+    ov.innerHTML = '<div class="envleg" id="envLeg"></div><div class="envtag" id="envTag" hidden></div><aside class="envcard" id="envCard" hidden aria-live="polite"></aside>' +
+      '<div class="envx"><button type="button" id="envRestart" aria-label="Restart">⏮</button><button type="button" id="envPrev" aria-label="Previous">◀</button><button type="button" class="pri" id="envPlay">▶</button><button type="button" id="envNext" aria-label="Next">▶▶</button>' +
+      '<select id="envSpeed" aria-label="Speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><button type="button" id="envVoice" aria-pressed="false" aria-label="Narration">🔇</button><button type="button" id="envLegBtn">ⓘ</button><span class="inf" id="envInf"></span><span class="bar"><i id="envFill"></i></span></div>';
+    viewer.appendChild(ov);
+    var panel = document.createElement('section'); panel.className = 'envpanel'; panel.hidden = true;
+    panel.innerHTML = '<div class="envseg" role="group" id="envSeg"><button type="button" data-v="before" aria-pressed="false"></button><button type="button" data-v="current" aria-pressed="true"></button><button type="button" data-v="planned" aria-pressed="false"></button></div> <span class="envpill" id="envAsOf"></span>' +
+      '<div class="envtabs" role="tablist" id="envTabs"></div><div id="envPane"></div>';
+    viewer.insertAdjacentElement('afterend', panel);
+    var tab = 'report';
+    function texts() {
+      $('envToggle').textContent = L('Gemelo ambiental', 'Environmental twin'); $('envChanged').textContent = L('¿Qué cambió hoy?', 'What’s changed today?'); $('envTour').textContent = L('▶ Recorrido guiado', '▶ Guided tour');
+      var s = $('envSeg').children; s[0].textContent = L('Antes', 'Before'); s[1].textContent = L('Actual', 'Current'); s[2].textContent = L('Final previsto', 'Planned completion');
+      $('envTabs').innerHTML = [['report',L('Hallazgos','Key findings')], ['floor', L('Mi piso', 'My floor')], ['clear', L('Clearance', 'Clearance tracker')], ['permit', L('Permiso Class V', 'Class V permit')], ['sum', L('Resumen', 'Summary')], ['all', L('Todo', 'All items')]].map(function (t) { return '<button type="button" role="tab" data-tab="' + t[0] + '" aria-selected="' + (t[0] === tab) + '">' + t[1] + '</button>'; }).join('');
+      $('envLeg').innerHTML = Object.keys(ST).map(function (k) { return '<div><i style="background:' + ST[k].color + '"></i>' + esc(label(k)) + '</div>'; }).join('') + '<small>' + L('Pulso: activo o crítico. Translúcido: proyectado.', 'Pulsing: active or critical. Translucent: projected.') + '</small>';
+    }
+
+    /* ---------- cards ---------- */
+    var pill = function (s, proj) { return '<span class="envpill"><i style="background:' + color(s) + '"></i>' + esc(label(s)) + '</span>' + (proj ? '<span class="envproj">' + L('Proyectado', 'Projected') + '</span>' : ''); };
+    function card(a, mode) {
+      var c = $('envCard'); if (!a) { c.hidden = true; return; }
+      var h = '<div class="k">' + esc(a.project) + (mode === 'changed' ? ' · ' + L('cambió', 'changed') : '') + '</div><h4>' + esc(a.title || a.location) + '</h4>' + (a.title ? '<div style="color:var(--muted);font-size:.76rem">' + esc(a.location) + '</div>' : '') +
+        '<div style="margin-top:4px">' + (a.previousStatus && a.previousStatus !== a.currentStatus ? pill(a.previousStatus) + ' → ' : '') + pill(a.currentStatus, a.projected) + '</div><p>' + esc(a.description) + '</p>';
+      if (a.id === 'cf-cat3-21' && !a.projected && a.currentStatus === 'critical') h += '<ol class="envsteps">' + ['Remove and discard carpet, pad and porous materials', 'Clean and disinfect the subfloor', 'Identify the water source', 'Coastal verification'].map(function (t, i) { return '<li style="animation-delay:' + (0.5 + i * 0.6) + 's"><i style="width:10px;height:10px;border-radius:50%;background:' + color('upcoming') + '"></i>' + t + ' · ' + esc(label('upcoming')) + '</li>'; }).join('') + '</ol>';
+      h += '<dl>' + (a.quantity ? '<dt>' + L('Dato', 'Figure') + '</dt><dd>' + esc(a.quantity) + '</dd>' : '') + (a.progress != null ? '<dt>' + L('Avance', 'Progress') + '</dt><dd>' + esc(a.progress) + '%</dd>' : '') +
+        '<dt>' + L('Actualizado', 'Updated') + '</dt><dd>' + fmt(a.lastUpdated) + '</dd><dt>' + L('Sigue', 'Next') + '</dt><dd>' + esc(a.nextAction) + '</dd><dt>' + L('Depende de', 'Depends on') + '</dt><dd>' + ((a.dependencies || []).map(esc).join('; ') || '—') + '</dd><dt>' + L('Fuente', 'Source') + '</dt><dd>' + esc(a.source) + ' · ' + esc(a.verificationStatus) + '</dd></dl>';
+      if (a.project.indexOf('Dewatering') === 0) h += '<p><a href="./stormwater.html" style="font-weight:700;color:#1F5A5C">' + L('Abrir el modelo de dewatering →', 'Open the dewatering model →') + '</a></p>';
+      c.innerHTML = h; c.hidden = false; c.scrollTop = 0;
+    }
+    function infoCard(k, title, html) { var c = $('envCard'); c.innerHTML = '<div class="k">' + esc(k) + '</div><h4>' + esc(title) + '</h4>' + html; c.hidden = false; c.scrollTop = 0; }
+
+    /* ---------- camera and focus on the existing model ---------- */
+    var focus = null, selId = null;
+    function armsOf(a) { var o = a.orientation; if (!o || o === 'all') return o === 'all' ? ['left', 'spine', 'right'] : []; return o.split(',').map(function (x) { return ARM[x]; }).filter(Boolean); }
+    function aerial() { var k = viewer.clientWidth < 560 ? 1.45 : 1; B.flyTo(new T.Vector3(250 * k, 270 * k, 370 * k), new T.Vector3(0, 108, 0)); }
+    function goTo(a) {
+      focus = null; var p = String(a.cameraTarget || 'building').split(':');
+      if (p[0] === 'floor') {
+        var f = toF(p[1]), R = F[f]; if (!R) { aerial(); return; }
+        var arm = armsOf(a)[0] || null, c = arm ? R.arms[arm].G.c.clone() : JUNC.clone(), y = (f - 1) * B.FH + B.FH / 2;
+        var dir = arm ? R.arms[arm].G.tip.clone().sub(JUNC).setY(0).normalize() : new T.Vector3(0.5, 0, 0.86), k = viewer.clientWidth < 560 ? 1.35 : 1;
+        var side = new T.Vector3(-dir.z, 0, dir.x);
+        B.flyTo(new T.Vector3(c.x, y, c.z).add(dir.multiplyScalar(215 * k)).add(side.multiplyScalar(95 * k)).add(new T.Vector3(0, 150 * k, 0)), new T.Vector3(c.x, y, c.z));
+        focus = { f: f, arms: armsOf(a), lbl: p[1], crit: a.currentStatus === 'critical' && !a.projected };
+      } else if (p[0] === 'site') B.flyTo(new T.Vector3(210, 70, 300), new T.Vector3(0, 20, 0));
+      else aerial();
+    }
+    function select(a, mode) { if (!a) return; selId = a.id; goTo(a); card(a, mode); speak(a); }
+
+    /* ---------- narration: optional MP3 per item (audio/twin/<id>.mp3), else the device voice ---------- */
+    var voice = false, audio = null;
+    function hush() { try { if (audio) { audio.pause(); audio = null; } if (window.speechSynthesis) speechSynthesis.cancel(); } catch (e) { } }
+    function speak(a) {
+      hush(); if (!voice || !a) return; var text = (a.title || a.location) + '. ' + a.description;
+      var say = function () { try { if (!window.speechSynthesis) return; var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 1; speechSynthesis.speak(u); } catch (e) { } };
+      try { audio = new Audio('./audio/twin/' + a.id + '.mp3'); audio.onerror = say; var pr = audio.play(); if (pr && pr.catch) pr.catch(say); } catch (e) { say(); }
+    }
+
+    /* ---------- tours, generated from data ---------- */
+    var tour = { scenes: [], i: -1, t: 0, playing: false, speed: 1, kind: 'full', last: 0 };
+    function myLbl() { var f = B.myFloor; return f ? B.lab(f) : null; }
+    function buildFull() {
+      var all = acts(), mine = myLbl(), mineA = mine ? byId(all)['hr-f' + mine] : null;
+      var list = all.slice().sort(function (x, y) { return y.tourPriority - x.tourPriority; }).slice(0, 15);
+      list.sort(function (x, y) { return (MODULES.indexOf(x.project) - MODULES.indexOf(y.project)) || (y.tourPriority - x.tourPriority); });
+      if (mineA && list.indexOf(mineA) < 0) list.unshift(mineA);
+      var per = Math.max(5, Math.min(9, 105 / (list.length + 2)));
+      return [{ type: 'intro', dur: per }].concat(list.map(function (a) { return { type: 'act', act: a, dur: per }; }), [{ type: 'summary', dur: per + 3 }]);
+    }
+    function buildChanged() { var prev = SNAPS[Math.max(0, LAST - 1)], ch = diff(prev.activities, SNAPS[LAST].activities); return [{ type: 'cintro', dur: 5, n: ch.length, prev: prev }].concat(ch.map(function (a) { return { type: 'act', act: a, dur: 7, mode: 'changed' }; }), [{ type: 'csum', dur: 10, ch: ch }]); }
+    var total = function () { return tour.scenes.reduce(function (s, x) { return s + x.dur; }, 0); };
+    function enter(i) {
+      tour.i = i; tour.t = 0; var s = tour.scenes[i]; if (!s) return;
+      if (s.type === 'act') select(s.act, s.mode);
+      else {
+        focus = null; selId = null; aerial(); hush();
+        if (s.type === 'intro') infoCard(L('Recorrido guiado', 'Guided tour'), L('Estado del proyecto · ', 'Project status · ') + fmt(SNAPS[view.planned ? LAST : view.index].id), '<p>' + L('Últimas condiciones verificadas, generadas desde los datos del proyecto.', 'The latest verified conditions, generated from the project data.') + '</p>' + kpis(acts()));
+        if (s.type === 'cintro') infoCard(L('Qué cambió', 'What changed'), L('Desde ', 'Since ') + fmt(s.prev.id), '<p>' + s.n + L(' cambios entre ', ' items changed between ') + fmt(s.prev.id) + L(' y ', ' and ') + fmt(SNAPS[LAST].id) + '.</p>');
+        if (s.type === 'summary') infoCard(L('Resumen ejecutivo', 'Executive summary'), L('Dónde está el proyecto', 'Where the project stands'), summary(acts()));
+        if (s.type === 'csum') infoCard(L('Resumen ejecutivo', 'Executive summary'), L('Cambios de hoy', 'Today’s changes'), '<ul style="padding-left:18px;margin:6px 0">' + s.ch.map(function (a) { return '<li><b>' + esc(a.title || a.location) + '</b>: ' + (a.changeType === 'status' ? esc(label(a.previousStatus)) + ' → ' + esc(label(a.currentStatus)) : L('información actualizada, mismo estado', 'updated information, same status')) + '</li>'; }).join('') + '</ul>');
+      }
+      inf();
+    }
+    function inf() { $('envInf').textContent = (tour.i + 1) + '/' + tour.scenes.length + ' · ' + Math.round(total() / tour.speed) + ' s'; }
+    function play() { if (tour.i < 0 || (tour.i >= tour.scenes.length - 1 && tour.t >= tour.scenes[tour.scenes.length - 1].dur)) enter(0); tour.playing = true; tour.last = performance.now(); $('envPlay').textContent = '❚❚'; }
+    function pause() { tour.playing = false; $('envPlay').textContent = '▶'; }
+    function load(kind) { setOn(true); tour.kind = kind; if (kind === 'changed') setView(LAST, false); tour.scenes = kind === 'changed' ? buildChanged() : buildFull(); enter(0); play(); }
+
+    /* ---------- panels ---------- */
+    function bucket(l) { var b = { completed: [], in_progress: [], pending_review: [], critical: [], upcoming: [], finding: [] }; l.forEach(function (a) { (b[a.currentStatus] = b[a.currentStatus] || []).push(a); }); return b; }
+    function kpis(l) { var b = bucket(l), k = function (s, t) { return '<div><b style="color:' + color(s) + '">' + b[s].length + '</b><span>' + t + '</span></div>'; }; return '<div class="envkpis">' + k('completed', L('Hitos completados', 'Completed milestones')) + k('in_progress', L('Trabajo activo', 'Active work')) + k('pending_review', L('Aprobaciones pendientes', 'Pending approvals')) + k('upcoming', L('Próximo', 'Upcoming')) + k('critical', L('Atención crítica', 'Critical attention')) + k('finding', L('Hallazgos', 'Findings')) + '</div>'; }
+    function summary(l) {
+      var b = bucket(l), top = function (arr, n) { return arr.slice().sort(function (x, y) { return y.tourPriority - x.tourPriority; }).slice(0, n).map(function (a) { return '<li><b>' + esc(a.title || a.location) + '</b>: ' + esc(a.description.split('. ')[0].replace(/\.$/, '')) + '.</li>'; }).join('') || '<li>—</li>'; };
+      var sec = function (t, arr, n) { return '<h5>' + t + '</h5><ul style="padding-left:18px;margin:2px 0 6px">' + top(arr, n) + '</ul>'; };
+      return kpis(l) + sec(L('Atención crítica', 'Critical attention'), b.critical, 4) + sec(L('Hitos completados', 'Completed milestones'), b.completed, 5) + sec(L('Trabajo activo', 'Active work'), b.in_progress, 5) + sec(L('Aprobaciones pendientes', 'Pending approvals'), b.pending_review, 6) + sec(L('Próximo', 'Upcoming'), b.upcoming, 4);
+    }
+    var row = function (a) { return '<button type="button" class="envrow" data-id="' + a.id + '"><i style="background:' + color(a.currentStatus) + '"></i><span>' + esc(a.title || a.location) + '<small>' + esc(label(a.currentStatus)) + (a.projected ? ' · ' + L('proyectado', 'projected') : '') + ' · ' + fmt(a.lastUpdated) + '</small></span></button>'; };
+    var pickFloor = null;
+    const findings = window.coastalPanel(DATA,L,$,pane);
+    if(location.hash==='#findings') requestAnimationFrame(function(){
+      tab='report';setOn(true);panel.scrollIntoView({block:'start'});
+    });
+    function pane() {
+      var l = acts(), m = byId(l), h = '';
+      if(tab==='report') h=findings();
+      else if (tab === 'floor') {
+        var lbl = pickFloor || myLbl();
+        h = '<label style="font-size:.8rem;color:var(--muted)">' + L('Piso: ', 'Floor: ') + '<select id="envFloorSel" style="font:inherit;min-height:38px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0 8px"><option value="">—</option>' + DATA.building.floors.map(function (f) { return '<option' + (f === lbl ? ' selected' : '') + '>' + f + '</option>'; }).join('') + '</select></label>';
+        if (!lbl) h += '<p class="envnote">' + L('Elige tu piso para ver su estado, los hallazgos de Coastal y lo que sigue.', 'Choose your floor to see its status, Coastal’s findings and what comes next.') + '</p>';
+        else {
+          var a = m['hr-f' + lbl], items = l.filter(function (x) { return x.floor === lbl && x.id !== 'hr-f' + lbl; });
+          h += '<h5>' + esc(floorName(lbl)) + '</h5>' + (a ? row(a) + '<p style="margin:4px 8px;font-size:.82rem">' + esc(a.description) + '</p><p style="margin:4px 8px;font-size:.82rem"><b>' + L('Sigue: ', 'Next: ') + '</b>' + esc(a.nextAction) + '</p>' : '');
+          h += '<h5>' + L('Hallazgos y resultados en este piso', 'Findings and results on this floor') + '</h5>' + (items.map(row).join('') || '<p class="envnote">' + L('Sin hallazgos específicos registrados para este piso en el reporte de Coastal. El piso sigue el protocolo general.', 'No floor-specific finding recorded in Coastal’s report. The floor follows the general protocol.') + '</p>');
+          h += '<p class="envnote">' + L('Clearance escrito de Coastal: no registrado. Ningún piso se cierra sin esa liberación.', 'Coastal written clearance: not on file. No floor is closed without that release.') + '</p>';
+        }
+        if(lbl && DATA.report.pages[lbl] && view.index===LAST && !view.planned) h+=findings(lbl);
+      } else if (tab === 'clear') {
+        h = '<table class="envtbl"><tr><th>' + L('Piso', 'Floor') + '</th>' + DATA.stageOrder.map(function (k) { return '<th>' + esc(DATA.stageLabels[k]) + '</th>'; }).join('') + '<th>Clearance</th></tr>' + DATA.building.floors.slice().reverse().map(function (f) { var a = m['hr-f' + f] || {}, s = a.stages || {}; return '<tr><td>' + f + '</td>' + DATA.stageOrder.map(function (k) { return '<td><i title="' + esc(label(s[k] || 'upcoming')) + '" style="background:' + color(s[k] || 'upcoming') + '"></i></td>'; }).join('') + '<td>' + (a.projected ? '<span class="envproj">' + L('Proyectado', 'Projected') + '</span>' : L('No registrado', 'Not on file')) + '</td></tr>'; }).join('') + '</table><p class="envnote">' + L('Un piso solo aparece como liberado cuando exista el clearance escrito de Coastal. Hoy no hay ninguno registrado.', 'A floor is shown as cleared only when Coastal’s written clearance exists. None is on file today.') + '</p>';
+      } else if (tab === 'permit') {
+        var steps = l.filter(function (a) { return a.trackerOrder; }).sort(function (x, y) { return x.trackerOrder - y.trackerOrder; });
+        h = '<h5>Class V · CLV-20260370</h5>' + steps.map(function (a) { return '<div class="envrow" style="cursor:default"><i style="background:' + color(a.currentStatus) + '"></i><span><b>' + esc(a.trackerLabel) + '</b>' + (a.projected ? '<span class="envproj">' + L('Proyectado', 'Projected') + '</span>' : '') + '<small>' + esc(label(a.currentStatus)) + ' · ' + fmt(a.lastUpdated) + '</small>' + esc(a.description) + '</span></div>'; }).join('') + '<p class="envnote">' + L('El permiso no está emitido y el sistema temporal de dewatering no está autorizado para operar.', 'The permit is not issued and the temporary dewatering system is not authorized for operation.') + ' <a href="./stormwater.html" style="color:#1F5A5C;font-weight:700">' + L('Ver el modelo →', 'Open the model →') + '</a></p>';
+      } else if (tab === 'sum') h = (view.planned ? '<p class="envnote">' + L('Condición proyectada. No verificada.', 'Projected condition. Not verified.') + '</p>' : '') + summary(l) + '<p class="envnote">' + esc(DATA.notes) + '</p>';
+      else h = MODULES.map(function (mo) { return '<h5>' + esc(mo) + '</h5>' + l.filter(function (a) { return a.project === mo; }).sort(function (x, y) { return y.tourPriority - x.tourPriority; }).map(row).join(''); }).join('');
+      $('envPane').innerHTML = h;
+      var s = SNAPS[view.index]; $('envAsOf').innerHTML = view.planned ? '<span class="envproj">' + L('Proyectado · no verificado', 'Projected · not verified') + '</span>' : (view.index === LAST ? L('Verificado al ', 'Verified through ') : L('Histórico: ', 'Historical: ')) + fmt(s.id);
+    }
+    function setView(i, pl) { view.index = Math.max(0, Math.min(LAST, i)); view.planned = !!pl;[].forEach.call($('envSeg').children, function (b) { var v = b.dataset.v; b.setAttribute('aria-pressed', v === 'planned' ? view.planned : v === 'current' ? (!view.planned && view.index === LAST) : (!view.planned && view.index === 0)); }); pane(); if (selId && tour.scenes[tour.i] && tour.scenes[tour.i].type === 'act') card(byId(acts())[selId]); }
+
+    /* ---------- on / off ---------- */
+    function setOn(v) {
+      if (ENV.on === v) return; ENV.on = v; document.body.classList.toggle('envmode', v); $('envToggle').setAttribute('aria-pressed', v); ov.hidden = !v; panel.hidden = !v;
+      if (v) { B.pilotPause(); B.bldPrep(); B.bPause(); B.setSel(null); texts(); pane(); tour.scenes = buildFull(); inf(); aerial(); }
+      else { pause(); hush(); focus = null; offset(false); B.floors.forEach(function (fl) { fl.g.visible = true; fl.lineM.opacity = 0.9; }); ring.visible = false; Object.keys(F).forEach(function (k) { Object.keys(F[k].arms).forEach(function (a) { F[k].arms[a].m.visible = false; }); }); $('envCard').hidden = true; B.bRefresh(); }
+      window.dispatchEvent(new Event('resize'));
+    }
+    window.addEventListener('resize', function () { if (!ENV.on) return; var r = viewer.getBoundingClientRect(), top = r.top + window.scrollY; if (top + r.height > window.innerHeight + 4 && window.innerHeight - top > 380) { viewer.style.setProperty('height', Math.round(window.innerHeight - top - 8) + 'px', 'important'); try { B.resize(); } catch (e) { } } voKey = ''; });
+    $('envToggle').onclick = function () { setOn(!ENV.on); };
+    $('envTour').onclick = function () { load('full'); };
+    $('envChanged').onclick = function () { load('changed'); };
+    $('envPlay').onclick = function () { tour.playing ? pause() : play(); };
+    $('envRestart').onclick = function () { enter(0); play(); };
+    $('envPrev').onclick = function () { enter(Math.max(0, tour.i - 1)); };
+    $('envNext').onclick = function () { enter(Math.min(tour.scenes.length - 1, tour.i + 1)); };
+    $('envSpeed').onchange = function (e) { tour.speed = +e.target.value; inf(); };
+    $('envVoice').onclick = function () { voice = !voice; this.textContent = voice ? '🔊' : '🔇'; this.setAttribute('aria-pressed', voice); if (!voice) hush(); else if (selId) speak(byId(acts())[selId]); };
+    $('envLegBtn').onclick = function () { $('envLeg').classList.toggle('open'); };
+    $('envSeg').onclick = function (e) { var b = e.target.closest('button'); if (!b) return; pause(); if (b.dataset.v === 'planned') setView(LAST, true); else setView(b.dataset.v === 'before' ? 0 : LAST, false); if (tour.kind === 'full') tour.scenes = buildFull(); };
+    $('envTabs').onclick = function (e) { var b = e.target.closest('[data-tab]'); if (!b) return; tab = b.dataset.tab; texts(); pane(); };
+    $('envPane').addEventListener('click', function (e) { var b = e.target.closest('.envrow[data-id]'); if (!b) return; pause(); select(byId(acts())[b.dataset.id]); viewer.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
+    $('envPane').addEventListener('change', function (e) { if (e.target.id !== 'envFloorSel') return; pickFloor = e.target.value || null; pane(); if (pickFloor) { pause(); select(byId(acts())['hr-f' + pickFloor]); } });
+    B.controls.addEventListener('start', function () { if (ENV.on) pause(); });
+
+    /* ---------- per-frame: recolor the existing floors and corridors from data ---------- */
+    var v3 = new T.Vector3(), lastMy = null, lastLang = B.lang, voKey = '';
+    function offset(on) { var w = viewer.clientWidth, h = viewer.clientHeight, show = on && !$('envCard').hidden, key = show ? w + 'x' + h : ''; if (key === voKey) return; voKey = key; if (!show) B.cam.clearViewOffset(); else if (w < 640) B.cam.setViewOffset(w, h, 0, Math.round(h * 0.17), w, h); else B.cam.setViewOffset(w, h, Math.round(w * 0.2), 0, w, h); B.cam.updateProjectionMatrix(); }
+    ENV.tick = function (now) {
+      if (B.mode !== 'building') { setOn(false); return; } offset(true);
+      if (B.lang !== lastLang) { lastLang = B.lang; texts(); pane(); }
+      if (B.myFloor !== lastMy) { lastMy = B.myFloor; pickFloor = null; if (tab === 'floor') pane(); }
+      if (tour.playing) { var dt = Math.min(1, (now - tour.last) / 1000); tour.last = now; var s = tour.scenes[tour.i]; if (s) { tour.t += dt * tour.speed; if (tour.t >= s.dur) { if (tour.i < tour.scenes.length - 1) enter(tour.i + 1); else pause(); } } }
+      var done = tour.scenes.slice(0, Math.max(0, tour.i)).reduce(function (a, x) { return a + x.dur; }, 0) + tour.t; $('envFill').style.width = (tour.scenes.length ? Math.min(100, done / total() * 100) : 0) + '%';
+      var list = acts(), m = byId(list), t = now / 1000, pulse = 0.5 + 0.5 * Math.sin(t * 3.2), marks = {};
+      list.forEach(function (a) {
+        if (a.project.indexOf('Coastal') !== 0 || !a.floor || a.projected) return; if (a.currentStatus !== 'finding' && a.currentStatus !== 'critical' && a.currentStatus !== 'pending_review') return;
+        var f = toF(a.floor); armsOf(a).forEach(function (arm) { var k = f + arm, r = { critical: 3, finding: 2, pending_review: 1 }[a.currentStatus]; if (!marks[k] || marks[k].r < r) marks[k] = { r: r, s: a.currentStatus }; });
+      });
+      B.floors.forEach(function (fl) {
+        var R = F[fl.f], isF = focus && focus.f === fl.f, dim = focus && !isF; fl.g.visible = !(focus && fl.f > focus.f); if (dim) fl.balc.visible = false; fl.lineM.opacity = dim ? 0.18 : 0.9;
+        fl.shellM.color.copy(WHITE); fl.shellM.opacity = dim ? 0.035 : isF ? 0.2 : 0.12; if (!fl.shellM.transparent) { fl.shellM.transparent = true; fl.shellM.depthWrite = false; fl.shellM.needsUpdate = true; }
+        if (fl.shellM.emissive) fl.shellM.emissive.setScalar(0); fl.g.scale.x = fl.g.scale.z = 1;
+        if (!R) return; var a = m['hr-f' + B.lab(fl.f)], s = a ? a.currentStatus : 'upcoming';
+        fl.cor.visible = true; fl.corM.color.set(color(s)); fl.corM.transparent = true; fl.corM.opacity = (dim ? 0.16 : (s === 'in_progress' ? 0.7 + 0.3 * pulse : 0.95)) * (view.planned ? 0.6 : 1);
+        fl.lineM.color.setHex(isF ? 0x8E6A3E : 0x7D8A86);
+        Object.keys(R.arms).forEach(function (arm) {
+          var o = R.arms[arm], mk = marks[fl.f + arm], hot = isF && focus.arms.indexOf(arm) >= 0;
+          o.m.visible = !!(mk || hot); if (!o.m.visible) return;
+          o.m.material.color.set(mk ? color(mk.s) : color(s)); o.m.material.opacity = (dim ? 0.3 : 1) * (hot || (mk && mk.s === 'critical') ? 0.55 + 0.45 * pulse : 0.9);
+        });
+      });
+      var tag = $('envTag'); if (focus) B.roofParts.forEach(function (o) { if (o) o.visible = false; });
+      if (focus && F[focus.f]) {
+        var R = F[focus.f], arm = focus.arms[0], G = arm ? R.arms[arm].G : null, y = (focus.f - 1) * B.FH + 2;
+        if (focus.crit && G) { var u = 0.5 - 0.5 * Math.cos(t * 1.4); ring.visible = true; ring.position.set(JUNC.x + (G.tip.x - JUNC.x) * u, y + 1, JUNC.z + (G.tip.z - JUNC.z) * u); ring.scale.setScalar(0.8 + 0.3 * pulse); } else ring.visible = false;
+        var p = G ? G.tip : JUNC; v3.set(p.x, y + B.FH, p.z).project(B.cam);
+        tag.hidden = v3.z > 1; tag.style.left = ((v3.x + 1) / 2 * viewer.clientWidth) + 'px'; tag.style.top = ((1 - v3.y) / 2 * viewer.clientHeight) + 'px';
+        tag.textContent = floorName(focus.lbl) + (focus.arms.length === 1 ? ' · ' + ARMN[arm] : '');
+      } else { ring.visible = false; tag.hidden = true; }
+    };
+    texts();
+    window.__envTwin = { load: load, setOn: setOn, tour: tour, total: total, diff: diff, data: DATA, setView: setView };
+    if (window.ENV_AUTOSTART || /[?&]env=1/.test(location.search)) setOn(true);
+  }
+})();

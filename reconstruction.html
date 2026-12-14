@@ -1848,7 +1848,7 @@ function loop(now){requestAnimationFrame(loop);if(!visible)return;
   else if(items&&floorGroup&&floorGroup.visible){const p7=(typeof mPS==='function'&&CONT.level!=null)?mPS(7):0;faUpdate(now,p7>=1?8:(p7>0?7:0),p7);}
   if(camAnim){const k=clamp((now-camAnim.s)/900);const e=ease(k);cam.position.lerpVectors(camAnim.fp,camAnim.tp,e);controls.target.lerpVectors(camAnim.ft,camAnim.tt,e);if(k>=1)camAnim=null;}
   if(typeof tourTick==='function')tourTick(now);
-  if(typeof PILOT!=='undefined'&&PILOT.PL.on){PILOT.tick(now);}else{if(typeof capTick==='function'&&visible!==false)capTick();if(typeof contTick==='function')contTick(now);}
+  if(window.ENV5660&&window.ENV5660.on){window.ENV5660.tick(now);}else if(typeof PILOT!=='undefined'&&PILOT.PL.on){PILOT.tick(now);}else{if(typeof capTick==='function'&&visible!==false)capTick();if(typeof contTick==='function')contTick(now);}
   controls.update();renderer.render(scene,cam);}
 
 // ================= BUILDING =================
@@ -2011,7 +2011,7 @@ function setShell(F,color,op){F.shellM.color.copy(color);const solid=op>=0.999;
   if(F.shellM.transparent===solid){F.shellM.transparent=!solid;F.shellM.depthWrite=solid;F.shellM.needsUpdate=true;}F.shellM.opacity=op;}
 function bApply(now){const fac=bL.facade;
   floors.forEach(F=>{const st=stageOf(F.f,bWeek);if(F.prevSt!==undefined&&F.prevSt!==st&&!bIntro)F.flashT=now;F.prevSt=st;const k=F.flashT?clamp((now-F.flashT)/750):1;const pop=k<1?Math.sin(k*Math.PI):0;F.g.scale.x=F.g.scale.z=1+0.035*pop;F.pop=pop;});
-  const fin=(bWeek<1||bWeek>=bMaxW()-0.001)&&!fac&&mode==='building'&&!(typeof PILOT!=='undefined'&&PILOT.PL.extOn);setFinal(fin);
+  const fin=(bWeek<1||bWeek>=bMaxW()-0.001)&&!fac&&mode==='building'&&!(window.ENV5660&&window.ENV5660.on)&&!(typeof PILOT!=='undefined'&&PILOT.PL.extOn);setFinal(fin);
   floors.forEach(F=>{const st=stageOf(F.f,bWeek);const c=BST[st<0?0:st];const done=st===BDONE,active=st>=1&&st!==BDONE&&st!==BWAIT;
     F.cor.visible=bL.corr&&F.f>=2;F.corM.color.setHex(c.c);F.corM.opacity=bL.riser?.35:.95;
     F.corM.opacity=done?1:(active?0.8+0.2*Math.sin(now*0.006+F.f):0.9);F.corM.transparent=!done;
@@ -2187,9 +2187,12 @@ window.addEventListener('message',e=>{if(e.source!==parent||e.origin!==location.
  if(e.data?.type==='collins-visibility'){visible=!!e.data.visible;if(!visible){pause();bPause();}else resize();}
  if(e.data?.type==='collins-floor'&&['2-15','16-20','21'].includes(e.data.key))setMode('interior',e.data.key);
 });
+window.__B5660={resize:()=>resize(),get roofParts(){return [mech,mechE,floors.roof];},THREE,scene,cam,controls,bG,floors,FH,CX,CZ,PLAN:D,lab,mount,setMode:(m,k)=>setMode(m,k),bldPrep:()=>bldPrep(),bPause:()=>bPause(),bRefresh:()=>bRefresh(),get mode(){return mode},get myFloor(){return myFloor},get lang(){return LANG},flyTo(tp,tt){camAnim={fp:cam.position.clone(),ft:controls.target.clone(),tp,tt,s:performance.now()};},setSel(f){bSel=f;},pilotPause(){try{if(typeof PILOT!=='undefined'&&PILOT.PL)PILOT.PL.playing=false;}catch(e){}}};
 let reportedHeight=0;
 new ResizeObserver(()=>{const height=Math.ceil(document.querySelector('.wrap').getBoundingClientRect().height+32);if(height!==reportedHeight){reportedHeight=height;parent.postMessage({type:'collins-height',height},location.origin);}}).observe(document.querySelector('.wrap'));
 })();
 </script>
+<script src="./assets/coastal.js?v=33"></script>
+<script src="./assets/env-twin.js?v=20261214-env-twin-v33"></script>
 </body>
 </html>

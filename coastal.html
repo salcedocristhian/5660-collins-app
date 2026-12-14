@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5660 Collins · Coastal</title>
+<style>
+body{margin:0;background:#edf3f1;color:#193d3d;font:16px/1.5 system-ui}main{max-width:680px;margin:auto;padding:20px}nav,header{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}a{color:#12605a}select,button{font:inherit;padding:9px;background:white;border:1px solid #acc3bd;border-radius:12px;color:inherit}section{background:white;border-radius:20px;padding:20px;margin:16px 0}h3{margin:0;font-size:22px}summary{cursor:pointer;font-weight:600}details{border-top:1px solid #ccdcd9;padding-top:14px}
+</style>
+<main><nav><a href="./index.html">← 5660 Collins</a><button id="switchLang"></button></nav>
+<h1 id="heading"></h1><header><select id="floor" aria-label="Floor / Piso"></select><a id="model">3D ↗</a></header>
+<section id="envPane">Loading… / Cargando…</section></main>
+<script src="./assets/coastal.js?v=33"></script>
+<script>
+const $=id=>document.getElementById(id);
+let es=new URLSearchParams(location.search).get('lang')==='es';
+const L=(a,b)=>es?a:b;
+fetch('./data/coastal-summary.json',{cache:'no-store'}).then(res=>res.json()).then(report=>{
+ const findings=coastalPanel({report},L,$,render);
+ function render(){
+  document.documentElement.lang=es?'es':'en';
+  $('switchLang').textContent=L('English','Español');
+  $('heading').textContent=L('Hallazgos en pasillos','Hallway findings');
+  $('model').href='./reconstruction.html?lang='+document.documentElement.lang+'#findings';
+  $('model').textContent=L('Ver modelo 3D','View 3D model')+' ↗';
+  const f=$('floor').value;
+  $('floor').replaceChildren(new Option(L('Resumen','Summary'),''),...Object.keys(report.pages).map(k=>new Option(L('Piso ','Floor ')+k,k)));
+  $('floor').value=f;
+  $('envPane').innerHTML=findings(f);
+ }
+ $('floor').onchange=render;
+ $('switchLang').onclick=()=>{es=!es;render()};
+ render();
+}).catch(()=>{$('envPane').textContent=L('No se pudo cargar el informe.','Report unavailable. Please reload.')});
+</script></html>
