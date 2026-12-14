@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "20261214-classv-intake-v32",
+  "version": "20261214-guardrails-review-v32.1",
   "updatedAt": "2026-12-14",
   "approvalStatus": "draft",
-  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified. December 10: City correction report dated December 3 for BC2628393 and City application dated November 25 for BPI2650811 reconciled; live portal verification remains unavailable. December 10 Boiler #2 estimate request recorded as coordination only; no permit status changed. December 11: Fire Department confirms alarm and sprinkler under review; extension request referred, not approved. Stair guardrail file upload confirmed for matching scope; complete resubmittal and issuance pending. December 14: Class V CLV-20260370 intake approved; review assigned; technical review and issuance pending.",
+  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified. December 10: City correction report dated December 3 for BC2628393 and City application dated November 25 for BPI2650811 reconciled; live portal verification remains unavailable. December 10 Boiler #2 estimate request recorded as coordination only; no permit status changed. December 11: Fire Department confirms alarm and sprinkler under review; extension request referred, not approved. Stair guardrail file upload confirmed for matching scope; complete resubmittal and issuance pending. December 14: Class V CLV-20260370 intake approved; review assigned; technical review and issuance pending. December 14: guardrail submittal received and current review due date documented from City portal; no issuance confirmed.",
   "display": {
     "showCodeCases": false
   },
@@ -29,6 +29,13 @@
       "ref": "BC2526722",
       "qualifier": "Reported date, confirm",
       "board": true
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Stairwell guardrails · City review due",
+      "ref": "BC2628393",
+      "qualifier": "City review due date; not issuance or construction deadline",
+      "board": false
     },
     {
       "date": "2026-12-31",
@@ -226,13 +233,13 @@
       "group": "review",
       "scope": "Stairwell guardrails",
       "number": "BC2628393",
-      "status": "File upload confirmed · approval pending",
-      "next": "Confirm complete resubmittal and response narrative; recheck City review and permit issuance before scheduling installation.",
+      "status": "Applied · resubmittal received Dec 11 · Under Review, due Dec 28",
+      "next": "Design team to verify the handrail detail and response narrative against the submitted drawings; track Building and Submittal Version Complete review due December 28. No installation before applicable approvals.",
       "bond": "TBD",
       "duration": "TBD",
       "completion": "TBD",
-      "note": "City Permit Corrections Report BC2628393 dated December 3, 2026: cycle 2 received November 17, completed December 3 (Fail). Building Fail November 25; Fire Building Pass December 2; Permit Intake Pass November 17; Public Works Pass November 24; Structural Pass November 23; Urban Forestry Pass November 18; Submittal Version Complete Fail December 3 (pending uploads). Building requires complete discipline sheets in one PDF including A-1.0 and A1.1. Earlier comments require narrative responses and numbered bold clouds. No later review outcome, issuance or inspection confirmed. Relats Engineering’s revised two-sheet PDF A1.0 and A1.1, signed December 10, addresses the City’s request to consolidate both sheets in one file under BC2628393. The December 3 correction report remains the last verified City review outcome; narrative response, complete resubmittal, acceptance and permit issuance are not confirmed. Fire and Structural passed their December review cycle as recorded in the report. December 11: City portal confirmed a successful file upload for the matching stair guardrail scope. Relats Engineering’s combined A1.0/A1.1 plans were signed December 10. The screenshot does not show the permit number or filename; BC2628393 is the matching permit in the project tracker. Full resubmittal, response narrative, new review cycle, acceptance and issuance remain unverified. The December 3 failed review remains the last documented outcome. Proposed sequence: stairs 1, 2, 3 top-down, one stair and one floor-to-floor segment at a time; reopen daily, maintain required egress, retain existing rails, no on-site hot work; stair 4 excluded. No installation date confirmed.",
-      "asOf": "2026-12-11",
+      "note": "City Permit Corrections Report BC2628393 dated December 3, 2026: cycle 2 received November 17, completed December 3 (Fail). Building Fail November 25; Fire Building Pass December 2; Permit Intake Pass November 17; Public Works Pass November 24; Structural Pass November 23; Urban Forestry Pass November 18; Submittal Version Complete Fail December 3 (pending uploads). Building requires complete discipline sheets in one PDF including A-1.0 and A1.1. Earlier comments require narrative responses and numbered bold clouds. No later review outcome, issuance or inspection confirmed. Relats Engineering’s revised two-sheet PDF A1.0 and A1.1, signed December 10, addresses the City’s request to consolidate both sheets in one file under BC2628393. The December 3 correction report remains the last verified City review outcome; narrative response, complete resubmittal, acceptance and permit issuance are not confirmed. Fire and Structural passed their December review cycle as recorded in the report. December 11: City portal confirmed a successful file upload for the matching stair guardrail scope. Relats Engineering’s combined A1.0/A1.1 plans were signed December 10. The screenshot does not show the permit number or filename; BC2628393 is the matching permit in the project tracker. Full resubmittal, response narrative, new review cycle, acceptance and issuance remain unverified. The December 3 failed review remains the last documented outcome. Proposed sequence: stairs 1, 2, 3 top-down, one stair and one floor-to-floor segment at a time; reopen daily, maintain required egress, retain existing rails, no on-site hot work; stair 4 excluded. No installation date confirmed. December 14 portal evidence supersedes the December 11 uncertainty about receipt and active review, not the historical failed outcome. City Civic Access screenshots dated December 14, 2026 confirm BC2628393 is Applied, with the railings submittal received December 11 and review due December 28. Building Review (Mariela Rancel) and Submittal Version Complete (Anthony Cruz) are Under Review. The portal still displays the earlier complete-set/response narrative corrections and a handrail detailing comment; the date and disposition of the latter comment are not shown. No permit issuance, review approval or installation date is confirmed. IVR 398264; applied August 7, 2026; declared valuation $6,000. Scope: metal mesh infill at existing guardrails on stairways 1, 2 and 3. Visible Building handrail comment: both sides of stairs with two or more risers; height 34–38 in AFF, continuity and graspability; Type I round diameter 1.25–2 in or rectangular perimeter 4–6 in, min 1 in cross section; minimum 1.5 in wall clearance and ends return to wall, floor or post; show details; reviewer cites FBCB 1014 and 1011.11. Confirm applicability and response with design team. The portal also shows Pending Uploads as a visible correction, not a newly confirmed failed review.",
+      "asOf": "2026-12-14",
       "reviewPath": [
         {
           "label": "Permit Intake",
@@ -261,15 +268,16 @@
         },
         {
           "label": "Building",
-          "detail": "Fail Nov 25; matching scope file upload confirmed Dec 11; City acceptance pending",
+          "detail": "Prior Fail Nov 25; Under Review — Mariela Rancel; due Dec 28",
           "state": "next"
         },
         {
           "label": "Submittal Version Complete",
-          "detail": "Fail Dec 3; file upload confirmed Dec 11; complete resubmittal and new review cycle unverified",
+          "detail": "Prior Fail Dec 3; submittal received Dec 11; Under Review — Anthony Cruz; overall review due Dec 28",
           "state": "next"
         }
-      ]
+      ],
+      "ivr": "398264"
     },
     {
       "id": "boiler",
@@ -504,6 +512,7 @@
     "City of Miami Beach Permit Application BPI2650811, November 25, 2026",
     "STONE coordination email dated December 10, 2026 — Boiler #2 Replacement, Request for Cost Estimate (project correspondence, not AHJ approval)",
     "December 11 Bacallao email, 7:31 AM, FD2025-06502; City portal upload screenshot, 7:42 AM; Relats combined A1.0/A1.1 signed December 10.",
-    "Miami-Dade RER EPS application confirmation Dec 13; ePayment confirmation and Review Summary/Tracking screenshots Dec 14, 2026, 10:37–10:40 AM."
+    "Miami-Dade RER EPS application confirmation Dec 13; ePayment confirmation and Review Summary/Tracking screenshots Dec 14, 2026, 10:37–10:40 AM.",
+    "City of Miami Beach Civic Access BC2628393, Reviews screenshots dated December 14, 2026, 2:41–2:42 PM local time."
   ]
 }

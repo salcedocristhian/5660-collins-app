@@ -1,15 +1,34 @@
 {
   "schemaVersion": 1,
-  "version": "20261214-classv-intake-v32",
+  "version": "20261214-guardrails-review-v32.1",
   "publishedAt": "2026-12-14",
   "approvalStatus": "draft",
-  "approvalNote": "December 9 resident update: freight elevator shutdown confirmed for Friday, December 18, 2026 at 6:00 p.m. under City permit EVC1026-3372; return to service requires completion and final City of Miami Beach inspection. Fire Watch coverage confirmed active per Fire Marshal requirement: Monday–Friday 5:00 p.m.–8:00 a.m. and 24-hour coverage on weekends. No push notification sent. December 10 PM-authorized publication of Boiler #2 coordination and documented permit reconciliation; no resident push sent. Dec 10: MTD project-status information only; Board approval of the resident notice and new work remains pending. No push sent. December 11: PM-authorized informational permit updates; no Board-approved resident notice or push notification implied. December 14 Class V: informational update based on County portal and payment confirmation; not issuance or discharge authorization.",
+  "approvalNote": "December 9 resident update: freight elevator shutdown confirmed for Friday, December 18, 2026 at 6:00 p.m. under City permit EVC1026-3372; return to service requires completion and final City of Miami Beach inspection. Fire Watch coverage confirmed active per Fire Marshal requirement: Monday–Friday 5:00 p.m.–8:00 a.m. and 24-hour coverage on weekends. No push notification sent. December 10 PM-authorized publication of Boiler #2 coordination and documented permit reconciliation; no resident push sent. Dec 10: MTD project-status information only; Board approval of the resident notice and new work remains pending. No push sent. December 11: PM-authorized informational permit updates; no Board-approved resident notice or push notification implied. December 14 Class V: informational update based on County portal and payment confirmation; not issuance or discharge authorization. December 14 guardrail review reconciliation from City portal; no push notification sent.",
   "property": {
     "name": "5660 Collins Avenue",
     "location": "Miami Beach, Florida",
     "managementEmail": "Manager@5660condo.com"
   },
   "notices": [
+    {
+      "id": "guardrails-review-received-2026-12-14",
+      "date": "2026-12-14",
+      "category": "permits",
+      "priority": "normal",
+      "projectId": "guardrails",
+      "title": {
+        "en": "Stairway guardrails · City review due December 28",
+        "es": "Barandas de escaleras · revisión municipal prevista 28 de diciembre"
+      },
+      "message": {
+        "en": "City Civic Access screenshots dated December 14, 2026 confirm BC2628393 is Applied, with the railings submittal received December 11 and review due December 28. Building Review (Mariela Rancel) and Submittal Version Complete (Anthony Cruz) are Under Review. The portal still displays the earlier complete-set/response narrative corrections and a handrail detailing comment; the date and disposition of the latter comment are not shown. No permit issuance, review approval or installation date is confirmed.",
+        "es": "Las capturas de Civic Access del 14 de diciembre de 2026 confirman que BC2628393 figura como Applied, con radicación de barandas recibida el 11 de diciembre y revisión prevista para el 28 de diciembre. Building Review (Mariela Rancel) y Submittal Version Complete (Anthony Cruz) están Under Review. El portal mantiene visibles las correcciones de planos completos/narrativa y un comentario sobre detalles de pasamanos; no se muestra fecha ni resolución de este último. No se confirma emisión, aprobación de revisión ni fecha de instalación."
+      },
+      "residentAction": {
+        "en": "No installation date confirmed; continue following Management instructions.",
+        "es": "No se confirma fecha de instalación; siga las indicaciones de Administración."
+      }
+    },
     {
       "id": "class-v-intake-2026-12-14",
       "date": "2026-12-14",
@@ -829,8 +848,8 @@
         "es": "Barandas de escaleras"
       },
       "summary": {
-        "en": "December 11: City portal confirmed a successful file upload for the matching stair guardrail scope. Relats Engineering’s combined A1.0/A1.1 plans were signed December 10. The screenshot does not show the permit number or filename; BC2628393 is the matching permit in the project tracker. Full resubmittal, response narrative, new review cycle, acceptance and issuance remain unverified. The December 3 failed review remains the last documented outcome. Proposed sequence: stairs 1, 2, 3 top-down, one stair and one floor-to-floor segment at a time; reopen daily, maintain required egress, retain existing rails, no on-site hot work; stair 4 excluded. No installation date confirmed.",
-        "es": "11 de diciembre: el portal municipal confirmó carga exitosa de un archivo para el alcance correspondiente de barandas. Los planos unificados A1.0/A1.1 de Relats Engineering se firmaron el 10 de diciembre. La captura no muestra número de permiso ni nombre de archivo; BC2628393 es el permiso correspondiente del registro del proyecto. No se confirma radicación completa, narrativa, nuevo ciclo, aceptación ni emisión. El ciclo fallido del 3 de diciembre sigue siendo el último resultado documentado. Secuencia propuesta: escaleras 1, 2 y 3 de arriba hacia abajo, una escalera y un tramo entre pisos a la vez; reapertura diaria, mantener egreso requerido y barandas existentes, sin trabajo en caliente en sitio; escalera 4 excluida. Sin fecha de instalación confirmada."
+        "en": "City Civic Access screenshots dated December 14, 2026 confirm BC2628393 is Applied, with the railings submittal received December 11 and review due December 28. Building Review (Mariela Rancel) and Submittal Version Complete (Anthony Cruz) are Under Review. The portal still displays the earlier complete-set/response narrative corrections and a handrail detailing comment; the date and disposition of the latter comment are not shown. No permit issuance, review approval or installation date is confirmed. Proposed sequence: stairs 1, 2, 3 top-down, one stair and one floor-to-floor segment at a time; reopen daily, maintain required egress, retain existing rails, no on-site hot work; stair 4 excluded. No installation date confirmed.",
+        "es": "Las capturas de Civic Access del 14 de diciembre de 2026 confirman que BC2628393 figura como Applied, con radicación de barandas recibida el 11 de diciembre y revisión prevista para el 28 de diciembre. Building Review (Mariela Rancel) y Submittal Version Complete (Anthony Cruz) están Under Review. El portal mantiene visibles las correcciones de planos completos/narrativa y un comentario sobre detalles de pasamanos; no se muestra fecha ni resolución de este último. No se confirma emisión, aprobación de revisión ni fecha de instalación. Secuencia propuesta: escaleras 1, 2 y 3 de arriba hacia abajo, una escalera y un tramo entre pisos a la vez; reapertura diaria, mantener egreso requerido y barandas existentes, sin trabajo en caliente en sitio; escalera 4 excluida. Sin fecha de instalación confirmada."
       }
     }
   ],

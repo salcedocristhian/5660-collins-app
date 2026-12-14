@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOf": "2026-12-14",
-  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372. December 7 MTD coordination reports Relats package delivery target December 11. December 8 chiller permit record synchronization only; no new construction or inspection dates confirmed. December 10 Boiler #2 estimate request and City guardrail correction report dated December 3; no construction start confirmed. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393. December 11 City portal upload confirmation and Fire Department email; no new construction start or compliance deadline confirmed. December 11 floor selector synchronized with MTD Rev01 pages 3–5 conditional capacity planning; not an authorized schedule. December 14: Class V application CLV-20260370 intake approved; no construction or discharge authorization or start date confirmed.",
+  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372. December 7 MTD coordination reports Relats package delivery target December 11. December 8 chiller permit record synchronization only; no new construction or inspection dates confirmed. December 10 Boiler #2 estimate request and City guardrail correction report dated December 3; no construction start confirmed. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393. December 11 City portal upload confirmation and Fire Department email; no new construction start or compliance deadline confirmed. December 11 floor selector synchronized with MTD Rev01 pages 3–5 conditional capacity planning; not an authorized schedule. December 14: Class V application CLV-20260370 intake approved; no construction or discharge authorization or start date confirmed. December 14 Civic Access guardrail review due December 28.",
   "isVerifiedCalendar": false,
   "timeline": [
     {
@@ -475,14 +475,14 @@
       "month": "DEC",
       "day": "14",
       "title": {
-        "en": "Guardrails · review follow-up target",
-        "es": "Barandas · seguimiento de revisión"
+        "en": "Guardrails · current City review verified",
+        "es": "Barandas · revisión municipal actual verificada"
       },
       "detail": {
-        "en": "Confirm complete resubmittal and response narrative; recheck City review and permit issuance before scheduling installation.",
-        "es": "Confirmar radicación completa y narrativa; verificar revisión y emisión antes de programar instalación."
+        "en": "City Civic Access screenshots dated December 14, 2026 confirm BC2628393 is Applied, with the railings submittal received December 11 and review due December 28. Building Review (Mariela Rancel) and Submittal Version Complete (Anthony Cruz) are Under Review. The portal still displays the earlier complete-set/response narrative corrections and a handrail detailing comment; the date and disposition of the latter comment are not shown. No permit issuance, review approval or installation date is confirmed.",
+        "es": "Las capturas de Civic Access del 14 de diciembre de 2026 confirman que BC2628393 figura como Applied, con radicación de barandas recibida el 11 de diciembre y revisión prevista para el 28 de diciembre. Building Review (Mariela Rancel) y Submittal Version Complete (Anthony Cruz) están Under Review. El portal mantiene visibles las correcciones de planos completos/narrativa y un comentario sobre detalles de pasamanos; no se muestra fecha ni resolución de este último. No se confirma emisión, aprobación de revisión ni fecha de instalación."
       },
-      "status": "follow-up"
+      "status": "verified"
     },
     {
       "date": "2026-12-14",
@@ -523,6 +523,20 @@
       "detail": {
         "en": "Check County reviewer comments, technical assignment and due dates; internal target, not a County deadline.",
         "es": "Verificar comentarios, asignación técnica y plazos del Condado; meta interna, no plazo oficial."
+      },
+      "status": "follow-up"
+    },
+    {
+      "date": "2026-12-28",
+      "month": "DEC",
+      "day": "28",
+      "title": {
+        "en": "BC2628393 · City review due",
+        "es": "BC2628393 · fecha de revisión municipal"
+      },
+      "detail": {
+        "en": "Review due date shown in Civic Access; Building and Submittal Version Complete are under review. Not a permit issuance date.",
+        "es": "Fecha de revisión indicada en Civic Access; Building y cierre de ciclo en revisión. No es fecha de emisión."
       },
       "status": "follow-up"
     },
@@ -603,7 +617,7 @@
       }
     ]
   },
-  "version": "20261214-classv-intake-v32",
+  "version": "20261214-guardrails-review-v32.1",
   "residentFloorSchedule": {
     "asOf": "2026-12-11",
     "basis": "MTD Hallway Mold Remediation Integrated Execution Plan Rev01, Dec 10, 2026, pp. 3–5; MTD Dec 10 coordination and Dec 1–2 SERVPRO field reports.",
