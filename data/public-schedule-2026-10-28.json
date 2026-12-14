@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-11",
-  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372. December 7 MTD coordination reports Relats package delivery target December 11. December 8 chiller permit record synchronization only; no new construction or inspection dates confirmed. December 10 Boiler #2 estimate request and City guardrail correction report dated December 3; no construction start confirmed. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393. December 11 City portal upload confirmation and Fire Department email; no new construction start or compliance deadline confirmed. December 11 floor selector synchronized with MTD Rev01 pages 3–5 conditional capacity planning; not an authorized schedule.",
+  "asOf": "2026-12-14",
+  "source": "SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372. December 7 MTD coordination reports Relats package delivery target December 11. December 8 chiller permit record synchronization only; no new construction or inspection dates confirmed. December 10 Boiler #2 estimate request and City guardrail correction report dated December 3; no construction start confirmed. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393. December 11 City portal upload confirmation and Fire Department email; no new construction start or compliance deadline confirmed. December 11 floor selector synchronized with MTD Rev01 pages 3–5 conditional capacity planning; not an authorized schedule. December 14: Class V application CLV-20260370 intake approved; no construction or discharge authorization or start date confirmed.",
   "isVerifiedCalendar": false,
   "timeline": [
     {
@@ -485,6 +485,20 @@
       "status": "follow-up"
     },
     {
+      "date": "2026-12-14",
+      "month": "DEC",
+      "day": "14",
+      "title": {
+        "en": "Class V · intake approved",
+        "es": "Clase V · revisión inicial aprobada"
+      },
+      "detail": {
+        "en": "Upfront fees paid; permit review assigned; separate technical review pending. No issuance confirmed.",
+        "es": "Tarifas iniciales pagadas; revisión del permiso asignada; revisión técnica separada pendiente. No se confirma emisión."
+      },
+      "status": "follow-up"
+    },
+    {
       "date": "2026-12-15",
       "month": "DEC",
       "day": "15",
@@ -495,6 +509,20 @@
       "detail": {
         "en": "Continue both permit processes and obtain written extension decision and revised compliance deadline; no new deadline confirmed.",
         "es": "Continuar ambos trámites y obtener decisión escrita de extensión y nuevo plazo; no hay nuevo plazo confirmado."
+      },
+      "status": "follow-up"
+    },
+    {
+      "date": "2026-12-15",
+      "month": "DEC",
+      "day": "15",
+      "title": {
+        "en": "Class V · permit review follow-up target",
+        "es": "Clase V · seguimiento de revisión del permiso"
+      },
+      "detail": {
+        "en": "Check County reviewer comments, technical assignment and due dates; internal target, not a County deadline.",
+        "es": "Verificar comentarios, asignación técnica y plazos del Condado; meta interna, no plazo oficial."
       },
       "status": "follow-up"
     },
@@ -575,7 +603,7 @@
       }
     ]
   },
-  "version": "20261211-floor-schedule-v31",
+  "version": "20261214-classv-intake-v32",
   "residentFloorSchedule": {
     "asOf": "2026-12-11",
     "basis": "MTD Hallway Mold Remediation Integrated Execution Plan Rev01, Dec 10, 2026, pp. 3–5; MTD Dec 10 coordination and Dec 1–2 SERVPRO field reports.",
