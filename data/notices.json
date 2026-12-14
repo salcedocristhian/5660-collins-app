@@ -1,15 +1,34 @@
 {
   "schemaVersion": 1,
-  "version": "20261211-floor-schedule-v31",
-  "publishedAt": "2026-12-11",
+  "version": "20261214-classv-intake-v32",
+  "publishedAt": "2026-12-14",
   "approvalStatus": "draft",
-  "approvalNote": "December 9 resident update: freight elevator shutdown confirmed for Friday, December 18, 2026 at 6:00 p.m. under City permit EVC1026-3372; return to service requires completion and final City of Miami Beach inspection. Fire Watch coverage confirmed active per Fire Marshal requirement: Monday–Friday 5:00 p.m.–8:00 a.m. and 24-hour coverage on weekends. No push notification sent. December 10 PM-authorized publication of Boiler #2 coordination and documented permit reconciliation; no resident push sent. Dec 10: MTD project-status information only; Board approval of the resident notice and new work remains pending. No push sent. December 11: PM-authorized informational permit updates; no Board-approved resident notice or push notification implied.",
+  "approvalNote": "December 9 resident update: freight elevator shutdown confirmed for Friday, December 18, 2026 at 6:00 p.m. under City permit EVC1026-3372; return to service requires completion and final City of Miami Beach inspection. Fire Watch coverage confirmed active per Fire Marshal requirement: Monday–Friday 5:00 p.m.–8:00 a.m. and 24-hour coverage on weekends. No push notification sent. December 10 PM-authorized publication of Boiler #2 coordination and documented permit reconciliation; no resident push sent. Dec 10: MTD project-status information only; Board approval of the resident notice and new work remains pending. No push sent. December 11: PM-authorized informational permit updates; no Board-approved resident notice or push notification implied. December 14 Class V: informational update based on County portal and payment confirmation; not issuance or discharge authorization.",
   "property": {
     "name": "5660 Collins Avenue",
     "location": "Miami Beach, Florida",
     "managementEmail": "Manager@5660condo.com"
   },
   "notices": [
+    {
+      "id": "class-v-intake-2026-12-14",
+      "date": "2026-12-14",
+      "category": "permits",
+      "priority": "normal",
+      "projectId": "classv",
+      "title": {
+        "en": "Garage · Class V intake approved; technical review pending",
+        "es": "Garaje · revisión inicial Clase V aprobada; revisión técnica pendiente"
+      },
+      "message": {
+        "en": "Miami-Dade RER/DERM received the Class V after-the-fact temporary garage flood-protection application CLV-20260370 on December 13, 2026 at 4:52 PM. Upfront fees were paid December 14 at 8:46 AM. Stacy Stewart approved intake at 9:11 AM; Class V Permit Review was assigned to Yaima Diaz Fabelo at 9:11 AM. The separate Technical Review is pending. The proposed 365-day period is January 1–December 31, 2027, subject to County authorization. The proposed temporary treatment system has a combined design capacity of 200 GPM; the permanent City stormwater repair application BC2526722 is separate. No technical approval, permit issuance, discharge authorization or review deadline is confirmed.",
+        "es": "Miami-Dade RER/DERM recibió la solicitud Clase V after-the-fact CLV-20260370 para protección temporal del garaje el 13 de diciembre de 2026 a las 4:52 PM. Se pagaron las tarifas iniciales el 14 de diciembre a las 8:46 AM. Stacy Stewart aprobó la revisión inicial a las 9:11 AM; la revisión del permiso se asignó a Yaima Diaz Fabelo a las 9:11 AM. La revisión técnica separada sigue pendiente. El período propuesto de 365 días es del 1 de enero al 31 de diciembre de 2027, sujeto a autorización del Condado. El sistema temporal propuesto tiene capacidad de diseño combinada de 200 GPM; la solicitud municipal permanente BC2526722 es independiente. No se confirma aprobación técnica, emisión, autorización de descarga ni plazo de revisión."
+      },
+      "residentAction": {
+        "en": "No resident action is required. This is not an issued permit or discharge authorization.",
+        "es": "No se requiere acción de residentes. No es permiso emitido ni autorización de descarga."
+      }
+    },
     {
       "id": "guardrails-upload-2026-12-11",
       "date": "2026-12-11",
@@ -761,15 +780,15 @@
     {
       "id": "classv",
       "category": "infrastructure",
-      "permit": "Class V · Miami-Dade RER/DERM",
+      "permit": "CLV-20260370",
       "status": "pending",
       "title": {
         "en": "Class V Permit · temporary garage flood relief",
         "es": "Permiso Clase V · alivio temporal de inundaciones del garaje"
       },
       "summary": {
-        "en": "The December 4 Class V dewatering package is being prepared for submission to Miami-Dade RER/DERM Water Control Section as an after-the-fact flood-protection application requesting up to 365 days. Its purpose is to address recurring flooding in the below-grade garage during high tides and rainfall using temporary, removable equipment while the permanent stormwater repair is pursued separately under City permit BC2526722. The proposed design collects water from four existing pump pits and routes it to two treatment trains, each limited to 100 GPM (200 GPM combined design capacity). Treated discharge to Indian Creek through the existing PS-2 and PS-4 outfalls is requested, not authorized. The package is prepared for signature and review; there is no confirmed County submission, application number, approval or permit issuance.",
-        "es": "El paquete de desagüe Clase V del 4 de diciembre se prepara para radicación ante la sección Water Control de Miami-Dade RER/DERM como solicitud after-the-fact de protección contra inundaciones por hasta 365 días. Busca atender las inundaciones recurrentes del garaje bajo nivel durante marea alta y lluvia mediante equipos temporales y removibles, mientras se tramita por separado la reparación permanente del drenaje bajo el permiso municipal BC2526722. El diseño propuesto recoge agua de cuatro pozos existentes y la dirige a dos trenes de tratamiento de hasta 100 GPM cada uno (200 GPM de capacidad de diseño combinada). Se solicita la descarga tratada a Indian Creek mediante las salidas existentes PS-2 y PS-4; no está autorizada. El paquete se preparó para firma y revisión; no hay radicación, número de solicitud, aprobación ni emisión del permiso del Condado confirmados."
+        "en": "Miami-Dade RER/DERM received the Class V after-the-fact temporary garage flood-protection application CLV-20260370 on December 13, 2026 at 4:52 PM. Upfront fees were paid December 14 at 8:46 AM. Stacy Stewart approved intake at 9:11 AM; Class V Permit Review was assigned to Yaima Diaz Fabelo at 9:11 AM. The separate Technical Review is pending. The proposed 365-day period is January 1–December 31, 2027, subject to County authorization. The proposed temporary treatment system has a combined design capacity of 200 GPM; the permanent City stormwater repair application BC2526722 is separate. No technical approval, permit issuance, discharge authorization or review deadline is confirmed.",
+        "es": "Miami-Dade RER/DERM recibió la solicitud Clase V after-the-fact CLV-20260370 para protección temporal del garaje el 13 de diciembre de 2026 a las 4:52 PM. Se pagaron las tarifas iniciales el 14 de diciembre a las 8:46 AM. Stacy Stewart aprobó la revisión inicial a las 9:11 AM; la revisión del permiso se asignó a Yaima Diaz Fabelo a las 9:11 AM. La revisión técnica separada sigue pendiente. El período propuesto de 365 días es del 1 de enero al 31 de diciembre de 2027, sujeto a autorización del Condado. El sistema temporal propuesto tiene capacidad de diseño combinada de 200 GPM; la solicitud municipal permanente BC2526722 es independiente. No se confirma aprobación técnica, emisión, autorización de descarga ni plazo de revisión."
       }
     },
     {
