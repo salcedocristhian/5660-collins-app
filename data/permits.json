@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "version": "20261211-floor-schedule-v31",
-  "updatedAt": "2026-12-11",
+  "version": "20261214-classv-intake-v32",
+  "updatedAt": "2026-12-14",
   "approvalStatus": "draft",
-  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified. December 10: City correction report dated December 3 for BC2628393 and City application dated November 25 for BPI2650811 reconciled; live portal verification remains unavailable. December 10 Boiler #2 estimate request recorded as coordination only; no permit status changed. December 11: Fire Department confirms alarm and sprinkler under review; extension request referred, not approved. Stair guardrail file upload confirmed for matching scope; complete resubmittal and issuance pending.",
+  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified. December 10: City correction report dated December 3 for BC2628393 and City application dated November 25 for BPI2650811 reconciled; live portal verification remains unavailable. December 10 Boiler #2 estimate request recorded as coordination only; no permit status changed. December 11: Fire Department confirms alarm and sprinkler under review; extension request referred, not approved. Stair guardrail file upload confirmed for matching scope; complete resubmittal and issuance pending. December 14: Class V CLV-20260370 intake approved; review assigned; technical review and issuance pending.",
   "display": {
     "showCodeCases": false
   },
@@ -195,6 +195,19 @@
       "duration": "3–5 months, est.",
       "completion": "Q2–Q3 2027, est.",
       "note": "City comments outstanding since Dec 2025. Change of contractor PAU2623002 completed. Reported abandonment date must be confirmed."
+    },
+    {
+      "id": "classv",
+      "group": "review",
+      "scope": "Class V · temporary garage flood protection",
+      "number": "CLV-20260370",
+      "status": "Intake approved Dec 14 · permit review assigned · technical review pending",
+      "next": "Internal follow-up December 15: check reviewer comments, Technical Review assignment, due dates and any additional fees. Complete required field verification and pilot testing as specified. No discharge to Indian Creek before permit issuance and applicable authorization.",
+      "bond": "Not confirmed",
+      "duration": "365 days requested",
+      "completion": "Dec 31, 2027 (proposed; not approved)",
+      "note": "Submitted Dec 13 at 4:52 PM; upfront fee paid Dec 14 at 8:46 AM; Stacy Stewart intake approved Dec 14 at 9:11 AM; permit review assigned to Yaima Diaz Fabelo at 9:11 AM. No technical disposition, deadline or issuance confirmed. Separate from BC2526722. Miami-Dade RER EPS application confirmation Dec 13; ePayment confirmation and Review Summary/Tracking screenshots Dec 14, 2026, 10:37–10:40 AM.",
+      "asOf": "2026-12-14"
     },
     {
       "id": "lighting",
@@ -490,6 +503,7 @@
     "City of Miami Beach Permit Corrections Report BC2628393, December 3, 2026",
     "City of Miami Beach Permit Application BPI2650811, November 25, 2026",
     "STONE coordination email dated December 10, 2026 — Boiler #2 Replacement, Request for Cost Estimate (project correspondence, not AHJ approval)",
-    "December 11 Bacallao email, 7:31 AM, FD2025-06502; City portal upload screenshot, 7:42 AM; Relats combined A1.0/A1.1 signed December 10."
+    "December 11 Bacallao email, 7:31 AM, FD2025-06502; City portal upload screenshot, 7:42 AM; Relats combined A1.0/A1.1 signed December 10.",
+    "Miami-Dade RER EPS application confirmation Dec 13; ePayment confirmation and Review Summary/Tracking screenshots Dec 14, 2026, 10:37–10:40 AM."
   ]
 }
