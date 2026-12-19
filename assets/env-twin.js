@@ -10,7 +10,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var L = function (es, en) { return B.lang === 'en' ? en : es; };
-  fetch('./data/project-state.json?v=' + VER).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(init).catch(function () { });
+  fetch('./data/project-state.json?v=' + VER + '-d1218').then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(init).catch(function () { });
 
   function init(DATA) {
     var ST = DATA.statuses, SNAPS = DATA.snapshots, LAST = SNAPS.length - 1, ARM = DATA.building.armMap, ARMN = DATA.building.armNames;
@@ -80,23 +80,24 @@
       '.envtbl{width:100%;border-collapse:collapse;font-size:.76rem}.envtbl th,.envtbl td{padding:5px 4px;border-bottom:1px solid var(--line);text-align:center}.envtbl th:first-child,.envtbl td:first-child{text-align:left;font-weight:600}.envtbl th{font-weight:600;color:var(--muted);font-size:.66rem}.envtbl td i{width:11px;height:11px;border-radius:50%;display:inline-block}.envnote{font-size:.76rem;color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:8px 10px;margin:8px 0}' +
       '.envkpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:4px 0 8px}.envkpis div{border:1px solid var(--line);border-radius:12px;padding:6px 8px}.envkpis b{display:block;font-size:1.25rem;line-height:1.1}.envkpis span{font-size:.68rem;color:var(--muted)}' +
       'body.envmode #bldPanel,body.envmode #intPanel,body.envmode .vtools,body.envmode .phud,body.envmode .stamp,body.envmode .cappill,body.envmode #bChip,body.envmode .psim,body.envmode .pcard,body.envmode .pchap,body.envmode .fa-sim,body.envmode .fa-banner,body.envmode #pLeg,body.envmode #pZz,body.envmode .tourcard,body.envmode #floorSeg{display:none!important}' +
-      '@media (max-width:640px){.envcard{top:auto;bottom:104px;left:8px;right:8px;width:auto;max-height:42%;padding:10px 12px}.envleg{display:none}.envleg.open{display:block}.envkpis{grid-template-columns:repeat(2,1fr)}}';
+      '@media (max-width:640px){.envbar{flex-wrap:nowrap;gap:6px}.envbar button{flex:1 1 auto;min-height:44px;padding:0 8px;font-size:.82rem;white-space:nowrap}.envcard{top:auto;bottom:104px;left:8px;right:8px;width:auto;max-height:50%;-webkit-overflow-scrolling:touch;padding:10px 12px;transition:max-height .3s}.envcard.mini{overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.12)}.envcard.mini>*{display:none}.envcard.mini>.k,.envcard.mini>h4,.envcard.mini>h4+div,.envcard.mini>h4+div+div{display:block}.envcard.mini>p:first-of-type{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:4px 0 0}.envcard.mini h4{font-size:.95rem;margin:1px 0 2px}.envmore{display:inline-flex!important;align-items:center;min-height:36px;margin-top:4px;padding:0 2px;border:0;background:none;font:inherit;font-weight:700;font-size:.8rem;color:#1F5A5C;cursor:pointer}.envleg{display:none}.envleg.open{display:block}.envkpis{grid-template-columns:repeat(2,1fr)}}';
     document.head.appendChild(css);
     var bar = document.createElement('div'); bar.className = 'envbar';
     bar.innerHTML = '<button type="button" id="envToggle" aria-pressed="false"></button><button type="button" class="pri" id="envChanged"></button><button type="button" id="envTour"></button>';
     viewer.parentNode.insertBefore(bar, viewer);
     var ov = document.createElement('div'); ov.hidden = true;
     ov.innerHTML = '<div class="envleg" id="envLeg"></div><div class="envtag" id="envTag" hidden></div><aside class="envcard" id="envCard" hidden aria-live="polite"></aside>' +
-      '<div class="envx"><button type="button" id="envRestart" aria-label="Restart">⏮</button><button type="button" id="envPrev" aria-label="Previous">◀</button><button type="button" class="pri" id="envPlay">▶</button><button type="button" id="envNext" aria-label="Next">▶▶</button>' +
-      '<select id="envSpeed" aria-label="Speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><button type="button" id="envVoice" aria-pressed="false" aria-label="Narration">🔇</button><button type="button" id="envLegBtn">ⓘ</button><span class="inf" id="envInf"></span><span class="bar"><i id="envFill"></i></span></div>';
+      '<div class="envx"><button type="button" id="envRestart" aria-label="Restart"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 5h2.5v14H5zM20 5v14L9 12z"/></svg></button><button type="button" id="envPrev" aria-label="Previous">◀</button><button type="button" class="pri" id="envPlay">▶</button><button type="button" id="envNext" aria-label="Next">▶▶</button>' +
+      '<select id="envSpeed" aria-label="Speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><button type="button" id="envLegBtn">ⓘ</button><span class="inf" id="envInf"></span><span class="bar"><i id="envFill"></i></span></div>';
     viewer.appendChild(ov);
+    ov.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('.envmore'); if (!b) return; var c = $('envCard'), open = c.classList.toggle('mini') === false; if (open) { try { pause(); } catch (err) { } } b.textContent = open ? L('Ver menos', 'Less') : L('Ver más', 'More'); b.setAttribute('aria-expanded', open); c.scrollTop = 0; });
     var panel = document.createElement('section'); panel.className = 'envpanel'; panel.hidden = true;
     panel.innerHTML = '<div class="envseg" role="group" id="envSeg"><button type="button" data-v="before" aria-pressed="false"></button><button type="button" data-v="current" aria-pressed="true"></button><button type="button" data-v="planned" aria-pressed="false"></button></div> <span class="envpill" id="envAsOf"></span>' +
       '<div class="envtabs" role="tablist" id="envTabs"></div><div id="envPane"></div>';
     viewer.insertAdjacentElement('afterend', panel);
     var tab = 'report';
     function texts() {
-      $('envToggle').textContent = L('Gemelo ambiental', 'Environmental twin'); $('envChanged').textContent = L('¿Qué cambió hoy?', 'What’s changed today?'); $('envTour').textContent = L('▶ Recorrido guiado', '▶ Guided tour');
+      var nar = viewer.clientWidth < 640, lb = [[L('Gemelo ambiental', 'Environmental twin'), L('Gemelo', 'Twin')], [L('¿Qué cambió hoy?', 'What’s changed today?'), L('Qué cambió', 'What’s changed')], [L('▶ Recorrido guiado', '▶ Guided tour'), L('▶ Recorrido', '▶ Tour')]]; ['envToggle', 'envChanged', 'envTour'].forEach(function (id, i) { var b = $(id); b.textContent = lb[i][nar ? 1 : 0]; b.setAttribute('aria-label', lb[i][0].replace('▶ ', '')); });
       var s = $('envSeg').children; s[0].textContent = L('Antes', 'Before'); s[1].textContent = L('Actual', 'Current'); s[2].textContent = L('Final previsto', 'Planned completion');
       $('envTabs').innerHTML = [['report',L('Hallazgos','Key findings')], ['floor', L('Mi piso', 'My floor')], ['clear', L('Clearance', 'Clearance tracker')], ['permit', L('Permiso Class V', 'Class V permit')], ['sum', L('Resumen', 'Summary')], ['all', L('Todo', 'All items')]].map(function (t) { return '<button type="button" role="tab" data-tab="' + t[0] + '" aria-selected="' + (t[0] === tab) + '">' + t[1] + '</button>'; }).join('');
       $('envLeg').innerHTML = Object.keys(ST).map(function (k) { return '<div><i style="background:' + ST[k].color + '"></i>' + esc(label(k)) + '</div>'; }).join('') + '<small>' + L('Pulso: activo o crítico. Translúcido: proyectado.', 'Pulsing: active or critical. Translucent: projected.') + '</small>';
@@ -112,9 +113,10 @@
       h += '<dl>' + (a.quantity ? '<dt>' + L('Dato', 'Figure') + '</dt><dd>' + esc(a.quantity) + '</dd>' : '') + (a.progress != null ? '<dt>' + L('Avance', 'Progress') + '</dt><dd>' + esc(a.progress) + '%</dd>' : '') +
         '<dt>' + L('Actualizado', 'Updated') + '</dt><dd>' + fmt(a.lastUpdated) + '</dd><dt>' + L('Sigue', 'Next') + '</dt><dd>' + esc(a.nextAction) + '</dd><dt>' + L('Depende de', 'Depends on') + '</dt><dd>' + ((a.dependencies || []).map(esc).join('; ') || '—') + '</dd><dt>' + L('Fuente', 'Source') + '</dt><dd>' + esc(a.source) + ' · ' + esc(a.verificationStatus) + '</dd></dl>';
       if (a.project.indexOf('Dewatering') === 0) h += '<p><a href="./stormwater.html" style="font-weight:700;color:#1F5A5C">' + L('Abrir el modelo de dewatering →', 'Open the dewatering model →') + '</a></p>';
-      c.innerHTML = h; c.hidden = false; c.scrollTop = 0;
+      c.innerHTML = h; c.hidden = false; c.scrollTop = 0; mini(c);
     }
-    function infoCard(k, title, html) { var c = $('envCard'); c.innerHTML = '<div class="k">' + esc(k) + '</div><h4>' + esc(title) + '</h4>' + html; c.hidden = false; c.scrollTop = 0; }
+    function mini(c) { if (viewer.clientWidth >= 640) { c.classList.remove('mini'); return; } c.classList.add('mini'); var b = document.createElement('button'); b.type = 'button'; b.className = 'envmore'; b.textContent = L('Ver más', 'More'); b.setAttribute('aria-expanded', 'false'); c.appendChild(b); }
+    function infoCard(k, title, html) { var c = $('envCard'); c.innerHTML = '<div class="k">' + esc(k) + '</div><h4>' + esc(title) + '</h4>' + html; c.hidden = false; c.scrollTop = 0; mini(c); }
 
     /* ---------- camera and focus on the existing model ---------- */
     var focus = null, selId = null;
@@ -134,14 +136,9 @@
     }
     function select(a, mode) { if (!a) return; selId = a.id; goTo(a); card(a, mode); speak(a); }
 
-    /* ---------- narration: optional MP3 per item (audio/twin/<id>.mp3), else the device voice ---------- */
-    var voice = false, audio = null;
-    function hush() { try { if (audio) { audio.pause(); audio = null; } if (window.speechSynthesis) speechSynthesis.cancel(); } catch (e) { } }
-    function speak(a) {
-      hush(); if (!voice || !a) return; var text = (a.title || a.location) + '. ' + a.description;
-      var say = function () { try { if (!window.speechSynthesis) return; var u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 1; speechSynthesis.speak(u); } catch (e) { } };
-      try { audio = new Audio('./audio/twin/' + a.id + '.mp3'); audio.onerror = say; var pr = audio.play(); if (pr && pr.catch) pr.catch(say); } catch (e) { say(); }
-    }
+    /* ---------- narration removed (Dec 18, 2026); hush() kept so callers stay valid ---------- */
+    function hush() { }
+    function speak() { /* narration removed Dec 18, 2026 */ }
 
     /* ---------- tours, generated from data ---------- */
     var tour = { scenes: [], i: -1, t: 0, playing: false, speed: 1, kind: 'full', last: 0 };
@@ -229,8 +226,7 @@
     $('envPrev').onclick = function () { enter(Math.max(0, tour.i - 1)); };
     $('envNext').onclick = function () { enter(Math.min(tour.scenes.length - 1, tour.i + 1)); };
     $('envSpeed').onchange = function (e) { tour.speed = +e.target.value; inf(); };
-    $('envVoice').onclick = function () { voice = !voice; this.textContent = voice ? '🔊' : '🔇'; this.setAttribute('aria-pressed', voice); if (!voice) hush(); else if (selId) speak(byId(acts())[selId]); };
-    $('envLegBtn').onclick = function () { $('envLeg').classList.toggle('open'); };
+        $('envLegBtn').onclick = function () { $('envLeg').classList.toggle('open'); };
     $('envSeg').onclick = function (e) { var b = e.target.closest('button'); if (!b) return; pause(); if (b.dataset.v === 'planned') setView(LAST, true); else setView(b.dataset.v === 'before' ? 0 : LAST, false); if (tour.kind === 'full') tour.scenes = buildFull(); };
     $('envTabs').onclick = function (e) { var b = e.target.closest('[data-tab]'); if (!b) return; tab = b.dataset.tab; texts(); pane(); };
     $('envPane').addEventListener('click', function (e) { var b = e.target.closest('.envrow[data-id]'); if (!b) return; pause(); select(byId(acts())[b.dataset.id]); viewer.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); });
@@ -239,7 +235,7 @@
 
     /* ---------- per-frame: recolor the existing floors and corridors from data ---------- */
     var v3 = new T.Vector3(), lastMy = null, lastLang = B.lang, voKey = '';
-    function offset(on) { var w = viewer.clientWidth, h = viewer.clientHeight, show = on && !$('envCard').hidden, key = show ? w + 'x' + h : ''; if (key === voKey) return; voKey = key; if (!show) B.cam.clearViewOffset(); else if (w < 640) B.cam.setViewOffset(w, h, 0, Math.round(h * 0.17), w, h); else B.cam.setViewOffset(w, h, Math.round(w * 0.2), 0, w, h); B.cam.updateProjectionMatrix(); }
+    function offset(on) { var w = viewer.clientWidth, h = viewer.clientHeight, show = on && !$('envCard').hidden, key = show ? w + 'x' + h : ''; if (key === voKey) return; voKey = key; if (!show) B.cam.clearViewOffset(); else if (w < 640) B.cam.setViewOffset(w, h, 0, Math.round(h * 0.1), w, h); else B.cam.setViewOffset(w, h, Math.round(w * 0.2), 0, w, h); B.cam.updateProjectionMatrix(); }
     ENV.tick = function (now) {
       if (B.mode !== 'building') { setOn(false); return; } offset(true);
       if (B.lang !== lastLang) { lastLang = B.lang; texts(); pane(); }

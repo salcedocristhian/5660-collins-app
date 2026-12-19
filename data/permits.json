@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "version": "20261214-guardrails-review-v32.1",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-19",
   "approvalStatus": "draft",
-  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified. December 10: City correction report dated December 3 for BC2628393 and City application dated November 25 for BPI2650811 reconciled; live portal verification remains unavailable. December 10 Boiler #2 estimate request recorded as coordination only; no permit status changed. December 11: Fire Department confirms alarm and sprinkler under review; extension request referred, not approved. Stair guardrail file upload confirmed for matching scope; complete resubmittal and issuance pending. December 14: Class V CLV-20260370 intake approved; review assigned; technical review and issuance pending. December 14: guardrail submittal received and current review due date documented from City portal; no issuance confirmed.",
+  "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified. December 10: City correction report dated December 3 for BC2628393 and City application dated November 25 for BPI2650811 reconciled; live portal verification remains unavailable. December 10 Boiler #2 estimate request recorded as coordination only; no permit status changed. December 11: Fire Department confirms alarm and sprinkler under review; extension request referred, not approved. Stair guardrail file upload confirmed for matching scope; complete resubmittal and issuance pending. December 14: Class V CLV-20260370 intake approved; review assigned; technical review and issuance pending. December 14: guardrail submittal received and current review due date documented from City portal; no issuance confirmed. December 19: hallway permit next step updated from SERVPRO’s Dec 15–18 reports (cleaning reported; Coastal follow-up tests requested for Dec 21, not confirmed). No permit status changed. December 19: stair pressurization entry updated from Relats’ December 11 preliminary drawings and HDC’s December 13 drawings; no permit filed.",
   "display": {
     "showCodeCases": false
   },
@@ -65,7 +65,7 @@
       "scope": "Hallway remediation / drywall",
       "number": "BC2628687",
       "status": "Issued November 6, 2026",
-      "next": "SERVPRO hallway remediation temporarily paused pending Coastal’s written protocol. Verify area-specific clearance and applicable City framing inspections before affected reconstruction.",
+      "next": "Coastal’s follow-up air tests were requested for December 21 and are not confirmed. No hallway is cleared. Verify area-specific clearance and applicable City framing inspections before affected reconstruction.",
       "bond": "Yes",
       "duration": "Approximately 17-week remediation plan reported; not a final flooring or sprinkler completion date",
       "completion": "Remediation projection only; final flooring installation date unconfirmed",
@@ -376,13 +376,13 @@
       "group": "notfiled",
       "scope": "Stair pressurization / dampers",
       "number": "Not assigned",
-      "status": "Engineering package expected December 11, 2026; permit not filed/confirmed",
-      "next": "Receive Relats design package Dec 11 (target); review and coordinate applicable permit submission.",
+      "status": "Preliminary mechanical and electrical drawings received December 11, 2026; design in development; permit not filed",
+      "next": "Complete design coordination among Relats, HDC and Jensen Hughes; combine the drawing set; then coordinate the applicable permit submission.",
       "bond": "TBD",
       "duration": "4–6 months, est.",
       "completion": "Q3 2027, est.",
-      "asOf": "2026-12-07",
-      "note": "December 7 MTD coordination update: engineering package expected Friday, December 11; receipt and approvals pending."
+      "asOf": "2026-12-14",
+      "note": "December 11: Relats Engineering sent preliminary mechanical and electrical drawings (15 sheets) as a progress submission, still in development. December 13: HDC sent preliminary architectural door drawings and a cover sheet with the stair pressurization scope. No permit application filed."
     },
     {
       "id": "gymalarm",

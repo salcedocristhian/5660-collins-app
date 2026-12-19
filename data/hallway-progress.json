@@ -1,0 +1,297 @@
+{
+ "schemaVersion": 1,
+ "asOf": "2026-12-19",
+ "status": "draft-preview",
+ "stages": [
+  "inspected",
+  "cleaned",
+  "airTested",
+  "cleared",
+  "rebuilt"
+ ],
+ "sources": {
+  "inspection": "Coastal IEC, Report of Limited Moisture and Mold Assessment, 2026-12-14",
+  "cleaning": "SERVPRO Team Hrbek-Iglesias, Remediation Reports, project 26-0312-MLD, 2026-12-15 and 2026-12-16",
+  "planned": "SERVPRO Scope of Work 26-0698",
+  "followUpTest": "SERVPRO update to Coastal, 2026-12-18"
+ },
+ "totals": {
+  "floors": 20,
+  "airSamples": 60,
+  "airNormal": 51,
+  "airElevated": 9,
+  "floorsElevated": 8,
+  "floorsCleaned": 7,
+  "airTestsAfterCleaning": 0
+ },
+ "floors": [
+  {
+   "floor": "PH",
+   "inspected": "2026-12-10",
+   "airElevated": [
+    "South",
+    "West"
+   ],
+   "airSamples": 3,
+   "cleaned": null,
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 1
+  },
+  {
+   "floor": "21",
+   "inspected": "2026-12-07",
+   "airElevated": [],
+   "airSamples": 3,
+   "cleaned": null,
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 1
+  },
+  {
+   "floor": "20",
+   "inspected": "2026-12-07",
+   "airElevated": [
+    "West"
+   ],
+   "airSamples": 3,
+   "cleaned": "2026-12-15",
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 2
+  },
+  {
+   "floor": "19",
+   "inspected": "2026-12-07",
+   "airElevated": [
+    "North"
+   ],
+   "airSamples": 3,
+   "cleaned": "2026-12-15",
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 2
+  },
+  {
+   "floor": "18",
+   "inspected": "2026-12-07",
+   "airElevated": [],
+   "airSamples": 3,
+   "cleaned": null,
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 1
+  },
+  {
+   "floor": "17",
+   "inspected": "2026-12-07",
+   "airElevated": [
+    "North"
+   ],
+   "airSamples": 3,
+   "cleaned": "2026-12-15",
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 2
+  },
+  {
+   "floor": "16",
+   "inspected": "2026-12-07",
+   "airElevated": [],
+   "airSamples": 3,
+   "cleaned": null,
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 1
+  },
+  {
+   "floor": "15",
+   "inspected": "2026-12-07",
+   "airElevated": [],
+   "airSamples": 3,
+   "cleaned": null,
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 1
+  },
+  {
+   "floor": "14",
+   "inspected": "2026-12-07",
+   "airElevated": [],
+   "airSamples": 3,
+   "cleaned": null,
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 1
+  },
+  {
+   "floor": "12",
+   "inspected": "2026-12-07",
+   "airElevated": [],
+   "airSamples": 3,
+   "cleaned": null,
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 1
+  },
+  {
+   "floor": "11",
+   "inspected": "2026-12-07",
+   "airElevated": [],
+   "airSamples": 3,
+   "cleaned": null,
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 1
+  },
+  {
+   "floor": "10",
+   "inspected": "2026-12-07",
+   "airElevated": [],
+   "airSamples": 3,
+   "cleaned": null,
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 1
+  },
+  {
+   "floor": "9",
+   "inspected": "2026-12-07",
+   "airElevated": [],
+   "airSamples": 3,
+   "cleaned": null,
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 1
+  },
+  {
+   "floor": "8",
+   "inspected": "2026-12-07",
+   "airElevated": [],
+   "airSamples": 3,
+   "cleaned": null,
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 1
+  },
+  {
+   "floor": "7",
+   "inspected": "2026-12-07",
+   "airElevated": [
+    "West"
+   ],
+   "airSamples": 3,
+   "cleaned": "2026-12-15",
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 2
+  },
+  {
+   "floor": "6",
+   "inspected": "2026-12-07",
+   "airElevated": [
+    "South"
+   ],
+   "airSamples": 3,
+   "cleaned": "2026-12-16",
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 2
+  },
+  {
+   "floor": "5",
+   "inspected": "2026-12-07",
+   "airElevated": [
+    "South"
+   ],
+   "airSamples": 3,
+   "cleaned": "2026-12-16",
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 2,
+   "plannedWork": {
+    "start": "2026-12-21",
+    "scope": "SERVPRO 26-0698"
+   }
+  },
+  {
+   "floor": "4",
+   "inspected": "2026-12-07",
+   "airElevated": [],
+   "airSamples": 3,
+   "cleaned": null,
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 1,
+   "plannedWork": {
+    "start": "2026-12-21",
+    "scope": "SERVPRO 26-0698"
+   }
+  },
+  {
+   "floor": "3",
+   "inspected": "2026-12-07",
+   "airElevated": [
+    "West"
+   ],
+   "airSamples": 3,
+   "cleaned": "2026-12-16",
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 2,
+   "containmentComplete": "2026-12-18"
+  },
+  {
+   "floor": "2",
+   "inspected": "2026-12-07",
+   "airElevated": [],
+   "airSamples": 3,
+   "cleaned": null,
+   "airTestAfter": null,
+   "cleared": null,
+   "rebuilt": null,
+   "stage": 1,
+   "containmentComplete": "2026-12-18",
+   "note": {
+    "en": "Historical Floor 2 Side A Air MD sampling on Nov 16 is not current clearance.",
+    "es": "El muestreo histórico de Air MD del lado A del piso 2 del 16 nov. no constituye liberación vigente."
+   }
+  }
+ ],
+ "followUpTest": {
+  "requestedFor": "2026-12-21",
+  "requestedBy": "SERVPRO",
+  "requestedOn": "2026-12-18",
+  "confirmed": false,
+  "floors": [
+   "2",
+   "3",
+   "5",
+   "6",
+   "7",
+   "17",
+   "19",
+   "20"
+  ]
+ },
+ "howToUpdate": "This file is the single place to edit hallway status by floor. After editing, run: python3 scripts/sync_hallway_status.py  (it rewrites the Schedule floor cards and their embedded copy). Run with --check to verify without writing."
+}

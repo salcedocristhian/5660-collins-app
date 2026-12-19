@@ -136,26 +136,44 @@ s2 = apply(copy.deepcopy(s1), {
     "cv-issue": dict(lastUpdated="2026-12-14", description="Permit CLV-20260370 is not issued.", source="Resident notice Dec 14, 2026"),
     "cv-system": dict(lastUpdated="2026-12-14", description="Proposed temporary dewatering: four pumping stations, filtration, and a discharge route toward Indian Creek. Proposed only: the permit is not issued, the system is not authorized for operation, and the discharge is not confirmed.", source="App stormwater module (RJM 25-009 plans); resident notice Dec 14, 2026"),
 })
+# --- Dec 18, 2026: current -------------------------------------------------------------------
+SRC_SP = "SERVPRO Remediation Reports, project 26-0312-MLD, Dec 15 and 16, 2026"
+_ch = {}
+for _f, _d in (("20", "Dec 15"), ("19", "Dec 15"), ("17", "Dec 15"), ("7", "Dec 15"), ("6", "Dec 16"), ("5", "Dec 16"), ("3", "Dec 16")):
+    _ch["hr-f" + _f] = dict(currentStatus="in_progress", lastUpdated="2026-12-1" + _d[-1], verificationStatus="reported by SERVPRO", source=SRC_SP,
+        description="Interim hallway cleaning reported 100% complete by SERVPRO on " + _d + ": antimicrobial cleaning of walls, ceilings and floors, and fogging. Three air scrubbers remain running. This is not a clearance; no air test after cleaning has been received. Wall remediation under Coastal's protocol has not started.",
+        nextAction="Follow-up air test by Coastal: requested by SERVPRO for Dec 21 (Dec 18 update); not confirmed by Coastal.")
+_ch["hr-f5"]["nextAction"] = "Follow-up air test by Coastal. SERVPRO's scope 26-0698 schedules hallway work on this floor from Dec 21: carpet, pad and baseboard removal, then the designated drywall and insulation."
+_ch["hr-f4"] = dict(lastUpdated="2026-12-18", source="SERVPRO Scope of Work 26-0698", verificationStatus="scheduled, not started",
+    nextAction="SERVPRO's scope 26-0698 schedules hallway work on this floor from Dec 21: carpet, pad and baseboard removal, then the designated drywall and insulation. Each hallway is worked in two halves behind a containment barrier.")
+_ch["hr-fPH"] = dict(lastUpdated="2026-12-18", nextAction="Interim cleaning date to be confirmed with SERVPRO. The Penthouse is not in the cleaning reports received through Dec 16.")
+_ch["hr-priority"] = dict(currentStatus="in_progress", lastUpdated="2026-12-16", source=SRC_SP, verificationStatus="reported by SERVPRO",
+    description="Priority interim intervention: SERVPRO reports the hallway cleaning complete on seven floors (20, 19, 17 and 7 on Dec 15; 6, 5 and 3 on Dec 16). Air scrubbers remain running until the next air test. The Penthouse is not in the reports received.",
+    nextAction="Follow-up air test by Coastal on the seven floors. Cleaning date for the Penthouse.")
+_ch["el-stairs"] = dict(lastUpdated="2026-12-14", source="Relats Engineering email Dec 11, 2026; HDC email Dec 13, 2026", verificationStatus="received, preliminary",
+    description="Stair pressurization and corridor smoke control: Relats Engineering sent preliminary mechanical and electrical drawings on Dec 11 (15 sheets), as a progress submission still in development. HDC sent preliminary architectural door drawings on Dec 13. No permit filed.",
+    nextAction="Complete design coordination; combine the drawing set; coordinate permitting.")
+s3 = apply(copy.deepcopy(s2), _ch)
 TITLES = {"hr-proposal-a": "Proposal A · additional remediation", "hr-proposal-b": "Proposal B · reconstruction", "hr-priority": "Priority interim intervention", "hr-windows": "West window sealing", "hr-carpet": "Carpet and pad removal",
  "cf-summary": "Air sampling overview", "cf-ph": "Penthouse sampling", "cf-cat3-21": "Category 3 result · Floor 21 West", "cf-cat3-2": "Category 3 result · Floor 2", "cf-cat3-11": "Category 3 result · Floor 11", "cf-meter": "Meter rooms not accessed",
  "cv-system": "Temporary dewatering system (proposed)", "el-alarm": "Fire alarm permit", "el-sprinkler": "Fire sprinkler permit", "el-doors": "Smoke enclosure doors", "el-dampers": "Fire dampers", "el-stairs": "Stair pressurization",
  "el-extension": "ELSS extension request", "el-firewatch": "Fire Watch", "ev-permit": "Elevator repair permit", "ev-shutdown": "Freight elevator shutdown", "ot-guardrails": "Stairway guardrails", "ot-parking": "Parking lot lighting",
  "ot-lighting": "Hallway lighting", "ot-chiller": "Chiller pump replacement", "ot-boiler": "Boiler #2 replacement", "ot-gym": "Gym / Sauna", "ot-planters": "Planter restoration"}
-for snap in (s0, s1, s2):
+for snap in (s0, s1, s2, s3):
     for x in snap:
         t = TITLES.get(x["id"]) or (("Class V · " + x["trackerLabel"]) if x.get("trackerLabel") else None)
         if t: x["title"] = t
-for prev, cur in ((s0, s1), (s1, s2)):
+for prev, cur in ((s0, s1), (s1, s2), (s2, s3)):
     pb = {x["id"]: x for x in prev}
     for x in cur: x["previousStatus"] = pb[x["id"]]["currentStatus"] if x["id"] in pb else ""
 out = {
-    "schemaVersion": 1, "generatedAt": "2026-12-14",
+    "schemaVersion": 1, "generatedAt": "2026-12-18",
     "notes": "Single source for the Environmental Digital Twin layer in reconstruction.html. Hallway names follow Coastal's report (West, North, South). They are drawn on the existing Relats corridor model as: West = Wing A west arm, North = Wing A north arm, South = Wing B arm, which the app labels East. Confirm the South / Wing B match with the project team.",
     "statuses": {"completed": {"label": "Completed", "color": "#2e9e6b"}, "in_progress": {"label": "In progress", "color": "#2f7fd6"}, "pending_review": {"label": "Pending approval / review", "color": "#e0a021"}, "critical": {"label": "Critical attention / blocked", "color": "#d64545"}, "upcoming": {"label": "Upcoming / not started", "color": "#c5cbd1"}, "finding": {"label": "Environmental finding", "color": "#8b5cf6"}},
     "building": {"floors": FLOORS, "armMap": {"W": "left", "N": "spine", "S": "right", "E": "right"}, "armNames": {"left": "West hallway · Wing A", "spine": "North hallway · Wing A", "right": "South hallway · Wing B"}},
     "stageOrder": ["containment", "carpet", "drywall", "cleaning", "testing", "reconstruction"],
     "stageLabels": {"containment": "Containment", "carpet": "Carpet removal", "drywall": "Drywall removal", "cleaning": "Environmental cleaning", "testing": "Independent testing", "reconstruction": "Reconstruction"},
-    "snapshots": [{"id": "2026-12-09", "label": "Dec 9", "title": "Coastal report received", "activities": s0}, {"id": "2026-12-11", "label": "Dec 11", "title": "Previous verified update", "activities": s1}, {"id": "2026-12-14", "label": "Dec 14", "title": "Current", "activities": s2}],
+    "snapshots": [{"id": "2026-12-09", "label": "Dec 9", "title": "Coastal report received", "activities": s0}, {"id": "2026-12-11", "label": "Dec 11", "title": "Dec 11 update", "activities": s1}, {"id": "2026-12-14", "label": "Dec 14", "title": "Previous verified update", "activities": s2}, {"id": "2026-12-18", "label": "Dec 18", "title": "Current", "activities": s3}],
 }
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "project-state.json")
 from pathlib import Path

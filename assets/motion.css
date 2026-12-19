@@ -1,0 +1,24 @@
+/* 5660 Collins · shared motion layer (Dec 18, 2026). Subtle, optional, safe to remove. */
+:root{--mo-fast:160ms;--mo-base:260ms;--mo-slow:520ms;--mo-ease:cubic-bezier(.2,.7,.2,1)}
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:mo-out var(--mo-fast) ease both}
+::view-transition-new(root){animation:mo-in 320ms var(--mo-ease) both}
+@keyframes mo-out{to{opacity:0;transform:translateX(-14px)}}
+@keyframes mo-in{from{opacity:0;transform:translateX(22px)}}
+@keyframes mo-fade{from{opacity:0}}
+@supports not (view-transition-name:none){html.u-std body{animation:mo-fade var(--mo-base) ease both}}
+html.mo-on .mo-reveal{opacity:0;transform:translateY(10px)}
+html.mo-on .mo-reveal.mo-in{opacity:1;transform:none;transition:opacity var(--mo-slow) var(--mo-ease),transform var(--mo-slow) var(--mo-ease)}
+@media (prefers-reduced-motion:reduce){
+  @view-transition{navigation:none}
+  html.u-std body{animation:none}
+  html.mo-on .mo-reveal{opacity:1;transform:none}
+}
+@media print{html.mo-on .mo-reveal{opacity:1!important;transform:none!important}}
+/* ---- 3D viewers: larger touch targets (Dec 18, 2026) ---- */
+.pch button{min-width:44px;min-height:44px}
+#pAir2,#pSpeed2,#quickFloor,#floorSelect,#laneSelect{min-height:44px}
+.mode-buttons .mode-btn,.top-actions .btn,.playgroup .btn,.control-main .btn,.sim-settings .btn,.panel-head .btn{min-height:44px}
+.int-tour button{min-height:36px;padding-top:6px;padding-bottom:6px}
+.setting select{min-height:40px}
+.reflink{min-height:44px;display:inline-flex;align-items:center}

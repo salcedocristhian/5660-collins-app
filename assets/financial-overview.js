@@ -141,11 +141,43 @@
     const groupList = construction.querySelector('.p-group-list');
     if (remediation && groupList) {
       const fundedSection = element('section', 'hoa-funded-section',
-        '<h3>Contingency Reserve · $1,039,295.00</h3>'
-        + '<p>Remediation is a scope funded from this reserve. Its $658,566.25 planned scope '
-        + 'is not the overall contingency budget and must not be added to it. '
-        + 'Actual posted and paid expenses remain in Financial Overview.</p>');
+        '<h3>Contingency Reserve · $1,132,039.00</h3>'
+        + '<p>Mold Remediation is funded from this reserve. Its planned scope is part of the reserve, not an addition to it. '
+        + 'Actual posted and paid expenses remain in Financial Overview.</p>'
+        + '<div class="u-reserve" role="img" aria-label="Contingency reserve: 58 percent assigned to Mold Remediation, 42 percent not assigned"><i style="width:58.2%"></i></div>'
+        + '<div class="u-reserve-key"><div><small>Approved budget</small><b>$1,132,039.00</b></div><div><small>Assigned · Mold Remediation scope</small><b>$658,566.25</b></div><div><small>Not assigned</small><b>$473,472.75</b></div></div>');
       groupList.parentNode.insertBefore(fundedSection, groupList.nextSibling);
+      /* Approved assessment projects with no tracker entries yet, one line each (Finance Committee, Oct 30 and Nov 21) */
+      const extra = [
+        ['06', 'EXPANSION JOINTS EXTERIOR WALLS', 102500, 'Replacement of the main expansion joints in the building.'],
+        ['07', 'CONCRETE RESTORATION GARAGE (2ND LEVEL N & S)', 150630, 'Concrete repair at various locations.'],
+        ['08', 'WATERPROOFING MEMBRANE PLANTERS', 25625, 'Waterproof the planters in the deck. HOA Books account 2382.05 “Waterproof Planters” records $58,300.00 through November 17, 2026; matching that account to this project is pending review.'],
+        ['09', 'CONCRETE COATING ACRYLIC RESURFACE (2ND LEVEL)', 74543, 'Repair pavers (South lot), repaint lower garage, epoxy injection at slab joints.'],
+        ['10', 'DRIVEWAY', 145000, 'Pavers and handicap lift.']];
+      const money = n => '$' + n.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+      extra.forEach(([idx, name, budget, scope]) => {
+        if (groupList.querySelector('[data-group="extra-' + idx + '"]')) return;
+        const g = element('details', 'p-group is-planned pt-group',
+          '<summary class="p-group-summary"><span class="p-index">' + idx + '</span><div class="p-group-name"><strong>' + name + '</strong><small>Approved budget ' + money(budget).replace('.00', '') + '</small></div>'
+          + '<div class="p-group-values"><strong>Budget ' + money(budget) + '</strong><small>Planned · no tracker entries</small></div><span class="p-chevron">⌄</span></summary>'
+          + '<div class="p-group-body"><p>' + scope + '</p></div>');
+        g.dataset.group = 'extra-' + idx;
+        groupList.appendChild(g);
+      });
+      const moldIdx = remediation.querySelector('.p-index');
+      if (moldIdx) moldIdx.textContent = '11';
+      /* Over-budget scope estimates: say it plainly instead of leaving the difference unexplained */
+      [['sirs', 230600, 256225], ['dewater', 372000, 549043]].forEach(([grp, budget, est]) => {
+        const body = construction.querySelector('.p-group[data-group="' + grp + '"] .p-group-body');
+        if (!body || body.querySelector('.u-over')) return;
+        body.insertBefore(element('p', 'u-over', 'The construction tracker’s scope estimate (' + money(est) + ') is ' + money(est - budget) + ' above the approved budget (' + money(budget) + '). The approved budget does not change. How the difference would be funded, for example from the Contingency Reserve, is pending a Board decision.'), body.firstChild);
+      });
+      const ext = construction.querySelector('.p-group[data-group="exterior"] .p-group-body');
+      if (ext && !ext.querySelector('.u-over')) ext.insertBefore(element('p', 'u-over', 'Approved budget: $1,057,563.00, for work planned in 2028. No work has been done and no expense is recorded. The construction tracker lists the scopes below, which total $807,857.00; its earlier figure of $1,294,583.00 does not match the approved budget and is not used.'), ext.firstChild);
+      /* Contingency: what has been recorded against it in the HOA books, and what remains */
+      fundedSection.querySelector('.u-reserve-key').insertAdjacentHTML('afterend',
+        '<div class="u-reserve-key u-reserve-paid"><div><small>Recorded from contingency · HOA Books account 2382.13, through Nov 17, 2026</small><b>$257,619.28</b></div><div><small>Reserve remaining after recorded expenses</small><b>$874,419.72</b></div></div>'
+        + '<p class="u-reserve-note">Remaining balances will be updated as HOA Books records new expenses. Approved change orders that have not yet been billed and paid are not included.</p>');
       fundedSection.appendChild(remediation);
       const remediationLabel = remediation.querySelector('.p-group-name small');
       if (remediationLabel) remediationLabel.textContent = 'Remediation scope estimate · within contingency reserve';

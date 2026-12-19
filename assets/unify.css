@@ -1,0 +1,137 @@
+/* 5660 Collins · consistency layer (Dec 18, 2026). Loaded last on every page. Safe to remove. */
+/* ---- home app: touch targets and readability ---- */
+.bottom-tabs .nav-item{min-height:48px}
+.bottom-tabs .nav-item svg{transition:transform .2s cubic-bezier(.2,.7,.2,1)}
+.bottom-tabs .nav-item.active svg{transform:translateY(-1px) scale(1.06)}
+.segmented button,.screen [role=tablist] button{min-height:44px!important}
+#permitSearch,#msWindow,#hoa-ledger-search,#searchBox{min-height:44px}
+.permit-row{display:grid!important;grid-template-columns:12px minmax(0,1fr) 20px;grid-template-areas:"dot title chev" ". due due";column-gap:12px;row-gap:6px;align-items:center;text-align:left}
+.permit-row .permit-dot{grid-area:dot}
+.permit-row .permit-title{grid-area:title;min-width:0}
+.permit-row .chevron{grid-area:chev;justify-self:end}
+.permit-row .permit-due{grid-area:due;text-align:left!important;max-width:none!important;width:auto!important;font-size:13px;line-height:1.45}
+#featureBody.u-clamp{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+.u-more{margin-top:10px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid currentColor;background:transparent;color:inherit;font:600 13px/1 inherit;opacity:.9;cursor:pointer}
+/* ---- budget, notices ---- */
+a.back{min-height:44px;display:inline-flex;align-items:center}
+[data-hoa-filter]{min-height:44px}
+.btn{min-height:44px}
+/* ---- standalone pages share the home look ---- */
+html.u-std body{background:#f2f3f1;color:#17251f;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+html.u-std h1{font-weight:750;letter-spacing:-.01em}
+html.u-std main section,html.u-std .card{border-radius:20px}
+html.u-std main a,html.u-std summary{min-height:44px;display:inline-flex;align-items:center}
+.u-brand{display:flex;align-items:center;justify-content:space-between;max-width:720px;margin:0 auto;padding:calc(12px + env(safe-area-inset-top)) 18px 0}
+.u-brand img{display:block;width:clamp(120px,34vw,170px);height:auto}
+.u-nav{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;justify-content:space-around;gap:2px;padding:9px 9px calc(8px + env(safe-area-inset-bottom));background:rgba(251,252,250,.97);border-top:1px solid rgba(23,37,31,.1);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.u-nav a{flex:1;min-height:48px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border-radius:12px;text-decoration:none;color:#64766c;font:600 10.5px/1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;transition:color .2s,transform .15s}
+.u-nav a:active{transform:scale(.96)}
+.u-nav a[aria-current=page]{color:#1f5a52}
+.u-nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-color-scheme:dark){html.u-std.u-dark body{background:#101716;color:#edf4f0}html.u-dark .u-nav{background:rgba(27,36,33,.97);border-top-color:#2c3834}html.u-dark .u-nav a{color:#b5c7bc}html.u-dark .u-nav a[aria-current=page]{color:#7fd1c8}html.u-dark .u-brand img{filter:invert(1)}}
+@media print{.u-nav,.u-brand,.u-more{display:none!important}#featureBody.u-clamp{display:block;-webkit-line-clamp:unset}}
+@media (prefers-reduced-motion:reduce){.bottom-tabs .nav-item svg,.u-nav a{transition:none}}
+/* ---- 3D frame: soft placeholder while the model loads ---- */
+#realModelFrame{background:linear-gradient(100deg,#e6ebe8 30%,#f3f6f4 50%,#e6ebe8 70%);background-size:220% 100%;animation:u-shimmer 1.6s linear infinite}
+@keyframes u-shimmer{to{background-position:-220% 0}}
+@media (prefers-reduced-motion:reduce){#realModelFrame{animation:none}}
+/* ---- home: permits summary and rows come alive when the tab opens ---- */
+.screen:not([hidden]) .status-track>span{transform-origin:left;animation:u-grow .7s cubic-bezier(.2,.7,.2,1) both}
+.screen:not([hidden]) .status-track>span:nth-child(2){animation-delay:.08s}
+.screen:not([hidden]) .status-track>span:nth-child(3){animation-delay:.16s}
+.screen:not([hidden]) .status-track>span:nth-child(4){animation-delay:.24s}
+@keyframes u-grow{from{transform:scaleX(0)}}
+.screen:not([hidden]) .permit-row{animation:u-rise .4s cubic-bezier(.2,.7,.2,1) both}
+.screen:not([hidden]) .permit-row:nth-child(2){animation-delay:.04s}.screen:not([hidden]) .permit-row:nth-child(3){animation-delay:.08s}.screen:not([hidden]) .permit-row:nth-child(4){animation-delay:.12s}.screen:not([hidden]) .permit-row:nth-child(n+5){animation-delay:.16s}
+@keyframes u-rise{from{opacity:0;transform:translateY(8px)}}
+.u-lang{min-height:44px;min-width:44px;padding:0 14px;border-radius:22px;border:1px solid rgba(23,37,31,.16);background:#fff;color:#17251f;font:600 13px/1 inherit;cursor:pointer}
+@media (prefers-reduced-motion:reduce){.screen:not([hidden]) .status-track>span,.screen:not([hidden]) .permit-row{animation:none}}
+.mobile-nav{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+/* ---- budget: contingency reserve balance ---- */
+.u-reserve{height:14px;border-radius:7px;background:#e3e9e5;overflow:hidden;margin:14px 0 10px}
+.u-reserve i{display:block;height:100%;background:#b8742a;border-radius:7px 0 0 7px;transform-origin:left;animation:u-grow .9s cubic-bezier(.2,.7,.2,1) both}
+.u-reserve-key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.u-reserve-key small{display:block;font-size:11px;line-height:1.3;opacity:.75}
+.u-reserve-key b{display:block;font-size:14px;margin-top:2px;font-variant-numeric:tabular-nums}
+@media (max-width:420px){.u-reserve-key{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.u-reserve i{animation:none}}
+.u-langrow{display:flex;justify-content:flex-end;max-width:720px;margin:0 auto;padding:calc(10px + env(safe-area-inset-top)) 16px 0}
+@media print{.u-langrow{display:none!important}}
+/* ---- report card ---- */
+.u-report{margin-top:16px;padding:16px;border:1px solid rgba(23,37,31,.14);border-radius:16px;background:rgba(255,255,255,.6)}
+.u-report p{margin:6px 0 12px;font-size:14px;line-height:1.45;opacity:.85}
+.u-report-btn{display:inline-flex!important;align-items:center;min-height:44px;padding:0 18px;border-radius:22px;background:#174842;color:#fff!important;text-decoration:none!important;font-weight:600;font-size:14px}
+/* ---- schedule: this week in the hallways ---- */
+.u-week{background:#fff;border-radius:20px;padding:20px;margin:0 0 22px;color:#14241f}
+.u-week h2{font-size:25px;line-height:1.2;margin:10px 0 14px}
+.u-week-k{font-size:12px;letter-spacing:.08em;color:#66756f;font-weight:700}
+.u-week-days{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.u-day{padding:10px 4px;border-radius:14px;border:1px solid #d7ddda;background:#f5f6f4;text-align:center;animation:u-rise .4s cubic-bezier(.2,.7,.2,1) both}
+.u-day:nth-child(2){animation-delay:.05s}.u-day:nth-child(3){animation-delay:.1s}.u-day:nth-child(4){animation-delay:.15s}.u-day:nth-child(5){animation-delay:.2s}
+.u-day.on{background:#174842;border-color:#174842;color:#fff}
+.u-day small{display:block;font-size:11px;font-weight:700;opacity:.8}.u-day b{display:block;font-size:22px;line-height:1.15}
+.u-week-bar{display:grid;grid-template-columns:4fr 1fr;gap:6px;margin-top:6px;font-size:12.5px;line-height:1.3}
+.u-week-bar span{background:#dcebe8;color:#174842;font-weight:650;border-radius:10px;padding:8px 10px;transform-origin:left;animation:u-grow .7s .25s cubic-bezier(.2,.7,.2,1) both}
+.u-week-bar em{font-style:normal;color:#66756f;border:1px dashed #c9d1cd;border-radius:10px;padding:8px 2px;text-align:center;font-size:10.5px}
+.u-week-n{font-size:13px;color:#66756f;margin-top:10px;line-height:1.45}
+.u-week-c{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.u-week-c b{display:block;font-size:24px;line-height:1.1}.u-week-c span{display:block;font-size:12px;color:#66756f;margin-top:2px}
+.u-week-f{background:#f3f5f3;border-radius:14px;padding:14px;margin-top:16px}
+.u-steps{display:flex;margin-top:12px;position:relative}
+.u-steps:before{content:"";position:absolute;left:10%;right:10%;top:10px;height:2px;background:#d7ddda}
+.u-steps>div{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11px;color:#66756f;text-align:center;position:relative}
+.u-steps i{width:22px;height:22px;border-radius:50%;border:2px solid #d7ddda;background:#fff;display:block}
+.u-steps .on{color:#14241f;font-weight:700}.u-steps .on i{background:#174842;border-color:#174842}
+.u-steps .cur{color:#14241f}.u-steps em{display:block;font-style:normal;font-size:10px;color:#8a5a00;font-weight:700}.u-steps .cur i{border-color:#174842}
+.u-week-l{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.u-week-l a{min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border-radius:22px;border:1px solid #174842;color:#174842;font-weight:600;font-size:14px;text-decoration:none}
+@media (prefers-reduced-motion:reduce){.u-day{animation:none}}
+@media (prefers-reduced-motion:reduce){.u-week-bar span{animation:none}}
+/* ---- progress: the model has its own full-screen button; the page-level one floated over the content ---- */
+#tab-progress.has-reconstruction #modelExpand{display:none!important}
+/* ---- schedule: fold long notes, open on request ---- */
+.u-fold{display:-webkit-box!important;-webkit-box-orient:vertical;overflow:hidden}
+.u-phases:not(.open)>#residentRemediationLabel,.u-phases:not(.open)>#residentRemediationText,.u-phases:not(.open)>#residentDrywallLabel,.u-phases:not(.open)>#residentDrywallText,.u-phases:not(.open)>#residentFinishLabel,.u-phases:not(.open)>#residentFinishText{display:none!important}
+.u-phases>.u-more{margin-top:14px}
+#tab-schedule .u-more{display:inline-flex;align-items:center}
+#msContent .ms-item{cursor:pointer}
+#msContent .ms-item:not(.open) .ms-detail{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#msContent .ms-item .ms-track:empty{height:4px;min-height:0;margin:6px 0}
+#msContent .ms-itemhead strong:after{content:"";display:inline-block;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin:0 0 3px 8px;opacity:.45;transition:transform .2s}
+#msContent .ms-item.open .ms-itemhead strong:after{transform:rotate(-135deg);margin-bottom:-1px}
+.u-hint{font-size:12.5px;opacity:.65;margin:8px 0 2px}
+@media print{.u-fold{display:block!important;-webkit-line-clamp:unset!important}.u-phases>*{display:block!important}#msContent .ms-item .ms-detail{display:block!important}.u-hint{display:none}}
+
+/* first-visit floor question and per-tab updated date */
+.u-ask{background:#174842;color:#fff;border-radius:20px;padding:16px 18px;margin:0 20px 18px;display:grid;grid-template-columns:1fr auto;gap:10px 12px;align-items:center}
+.u-ask label{grid-column:1/-1;font-size:18px;font-weight:650}
+.u-ask select{min-height:44px;border-radius:12px;border:0;padding:0 12px;font:inherit;font-size:16px;background:#fff;color:#14241f;width:100%}
+.u-ask-x{min-height:44px;background:transparent;border:1px solid rgba(255,255,255,.45);color:#fff;border-radius:12px;padding:0 14px;font:inherit;font-size:14px}
+.u-ask small{grid-column:1/-1;font-size:13px;opacity:.85}
+.u-asof{font-size:13px;color:#596960;margin:-6px 4px 14px}
+
+/* four-item bar: Updates, Progress, Schedule, More */
+.bottom-tabs.u-four,.collins-bottom-nav.u-four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.bottom-tabs .u-hid,.collins-bottom-nav .u-hid{display:none!important}
+.collins-bottom-nav .u-morebtn svg{fill:currentColor;stroke:none}
+.bottom-tabs.u-four .nav-item span{font-size:11px}
+.u-nav .u-morebtn svg,.bottom-tabs .u-morebtn svg{fill:currentColor;stroke:none}
+.u-moresheet{position:fixed;right:10px;bottom:calc(74px + env(safe-area-inset-bottom));z-index:950;min-width:210px;background:#fff;border-radius:18px;padding:8px;box-shadow:0 12px 36px rgba(20,36,31,.22),0 0 0 1px rgba(20,36,31,.06);animation:u-rise .18s cubic-bezier(.2,.7,.2,1) both}
+.u-moresheet[hidden]{display:none}
+.u-moresheet button{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:0 14px;border:0;background:transparent;border-radius:12px;font:600 16px/1 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;color:#14241f;text-align:left;cursor:pointer}
+.u-moresheet button:active{background:#eef2ef}
+.u-moresheet button[aria-current=page]{color:#1f5a52;background:#eef5f2}
+.u-moresheet svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+@keyframes u-rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.u-moresheet{animation:none}}
+@media (prefers-color-scheme:dark){html.u-dark .u-moresheet{background:#1b2421;box-shadow:0 12px 36px rgba(0,0,0,.5),0 0 0 1px #2c3834}html.u-dark .u-moresheet button{color:#edf4f0}html.u-dark .u-moresheet button[aria-current=page]{color:#7fd1c8;background:#22302c}}
+@media print{.u-moresheet{display:none!important}}
+/* video on Your hallway, shown only when the file exists */
+.u-film{margin:18px 0 0;border-radius:18px;overflow:hidden;background:#14241f}
+.u-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#14241f}
+.u-film figcaption{padding:10px 14px;font-size:13px;color:#dfe9e4}
+
+/* Budget: plain notes for over-budget estimates and the contingency balance */
+.u-over{background:#fbf3e6;border-left:3px solid #b8742a;border-radius:8px;padding:10px 12px;margin:0 0 12px;font-size:14px;line-height:1.45;color:#4a3a1f}
+.u-reserve-paid{border-top:1px solid #e3e9e5;padding-top:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.u-reserve-note{font-size:13px;line-height:1.4;opacity:.8;margin:0 0 14px}
