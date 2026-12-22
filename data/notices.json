@@ -1,15 +1,53 @@
 {
   "schemaVersion": 1,
   "version": "20261214-guardrails-review-v32.1",
-  "publishedAt": "2026-12-19",
+  "publishedAt": "2026-12-22",
   "approvalStatus": "draft",
-  "approvalNote": "December 9 resident update: freight elevator shutdown confirmed for Friday, December 18, 2026 at 6:00 p.m. under City permit EVC1026-3372; return to service requires completion and final City of Miami Beach inspection. Fire Watch coverage confirmed active per Fire Marshal requirement: Monday–Friday 5:00 p.m.–8:00 a.m. and 24-hour coverage on weekends. No push notification sent. December 10 PM-authorized publication of Boiler #2 coordination and documented permit reconciliation; no resident push sent. Dec 10: MTD project-status information only; Board approval of the resident notice and new work remains pending. No push sent. December 11: PM-authorized informational permit updates; no Board-approved resident notice or push notification implied. December 14 Class V: informational update based on County portal and payment confirmation; not issuance or discharge authorization. December 14 guardrail review reconciliation from City portal; no push notification sent. December 19: MTD project-status update based on SERVPRO reports (Dec 15–16 and Dec 18) and Coastal’s final report (Dec 14); not a Board-approved resident notice. No push notification sent. December 19: stair pressurization status from Relats’ December 11 email and HDC’s December 13 email; informational, not a Board-approved resident notice. No push sent. December 19: Floors 4–5 start notice from SERVPRO’s December 18 update and scope 26-0698; informational, not a Board-approved resident notice; Building Management’s own notice to those floors is still required. No push sent.",
+  "approvalNote": "December 9 resident update: freight elevator shutdown confirmed for Friday, December 18, 2026 at 6:00 p.m. under City permit EVC1026-3372; return to service requires completion and final City of Miami Beach inspection. Fire Watch coverage confirmed active per Fire Marshal requirement: Monday–Friday 5:00 p.m.–8:00 a.m. and 24-hour coverage on weekends. No push notification sent. December 10 PM-authorized publication of Boiler #2 coordination and documented permit reconciliation; no resident push sent. Dec 10: MTD project-status information only; Board approval of the resident notice and new work remains pending. No push sent. December 11: PM-authorized informational permit updates; no Board-approved resident notice or push notification implied. December 14 Class V: informational update based on County portal and payment confirmation; not issuance or discharge authorization. December 14 guardrail review reconciliation from City portal; no push notification sent. December 19: MTD project-status update based on SERVPRO reports (Dec 15–16 and Dec 18) and Coastal’s final report (Dec 14); not a Board-approved resident notice. No push notification sent. December 19: stair pressurization status from Relats’ December 11 email and HDC’s December 13 email; informational, not a Board-approved resident notice. No push sent. December 19: Floors 4–5 start notice from SERVPRO’s December 18 update and scope 26-0698; informational, not a Board-approved resident notice; Building Management’s own notice to those floors is still required. No push sent. December 22: PM-authorized informational updates for December 21 field progress and VTS reported closeout; no push notification or independent municipal closeout verification.",
   "property": {
     "name": "5660 Collins Avenue",
     "location": "Miami Beach, Florida",
     "managementEmail": "Manager@5660condo.com"
   },
   "notices": [
+    {
+      "id": "corridor-progress-2026-12-21",
+      "date": "2026-12-21",
+      "category": "construction",
+      "priority": "important",
+      "projectId": "corridor",
+      "title": {
+        "en": "Hallways · carpet removal and stabilization verification",
+        "es": "Pasillos · retiro de alfombra y verificación de estabilización"
+      },
+      "message": {
+        "en": "On December 21, SERVPRO completed carpet removal on Floor 4; work continues on Floor 5 on December 22. Coastal Environmental conducted follow-up air quality testing on Floors 3, 5, 6, 7, 17, 19 and 20 to evaluate temporary stabilization. SERVPRO also reported completion of remediation inside designated containment areas on Floors 2 and 3, ready for independent verification. Written results are expected by the end of December 22; clearance remains pending. Required inspections and written clearance must precede applicable containment removal and reconstruction. Management will communicate access instructions.",
+        "es": "El 21 de diciembre SERVPRO completó el retiro de alfombra del piso 4; los trabajos continúan en el piso 5 el 22 de diciembre. Coastal Environmental realizó pruebas de seguimiento de calidad del aire en los pisos 3, 5, 6, 7, 17, 19 y 20 para evaluar la estabilización temporal. SERVPRO también reportó la finalización de la remediación dentro de las áreas de contención designadas de los pisos 2 y 3, listas para verificación independiente. Se esperan resultados escritos al final del 22 de diciembre; la liberación sigue pendiente. Las inspecciones requeridas y la liberación escrita deben preceder el retiro de contención y la reconstrucción que correspondan. Administración comunicará las instrucciones de acceso."
+      },
+      "residentAction": {
+        "en": "Follow Building Management access and safety instructions.",
+        "es": "Siga las instrucciones de acceso y seguridad de Administración."
+      }
+    },
+    {
+      "id": "elevator-closeout-2026-12-21",
+      "date": "2026-12-21",
+      "category": "access",
+      "priority": "important",
+      "projectId": "elevator",
+      "title": {
+        "en": "Service elevator · VTS permit closeout reported",
+        "es": "Elevador de servicio · cierre de permiso reportado por VTS"
+      },
+      "message": {
+        "en": "VTS reported completion of the service elevator permit closeout following the City Public Works inspection on December 21, 2026 (EVC1026-3372). Municipal closeout documentation and current service availability have not been independently verified. Management will confirm availability.",
+        "es": "VTS reportó el cierre del permiso del elevador de servicio tras la inspección de Public Works de la ciudad el 21 de diciembre de 2026 (EVC1026-3372). La documentación municipal de cierre y la disponibilidad actual del elevador no se han verificado independientemente. Administración confirmará su disponibilidad."
+      },
+      "residentAction": {
+        "en": "Confirm service availability with Building Management.",
+        "es": "Confirme la disponibilidad con Administración."
+      }
+    },
     {
       "id": "corridor-floors-4-5-start-2026-12-21",
       "date": "2026-12-19",
@@ -738,8 +776,8 @@
         "es": "Remediación y restauración de pasillos"
       },
       "summary": {
-        "en": "Coastal’s hallway assessment (final report December 14) found 9 air samples above its reference level on 8 floors. Those hallways were cleaned first: SERVPRO reported cleaning seven of them on December 15 and 16 (Floors 20, 19, 17 and 7, then 6, 5 and 3). No cleaning report has been received for the Penthouse. SERVPRO has requested Coastal’s follow-up air tests for December 21 on Floors 2, 3, 5, 6, 7, 17, 19 and 20; Coastal has not confirmed the date. SERVPRO’s removal and cleaning work on Floors 4 and 5 is scheduled to start December 21. No hallway is cleared yet. Written results from Coastal and the required inspections come before containment is removed and walls are closed. Drywall, painting and flooring dates are not confirmed. Fire Watch remains active under its existing schedule. Earlier schedules are historical. Permit BC2628687 was issued November 6; applicable inspection outcomes and final flooring remain pending.",
-        "es": "La evaluación de pasillos de Coastal (reporte final del 14 de diciembre) encontró 9 muestras de aire por encima de su nivel de referencia en 8 pisos. Esos pasillos se limpiaron primero: SERVPRO reportó la limpieza de siete de ellos el 15 y 16 de diciembre (pisos 20, 19, 17 y 7, luego 6, 5 y 3). No se ha recibido reporte de limpieza del Penthouse. SERVPRO solicitó a Coastal las pruebas de aire de seguimiento para el 21 de diciembre en los pisos 2, 3, 5, 6, 7, 17, 19 y 20; Coastal no ha confirmado la fecha. El trabajo de retiro y limpieza de SERVPRO en los pisos 4 y 5 está programado para iniciar el 21 de diciembre. Ningún pasillo está liberado todavía. Los resultados escritos de Coastal y las inspecciones requeridas van antes de retirar la contención y cerrar paredes. Las fechas de drywall, pintura y piso no están confirmadas. Fire Watch continúa activo según su horario vigente. Los cronogramas anteriores son históricos. El permiso BC2628687 se emitió el 6 de noviembre; inspecciones aplicables y piso definitivo siguen pendientes."
+        "en": "On December 21, SERVPRO completed carpet removal on Floor 4; work continues on Floor 5 on December 22. Coastal Environmental conducted follow-up air quality testing on Floors 3, 5, 6, 7, 17, 19 and 20 to evaluate temporary stabilization. SERVPRO also reported completion of remediation inside designated containment areas on Floors 2 and 3, ready for independent verification. Written results are expected by the end of December 22; clearance remains pending. Required inspections and written clearance must precede applicable containment removal and reconstruction. Management will communicate access instructions.",
+        "es": "El 21 de diciembre SERVPRO completó el retiro de alfombra del piso 4; los trabajos continúan en el piso 5 el 22 de diciembre. Coastal Environmental realizó pruebas de seguimiento de calidad del aire en los pisos 3, 5, 6, 7, 17, 19 y 20 para evaluar la estabilización temporal. SERVPRO también reportó la finalización de la remediación dentro de las áreas de contención designadas de los pisos 2 y 3, listas para verificación independiente. Se esperan resultados escritos al final del 22 de diciembre; la liberación sigue pendiente. Las inspecciones requeridas y la liberación escrita deben preceder el retiro de contención y la reconstrucción que correspondan. Administración comunicará las instrucciones de acceso."
       }
     },
     {
@@ -836,8 +874,8 @@
         "es": "Elevador de servicio y carga"
       },
       "summary": {
-        "en": "The freight elevator is scheduled to be taken out of service Friday, December 18, 2026, at 6:00 p.m. for further refurbishment by Vertical Transportation Services (VTS). It will remain unavailable until the work is complete and it passes the final City of Miami Beach inspection. Permit EVC1026-3372 was issued November 24, 2026, expires May 23, 2027, and lists a job value of $93,294.45. Permit scope includes a new pit inspection station, pit flood device, pit stop switch, governor rope, final limit switch and pit GFCI, plus refurbishment of the governor tail sheave, pit buffer and counterweight buffer.",
-        "es": "El elevador de carga está programado para salir de servicio el viernes 18 de diciembre de 2026 a las 6:00 p. m. para trabajos adicionales de rehabilitación a cargo de Vertical Transportation Services (VTS). Permanecerá fuera de servicio hasta completar los trabajos y aprobar la inspección final de la Ciudad de Miami Beach. El permiso EVC1026-3372 fue emitido el 24 de noviembre de 2026, vence el 23 de mayo de 2027 y registra un valor de trabajo de $93,294.45. El alcance incluye una nueva estación de inspección de foso, dispositivo de inundación, interruptor de parada del foso, cable del gobernador, interruptor de límite final y GFCI en el foso, además de rehabilitación de la polea tensora del gobernador, amortiguador del foso y amortiguador del contrapeso."
+        "en": "VTS reported completion of the service elevator permit closeout following the City Public Works inspection on December 21, 2026 (EVC1026-3372). Municipal closeout documentation and current service availability have not been independently verified. Management will confirm availability.",
+        "es": "VTS reportó el cierre del permiso del elevador de servicio tras la inspección de Public Works de la ciudad el 21 de diciembre de 2026 (EVC1026-3372). La documentación municipal de cierre y la disponibilidad actual del elevador no se han verificado independientemente. Administración confirmará su disponibilidad."
       }
     },
     {
@@ -963,8 +1001,8 @@
         "es": "¿Por qué cambia la secuencia de trabajo en los pasillos?"
       },
       "answer": {
-        "en": "Coastal’s hallway assessment (final report December 14) found 9 air samples above its reference level on 8 floors. Those hallways were cleaned first: SERVPRO reported cleaning seven of them on December 15 and 16 (Floors 20, 19, 17 and 7, then 6, 5 and 3). No cleaning report has been received for the Penthouse. SERVPRO has requested Coastal’s follow-up air tests for December 21 on Floors 2, 3, 5, 6, 7, 17, 19 and 20; Coastal has not confirmed the date. SERVPRO’s removal and cleaning work on Floors 4 and 5 is scheduled to start December 21. No hallway is cleared yet. Written results from Coastal and the required inspections come before containment is removed and walls are closed. Drywall, painting and flooring dates are not confirmed. Fire Watch remains active under its existing schedule. Earlier schedules are historical.",
-        "es": "La evaluación de pasillos de Coastal (reporte final del 14 de diciembre) encontró 9 muestras de aire por encima de su nivel de referencia en 8 pisos. Esos pasillos se limpiaron primero: SERVPRO reportó la limpieza de siete de ellos el 15 y 16 de diciembre (pisos 20, 19, 17 y 7, luego 6, 5 y 3). No se ha recibido reporte de limpieza del Penthouse. SERVPRO solicitó a Coastal las pruebas de aire de seguimiento para el 21 de diciembre en los pisos 2, 3, 5, 6, 7, 17, 19 y 20; Coastal no ha confirmado la fecha. El trabajo de retiro y limpieza de SERVPRO en los pisos 4 y 5 está programado para iniciar el 21 de diciembre. Ningún pasillo está liberado todavía. Los resultados escritos de Coastal y las inspecciones requeridas van antes de retirar la contención y cerrar paredes. Las fechas de drywall, pintura y piso no están confirmadas. Fire Watch continúa activo según su horario vigente. Los cronogramas anteriores son históricos."
+        "en": "On December 21, SERVPRO completed carpet removal on Floor 4; work continues on Floor 5 on December 22. Coastal Environmental conducted follow-up air quality testing on Floors 3, 5, 6, 7, 17, 19 and 20 to evaluate temporary stabilization. SERVPRO also reported completion of remediation inside designated containment areas on Floors 2 and 3, ready for independent verification. Written results are expected by the end of December 22; clearance remains pending. Required inspections and written clearance must precede applicable containment removal and reconstruction. Management will communicate access instructions.",
+        "es": "El 21 de diciembre SERVPRO completó el retiro de alfombra del piso 4; los trabajos continúan en el piso 5 el 22 de diciembre. Coastal Environmental realizó pruebas de seguimiento de calidad del aire en los pisos 3, 5, 6, 7, 17, 19 y 20 para evaluar la estabilización temporal. SERVPRO también reportó la finalización de la remediación dentro de las áreas de contención designadas de los pisos 2 y 3, listas para verificación independiente. Se esperan resultados escritos al final del 22 de diciembre; la liberación sigue pendiente. Las inspecciones requeridas y la liberación escrita deben preceder el retiro de contención y la reconstrucción que correspondan. Administración comunicará las instrucciones de acceso."
       }
     },
     {
@@ -974,8 +1012,8 @@
         "es": "¿Está disponible el elevador de servicio?"
       },
       "answer": {
-        "en": "The freight elevator is scheduled to go out of service Friday, December 18, 2026, at 6:00 p.m. for further refurbishment. It will remain unavailable until the work is complete and it passes the final City of Miami Beach inspection under permit EVC1026-3372. Management will notify residents when it returns to service.",
-        "es": "El elevador de carga está programado para salir de servicio el viernes 18 de diciembre de 2026 a las 6:00 p. m. para trabajos adicionales de rehabilitación. Permanecerá fuera de servicio hasta completar los trabajos y aprobar la inspección final de la Ciudad de Miami Beach bajo el permiso EVC1026-3372. La Administración avisará cuando vuelva a funcionar."
+        "en": "VTS reported completion of the service elevator permit closeout following the City Public Works inspection on December 21, 2026 (EVC1026-3372). Municipal closeout documentation and current service availability have not been independently verified. Management will confirm availability.",
+        "es": "VTS reportó el cierre del permiso del elevador de servicio tras la inspección de Public Works de la ciudad el 21 de diciembre de 2026 (EVC1026-3372). La documentación municipal de cierre y la disponibilidad actual del elevador no se han verificado independientemente. Administración confirmará su disponibilidad."
       }
     },
     {
