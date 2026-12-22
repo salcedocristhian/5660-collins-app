@@ -11,6 +11,25 @@
   },
   "notices": [
     {
+      "id": "jensen-site-visit-2026-12-21",
+      "date": "2026-12-21",
+      "category": "life-safety",
+      "priority": "important",
+      "projectId": "stairs",
+      "title": {
+        "en": "Jensen Hughes · scheduled site visit",
+        "es": "Jensen Hughes · visita técnica programada"
+      },
+      "message": {
+        "en": "On December 21, José Revelo of Jensen Hughes confirmed a site visit at 5660 Collins Avenue for Tuesday, December 22, 2026, at 10:00 AM.",
+        "es": "El 21 de diciembre, José Revelo de Jensen Hughes confirmó una visita a la propiedad de 5660 Collins Avenue para el martes 22 de diciembre de 2026 a las 10:00 AM."
+      },
+      "residentAction": {
+        "en": "No resident action is requested at this time.",
+        "es": "Por el momento no se requiere ninguna acción de los residentes."
+      }
+    },
+    {
       "id": "corridor-progress-2026-12-21",
       "date": "2026-12-21",
       "category": "construction",
