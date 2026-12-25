@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-18",
- "notes": "Single source for the Environmental Digital Twin layer in reconstruction.html. Hallway names follow Coastal's report (West, North, South). They are drawn on the existing Relats corridor model as: West = Wing A west arm, North = Wing A north arm, South = Wing B arm, which the app labels East. Confirm the South / Wing B match with the project team.",
+ "generatedAt": "2026-12-25",
+ "notes": "Single source for the Environmental Digital Twin layer in reconstruction.html. Hallway names follow Coastal's report (West, North, South). They are drawn on the existing Relats corridor model as: West = Wing A west arm, North = Wing A north arm, South = Wing B arm. Status through Dec 23 follows MTD's Hallway Water Damage Baseline Rev 9.",
  "statuses": {
   "completed": {
    "label": "Completed",
@@ -22,6 +22,14 @@
   "upcoming": {
    "label": "Upcoming / not started",
    "color": "#c5cbd1"
+  },
+  "reported": {
+   "label": "Reported by contractor · Coastal confirmation pending",
+   "color": "#4b5fa8"
+  },
+  "temp_clear": {
+   "label": "Temporary clearance (Coastal)",
+   "color": "#17a398"
   },
   "finding": {
    "label": "Environmental finding",
@@ -64,6 +72,7 @@
   }
  },
  "stageOrder": [
+  "emergency",
   "containment",
   "carpet",
   "drywall",
@@ -72,11 +81,12 @@
   "reconstruction"
  ],
  "stageLabels": {
+  "emergency": "Emergency cleaning",
   "containment": "Containment",
   "carpet": "Carpet removal",
   "drywall": "Drywall removal",
   "cleaning": "Environmental cleaning",
-  "testing": "Independent testing",
+  "testing": "Coastal testing",
   "reconstruction": "Reconstruction"
  },
  "snapshots": [
@@ -114,7 +124,8 @@
       "drywall": "in_progress",
       "cleaning": "in_progress",
       "testing": "pending_review",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -146,7 +157,8 @@
       "drywall": "in_progress",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -178,7 +190,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -210,7 +223,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -242,7 +256,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -274,7 +289,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -306,7 +322,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -338,7 +355,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -370,7 +388,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -402,7 +421,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -434,7 +454,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -466,7 +487,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -498,7 +520,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -530,7 +553,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -562,7 +586,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -594,7 +619,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -626,7 +652,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -658,7 +685,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -690,7 +718,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -722,7 +751,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -1826,7 +1856,8 @@
       "drywall": "in_progress",
       "cleaning": "in_progress",
       "testing": "pending_review",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -1858,7 +1889,8 @@
       "drywall": "in_progress",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -1890,7 +1922,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -1922,7 +1955,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -1954,7 +1988,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -1986,7 +2021,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -2018,7 +2054,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -2050,7 +2087,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -2082,7 +2120,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -2114,7 +2153,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -2146,7 +2186,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -2178,7 +2219,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -2210,7 +2252,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -2242,7 +2285,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -2274,7 +2318,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -2306,7 +2351,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -2338,7 +2384,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -2370,7 +2417,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -2402,7 +2450,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -2434,7 +2483,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3540,7 +3590,8 @@
       "drywall": "in_progress",
       "cleaning": "in_progress",
       "testing": "pending_review",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3572,7 +3623,8 @@
       "drywall": "in_progress",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3604,7 +3656,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3636,7 +3689,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3668,7 +3722,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3700,7 +3755,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3732,7 +3788,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3764,7 +3821,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3796,7 +3854,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3828,7 +3887,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3860,7 +3920,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3892,7 +3953,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3924,7 +3986,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3956,7 +4019,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -3988,7 +4052,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -4020,7 +4085,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -4052,7 +4118,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -4084,7 +4151,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -4116,7 +4184,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -4148,7 +4217,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -5222,7 +5292,7 @@
   {
    "id": "2026-12-18",
    "label": "Dec 18",
-   "title": "Current",
+   "title": "Dec 18 update",
    "activities": [
     {
      "id": "hr-f2",
@@ -5253,7 +5323,8 @@
       "drywall": "in_progress",
       "cleaning": "in_progress",
       "testing": "pending_review",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -5285,7 +5356,8 @@
       "drywall": "in_progress",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "completed"
      }
     },
     {
@@ -5317,7 +5389,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -5349,7 +5422,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "completed"
      }
     },
     {
@@ -5381,7 +5455,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "completed"
      }
     },
     {
@@ -5413,7 +5488,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "completed"
      }
     },
     {
@@ -5445,7 +5521,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -5477,7 +5554,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -5509,7 +5587,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -5541,7 +5620,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -5573,7 +5653,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -5605,7 +5686,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -5637,7 +5719,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -5669,7 +5752,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -5701,7 +5785,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "completed"
      }
     },
     {
@@ -5733,7 +5818,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -5765,7 +5851,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "completed"
      }
     },
     {
@@ -5797,7 +5884,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "completed"
      }
     },
     {
@@ -5829,7 +5917,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -5861,7 +5950,8 @@
       "drywall": "upcoming",
       "cleaning": "upcoming",
       "testing": "upcoming",
-      "reconstruction": "upcoming"
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
      }
     },
     {
@@ -6931,6 +7021,1961 @@
      "title": "Planter restoration"
     }
    ]
+  },
+  {
+   "id": "2026-12-25",
+   "label": "Dec 25",
+   "title": "Current",
+   "activities": [
+    {
+     "id": "hr-f2",
+     "project": "Hallway remediation",
+     "location": "Floor 2 hallways",
+     "floor": "2",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "pending_review",
+     "currentStatus": "temp_clear",
+     "progress": null,
+     "lastUpdated": "2026-12-22",
+     "description": "SERVPRO reported additional work Dec 17. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report.",
+     "nextAction": "Coastal's PDF report and the North hallway result; City wall inspection; then reconstruction of the cleared side and the containment moves to the other side.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "Coastal IEC email and text message, Dec 22, 2026; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026, p. 54",
+     "verificationStatus": "Coastal text message; PDF report to follow",
+     "animationType": "stages",
+     "cameraTarget": "floor:2",
+     "tourPriority": 85,
+     "stages": {
+      "containment": "completed",
+      "carpet": "upcoming",
+      "drywall": "in_progress",
+      "cleaning": "in_progress",
+      "testing": "temp_clear",
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
+     },
+     "stageDates": {
+      "containment": "2026-12-18",
+      "testing": "2026-12-21"
+     },
+     "location_es": "Pasillos del piso 2",
+     "description_es": "SERVPRO reportó trabajo adicional el 17 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal.",
+     "nextAction_es": "El PDF de Coastal y el resultado del pasillo Norte; inspección municipal de muros; luego la reconstrucción del lado liberado y la contención pasa al otro lado."
+    },
+    {
+     "id": "hr-f3",
+     "project": "Hallway remediation",
+     "location": "Floor 3 hallways",
+     "floor": "3",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "in_progress",
+     "currentStatus": "temp_clear",
+     "progress": null,
+     "lastUpdated": "2026-12-22",
+     "description": "SERVPRO reported additional work Dec 18. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report.",
+     "nextAction": "Coastal's PDF report and the North hallway result; City wall inspection; then reconstruction of the cleared side and the containment moves to the other side.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "Coastal IEC email and text message, Dec 22, 2026; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026, p. 54",
+     "verificationStatus": "Coastal text message; PDF report to follow",
+     "animationType": "stages",
+     "cameraTarget": "floor:3",
+     "tourPriority": 85,
+     "stages": {
+      "containment": "completed",
+      "carpet": "upcoming",
+      "drywall": "in_progress",
+      "cleaning": "in_progress",
+      "testing": "temp_clear",
+      "reconstruction": "upcoming",
+      "emergency": "completed"
+     },
+     "stageDates": {
+      "emergency": "2026-12-16",
+      "containment": "2026-12-18",
+      "testing": "2026-12-21"
+     },
+     "location_es": "Pasillos del piso 3",
+     "description_es": "SERVPRO reportó trabajo adicional el 18 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal.",
+     "nextAction_es": "El PDF de Coastal y el resultado del pasillo Norte; inspección municipal de muros; luego la reconstrucción del lado liberado y la contención pasa al otro lado."
+    },
+    {
+     "id": "hr-f4",
+     "project": "Hallway remediation",
+     "location": "Floor 4 hallways",
+     "floor": "4",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "upcoming",
+     "currentStatus": "in_progress",
+     "progress": null,
+     "lastUpdated": "2026-12-24",
+     "description": "MTD confirmed carpet removal outside the containment areas. SERVPRO reported about 70% removed overall on Dec 21 and cleaning, treatment and encapsulation of the exposed subfloor. The remaining scope and follow-up testing are pending.",
+     "nextAction": "Complete the scope behind containment, then Coastal's test and the City wall inspection.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "SERVPRO 26-0698-MLD field reports, Dec 21-22, 2026; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026, p. 50, 52, 53; MTD field update Dec 24",
+     "verificationStatus": "reported by SERVPRO",
+     "animationType": "stages",
+     "cameraTarget": "floor:4",
+     "tourPriority": 80,
+     "stages": {
+      "containment": "completed",
+      "carpet": "in_progress",
+      "drywall": "upcoming",
+      "cleaning": "in_progress",
+      "testing": "upcoming",
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
+     },
+     "stageDates": {
+      "containment": "2026-12-21",
+      "carpet": "2026-12-21"
+     },
+     "location_es": "Pasillos del piso 4",
+     "description_es": "MTD confirmó el retiro de alfombra fuera de las áreas de contención. El 21 de diciembre SERVPRO reportó cerca del 70 % del total retirado y la limpieza, tratamiento y encapsulado del contrapiso expuesto. Faltan trabajos y pruebas de seguimiento.",
+     "nextAction_es": "Terminar el alcance dentro de la contención; luego la prueba de Coastal y la inspección municipal de muros."
+    },
+    {
+     "id": "hr-f5",
+     "project": "Hallway remediation",
+     "location": "Floor 5 hallways",
+     "floor": "5",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "in_progress",
+     "currentStatus": "in_progress",
+     "progress": null,
+     "lastUpdated": "2026-12-24",
+     "description": "SERVPRO reported carpet and related material removal on Dec 22. Work continues. Subfloor treatment remains unconfirmed. Coastal inspected before removal, so another test is needed after the work. No containment yet; to be requested from the Fire Marshal.",
+     "nextAction": "Fire Marshal decision on opening this floor; then containment, remediation and Coastal's test.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "SERVPRO 26-0698-MLD field reports, Dec 21-22, 2026; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026, p. 50, 52, 53; MTD field update Dec 24",
+     "verificationStatus": "reported by SERVPRO",
+     "animationType": "stages",
+     "cameraTarget": "floor:5",
+     "tourPriority": 80,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "completed",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "upcoming",
+      "reconstruction": "upcoming",
+      "emergency": "completed"
+     },
+     "stageDates": {
+      "emergency": "2026-12-16",
+      "carpet": "2026-12-22"
+     },
+     "location_es": "Pasillos del piso 5",
+     "description_es": "SERVPRO reportó el retiro de alfombra y materiales asociados el 22 de diciembre. Continúan los trabajos. Falta confirmar el tratamiento del contrapiso. Coastal inspeccionó antes del retiro y se requiere otra prueba al terminar. Aún sin contención; se solicitará al Fire Marshal.",
+     "nextAction_es": "Decisión del Fire Marshal para abrir este piso; luego contención, remediación y prueba de Coastal."
+    },
+    {
+     "id": "hr-f6",
+     "project": "Hallway remediation",
+     "location": "Floor 6 hallways",
+     "floor": "6",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "in_progress",
+     "currentStatus": "reported",
+     "progress": null,
+     "lastUpdated": "2026-12-23",
+     "description": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+     "nextAction": "Coastal's written result; then the floor follows the working schedule.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "SERVPRO Final Remediation Closeout Report 26-0312-MLD, Dec 23, 2026; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026, p. 51",
+     "verificationStatus": "reported by SERVPRO; Coastal written result not received",
+     "animationType": "stages",
+     "cameraTarget": "floor:6",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "completed",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "reported",
+      "reconstruction": "upcoming",
+      "emergency": "completed"
+     },
+     "stageDates": {
+      "emergency": "2026-12-16",
+      "testing": "2026-12-21"
+     },
+     "location_es": "Pasillos del piso 6",
+     "description_es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal.",
+     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo."
+    },
+    {
+     "id": "hr-f7",
+     "project": "Hallway remediation",
+     "location": "Floor 7 hallways",
+     "floor": "7",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "in_progress",
+     "currentStatus": "reported",
+     "progress": null,
+     "lastUpdated": "2026-12-23",
+     "description": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+     "nextAction": "Coastal's written result; then the floor follows the working schedule.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "SERVPRO Final Remediation Closeout Report 26-0312-MLD, Dec 23, 2026; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026, p. 51",
+     "verificationStatus": "reported by SERVPRO; Coastal written result not received",
+     "animationType": "stages",
+     "cameraTarget": "floor:7",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "completed",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "reported",
+      "reconstruction": "upcoming",
+      "emergency": "completed"
+     },
+     "stageDates": {
+      "emergency": "2026-12-15",
+      "testing": "2026-12-21"
+     },
+     "location_es": "Pasillos del piso 7",
+     "description_es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal.",
+     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo."
+    },
+    {
+     "id": "hr-f8",
+     "project": "Hallway remediation",
+     "location": "Floor 8 hallways",
+     "floor": "8",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-12-02",
+     "description": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Carpet removal reported complete on Dec 2. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "nextAction": "This floor waits its turn in the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "Resident notice Dec 2, 2026 (SERVPRO daily field reports)",
+     "verificationStatus": "verified",
+     "animationType": "stages",
+     "cameraTarget": "floor:8",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "completed",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "upcoming",
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
+     },
+     "stageDates": {},
+     "location_es": "Pasillos del piso 8",
+     "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Retiro de alfombra reportado completo el 2 dic. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+    },
+    {
+     "id": "hr-f9",
+     "project": "Hallway remediation",
+     "location": "Floor 9 hallways",
+     "floor": "9",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "nextAction": "This floor waits its turn in the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "stages",
+     "cameraTarget": "floor:9",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "upcoming",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "upcoming",
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
+     },
+     "stageDates": {},
+     "location_es": "Pasillos del piso 9",
+     "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+    },
+    {
+     "id": "hr-f10",
+     "project": "Hallway remediation",
+     "location": "Floor 10 hallways",
+     "floor": "10",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "nextAction": "This floor waits its turn in the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "stages",
+     "cameraTarget": "floor:10",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "upcoming",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "upcoming",
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
+     },
+     "stageDates": {},
+     "location_es": "Pasillos del piso 10",
+     "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+    },
+    {
+     "id": "hr-f11",
+     "project": "Hallway remediation",
+     "location": "Floor 11 hallways",
+     "floor": "11",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "nextAction": "This floor waits its turn in the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "stages",
+     "cameraTarget": "floor:11",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "upcoming",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "upcoming",
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
+     },
+     "stageDates": {},
+     "location_es": "Pasillos del piso 11",
+     "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+    },
+    {
+     "id": "hr-f12",
+     "project": "Hallway remediation",
+     "location": "Floor 12 hallways",
+     "floor": "12",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "nextAction": "This floor waits its turn in the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "stages",
+     "cameraTarget": "floor:12",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "upcoming",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "upcoming",
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
+     },
+     "stageDates": {},
+     "location_es": "Pasillos del piso 12",
+     "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+    },
+    {
+     "id": "hr-f14",
+     "project": "Hallway remediation",
+     "location": "Floor 14 hallways",
+     "floor": "14",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "nextAction": "This floor waits its turn in the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "stages",
+     "cameraTarget": "floor:14",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "upcoming",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "upcoming",
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
+     },
+     "stageDates": {},
+     "location_es": "Pasillos del piso 14",
+     "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+    },
+    {
+     "id": "hr-f15",
+     "project": "Hallway remediation",
+     "location": "Floor 15 hallways",
+     "floor": "15",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "nextAction": "This floor waits its turn in the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "stages",
+     "cameraTarget": "floor:15",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "upcoming",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "upcoming",
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
+     },
+     "stageDates": {},
+     "location_es": "Pasillos del piso 15",
+     "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+    },
+    {
+     "id": "hr-f16",
+     "project": "Hallway remediation",
+     "location": "Floor 16 hallways",
+     "floor": "16",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "nextAction": "This floor waits its turn in the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "stages",
+     "cameraTarget": "floor:16",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "upcoming",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "upcoming",
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
+     },
+     "stageDates": {},
+     "location_es": "Pasillos del piso 16",
+     "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+    },
+    {
+     "id": "hr-f17",
+     "project": "Hallway remediation",
+     "location": "Floor 17 hallways",
+     "floor": "17",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "in_progress",
+     "currentStatus": "reported",
+     "progress": null,
+     "lastUpdated": "2026-12-23",
+     "description": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+     "nextAction": "Coastal's written result; then the floor follows the working schedule.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "SERVPRO Final Remediation Closeout Report 26-0312-MLD, Dec 23, 2026; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026, p. 51",
+     "verificationStatus": "reported by SERVPRO; Coastal written result not received",
+     "animationType": "stages",
+     "cameraTarget": "floor:17",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "upcoming",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "reported",
+      "reconstruction": "upcoming",
+      "emergency": "completed"
+     },
+     "stageDates": {
+      "emergency": "2026-12-15",
+      "testing": "2026-12-21"
+     },
+     "location_es": "Pasillos del piso 17",
+     "description_es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal.",
+     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo."
+    },
+    {
+     "id": "hr-f18",
+     "project": "Hallway remediation",
+     "location": "Floor 18 hallways",
+     "floor": "18",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "nextAction": "This floor waits its turn in the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "stages",
+     "cameraTarget": "floor:18",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "upcoming",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "upcoming",
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
+     },
+     "stageDates": {},
+     "location_es": "Pasillos del piso 18",
+     "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+    },
+    {
+     "id": "hr-f19",
+     "project": "Hallway remediation",
+     "location": "Floor 19 hallways",
+     "floor": "19",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "in_progress",
+     "currentStatus": "reported",
+     "progress": null,
+     "lastUpdated": "2026-12-23",
+     "description": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+     "nextAction": "Coastal's written result; then the floor follows the working schedule.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "SERVPRO Final Remediation Closeout Report 26-0312-MLD, Dec 23, 2026; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026, p. 51",
+     "verificationStatus": "reported by SERVPRO; Coastal written result not received",
+     "animationType": "stages",
+     "cameraTarget": "floor:19",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "upcoming",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "reported",
+      "reconstruction": "upcoming",
+      "emergency": "completed"
+     },
+     "stageDates": {
+      "emergency": "2026-12-15",
+      "testing": "2026-12-21"
+     },
+     "location_es": "Pasillos del piso 19",
+     "description_es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal.",
+     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo."
+    },
+    {
+     "id": "hr-f20",
+     "project": "Hallway remediation",
+     "location": "Floor 20 hallways",
+     "floor": "20",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "in_progress",
+     "currentStatus": "reported",
+     "progress": null,
+     "lastUpdated": "2026-12-23",
+     "description": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+     "nextAction": "Coastal's written result; then the floor follows the working schedule.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "SERVPRO Final Remediation Closeout Report 26-0312-MLD, Dec 23, 2026; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026, p. 51",
+     "verificationStatus": "reported by SERVPRO; Coastal written result not received",
+     "animationType": "stages",
+     "cameraTarget": "floor:20",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "upcoming",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "reported",
+      "reconstruction": "upcoming",
+      "emergency": "completed"
+     },
+     "stageDates": {
+      "emergency": "2026-12-15",
+      "testing": "2026-12-21"
+     },
+     "location_es": "Pasillos del piso 20",
+     "description_es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal.",
+     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo."
+    },
+    {
+     "id": "hr-f21",
+     "project": "Hallway remediation",
+     "location": "Floor 21 hallways",
+     "floor": "21",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-12-14",
+     "description": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal confirmed Category 3 water in the West hallway carpet; that carpet and pad are to be removed and the subfloor disinfected. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "nextAction": "This floor waits its turn in the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "Coastal IEC final report with labs, Dec 14, 2026",
+     "verificationStatus": "verified",
+     "animationType": "stages",
+     "cameraTarget": "floor:21",
+     "tourPriority": 50,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "upcoming",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "upcoming",
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
+     },
+     "stageDates": {},
+     "location_es": "Pasillos del piso 21",
+     "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal confirmó agua Categoría 3 en la alfombra del pasillo Oeste; esa alfombra y su bajo alfombra deben retirarse y el subpiso desinfectarse. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+    },
+    {
+     "id": "hr-fPH",
+     "project": "Hallway remediation",
+     "location": "Penthouse hallways",
+     "floor": "PH",
+     "zone": "A,B",
+     "orientation": "all",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-12-18",
+     "description": "West and South were elevated. No cleaning report or follow-up test recorded. SERVPRO cleaning, then testing by Coastal.",
+     "nextAction": "Emergency cleaning date from SERVPRO; follow-up test by Coastal.",
+     "dependencies": [
+      "Board approval of Proposal A",
+      "Updated SERVPRO documents",
+      "Coastal clearance per floor"
+     ],
+     "source": "Coastal IEC final report with labs, Dec 14, 2026",
+     "verificationStatus": "verified",
+     "animationType": "stages",
+     "cameraTarget": "floor:PH",
+     "tourPriority": 10,
+     "stages": {
+      "containment": "upcoming",
+      "carpet": "upcoming",
+      "drywall": "upcoming",
+      "cleaning": "upcoming",
+      "testing": "upcoming",
+      "reconstruction": "upcoming",
+      "emergency": "upcoming"
+     },
+     "stageDates": {},
+     "location_es": "Pasillos del Penthouse",
+     "description_es": "Oeste y Sur presentaron niveles elevados. Sin reporte de limpieza ni prueba posterior. Limpieza de SERVPRO y luego prueba de Coastal.",
+     "nextAction_es": "Fecha de limpieza de emergencia por parte de SERVPRO; prueba de seguimiento de Coastal."
+    },
+    {
+     "id": "hr-proposal-a",
+     "project": "Hallway remediation",
+     "location": "Floors 2 to Penthouse",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "pending_review",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-14",
+     "description": "Proposal A, additional remediation: scope under review. Estimates reissued Dec 14 referencing Coastal's protocol, with the same totals. Guaranteed maximum price wording still to be added. Not authorized.",
+     "nextAction": "Board written approval.",
+     "dependencies": [
+      "Guaranteed maximum price wording from SERVPRO"
+     ],
+     "source": "SERVPRO estimates reissued Dec 14, 2026",
+     "verificationStatus": "pending approval",
+     "animationType": "sweep",
+     "cameraTarget": "building",
+     "tourPriority": 80,
+     "quantity": "29,565 SF maximum",
+     "title": "Proposal A · additional remediation"
+    },
+    {
+     "id": "hr-proposal-b",
+     "project": "Hallway remediation",
+     "location": "Floors 2 to Penthouse",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "pending_review",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-10",
+     "description": "Proposal B, hallway reconstruction after clearance: scope under review. Not authorized.",
+     "nextAction": "Board written approval.",
+     "dependencies": [
+      "Coastal written clearance per floor"
+     ],
+     "source": "MTD email to the Board, Dec 10, 2026; SERVPRO estimate Nov 20",
+     "verificationStatus": "pending approval",
+     "animationType": "sweep",
+     "cameraTarget": "building",
+     "tourPriority": 75,
+     "quantity": "52,000 SF drywall",
+     "title": "Proposal B · reconstruction"
+    },
+    {
+     "id": "hr-priority",
+     "project": "Hallway remediation",
+     "location": "Floors 3, 5, 6, 7, 17, 19, 20",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "in_progress",
+     "currentStatus": "reported",
+     "progress": null,
+     "lastUpdated": "2026-12-23",
+     "description": "Emergency cleaning: SERVPRO reported 7 floors cleaned on Dec 15 and 16 and sent closeouts on Dec 23 for floors 6, 7, 17, 19, 20. Coastal inspected on Dec 21; its written results for those floors have not been received. The Penthouse has no cleaning report.",
+     "nextAction": "Coastal's written results; Penthouse cleaning date.",
+     "dependencies": [
+      "Coastal direction",
+      "Board approval"
+     ],
+     "source": "SERVPRO reports Dec 15-23, 2026; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026",
+     "verificationStatus": "reported by SERVPRO",
+     "animationType": "pulse",
+     "cameraTarget": "building",
+     "tourPriority": 78,
+     "description_es": "Limpieza de emergencia: SERVPRO reportó 7 pisos limpiados el 15 y 16 dic. y envió cierres el 23 dic. para los pisos 6, 7, 17, 19, 20. Coastal inspeccionó el 21 dic.; no se han recibido sus resultados escritos para esos pisos. El Penthouse no tiene reporte de limpieza.",
+     "nextAction_es": "Resultados escritos de Coastal; fecha de limpieza del Penthouse.",
+     "title_es": "Limpieza de emergencia",
+     "title": "Priority interim intervention"
+    },
+    {
+     "id": "hr-windows",
+     "project": "Hallway remediation",
+     "location": "West hallway windows, Floors 17 to Penthouse",
+     "floor": "17",
+     "zone": "A",
+     "orientation": "W",
+     "previousStatus": "pending_review",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-10",
+     "description": "West hallway window sealing with water testing before and after. The Board expressed support by phone on Dec 10; written confirmation, scope and pricing are pending.",
+     "nextAction": "Written Board confirmation; obtain proposals.",
+     "dependencies": [
+      "Board written confirmation",
+      "Waterproofing proposals"
+     ],
+     "source": "MTD email to the Board, Dec 10, 2026",
+     "verificationStatus": "pending approval",
+     "animationType": "highlight",
+     "cameraTarget": "floor:20:W",
+     "tourPriority": 72,
+     "title": "West window sealing"
+    },
+    {
+     "id": "hr-carpet",
+     "project": "Hallway remediation",
+     "location": "Floors 2 to Penthouse",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "in_progress",
+     "currentStatus": "in_progress",
+     "progress": null,
+     "lastUpdated": "2026-12-24",
+     "description": "Carpet, pad and tack strip removal: floors 6, 7 and 8 reported complete Dec 1-2; floor 5 complete Dec 22; floor 4 complete outside containment per MTD (about 70% overall reported Dec 21). Floor 21 west hallway remains the priority after the Category 3 result.",
+     "nextAction": "Schedule Floor 21 west hallway first.",
+     "dependencies": [],
+     "source": "SERVPRO field reports; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026",
+     "verificationStatus": "verified",
+     "animationType": "stages",
+     "cameraTarget": "floor:21:W",
+     "tourPriority": 40,
+     "quantity": "4 of 20 floors reported complete",
+     "description_es": "Retiro de alfombra, bajo alfombra y listones: pisos 6, 7 y 8 reportados completos el 1 y 2 dic.; piso 5 completo el 22 dic.; piso 4 completo fuera de la contención según MTD (cerca del 70 % del total al 21 dic.). El pasillo oeste del piso 21 sigue siendo prioridad por el resultado Categoría 3.",
+     "title_es": "Retiro de alfombra",
+     "title": "Carpet and pad removal"
+    },
+    {
+     "id": "cf-air-5S",
+     "project": "Coastal environmental findings",
+     "location": "Floor 5 South hallway",
+     "floor": "5",
+     "zone": "B",
+     "orientation": "S",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Priority air-quality control area: 1,893 spores/m3, above the outdoor reference of 187. A technical finding, not a medical one, and not a clearance.",
+     "nextAction": "Air filtration first; early place in the remediation sequence.",
+     "dependencies": [
+      "Board approval of the priority intervention"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "pulse",
+     "cameraTarget": "floor:5:S",
+     "tourPriority": 90,
+     "quantity": "1,893 spores/m3"
+    },
+    {
+     "id": "cf-air-7W",
+     "project": "Coastal environmental findings",
+     "location": "Floor 7 West hallway",
+     "floor": "7",
+     "zone": "A",
+     "orientation": "W",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Priority air-quality control area: 840 spores/m3, above the outdoor reference of 187. A technical finding, not a medical one, and not a clearance.",
+     "nextAction": "Air filtration first; early place in the remediation sequence.",
+     "dependencies": [
+      "Board approval of the priority intervention"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "pulse",
+     "cameraTarget": "floor:7:W",
+     "tourPriority": 88,
+     "quantity": "840 spores/m3"
+    },
+    {
+     "id": "cf-air-17N",
+     "project": "Coastal environmental findings",
+     "location": "Floor 17 North hallway",
+     "floor": "17",
+     "zone": "A",
+     "orientation": "N",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Priority air-quality control area: 867 spores/m3, above the outdoor reference of 187. A technical finding, not a medical one, and not a clearance.",
+     "nextAction": "Air filtration first; early place in the remediation sequence.",
+     "dependencies": [
+      "Board approval of the priority intervention"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "pulse",
+     "cameraTarget": "floor:17:N",
+     "tourPriority": 88,
+     "quantity": "867 spores/m3"
+    },
+    {
+     "id": "cf-air-20W",
+     "project": "Coastal environmental findings",
+     "location": "Floor 20 West hallway",
+     "floor": "20",
+     "zone": "A",
+     "orientation": "W",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Priority air-quality control area: 787 spores/m3, above the outdoor reference of 187. A technical finding, not a medical one, and not a clearance.",
+     "nextAction": "Air filtration first; early place in the remediation sequence.",
+     "dependencies": [
+      "Board approval of the priority intervention"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "pulse",
+     "cameraTarget": "floor:20:W",
+     "tourPriority": 88,
+     "quantity": "787 spores/m3"
+    },
+    {
+     "id": "cf-moist-3W",
+     "project": "Coastal environmental findings",
+     "location": "Floor 3 West hallway",
+     "floor": "3",
+     "zone": "A",
+     "orientation": "W",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Moisture indicator: 120 spores/m3, below outdoors, with Stachybotrys detected, a type linked to water-damaged materials.",
+     "nextAction": "Find and correct the moisture source; early place in the sequence.",
+     "dependencies": [],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "pulse",
+     "cameraTarget": "floor:3:W",
+     "tourPriority": 82,
+     "quantity": "120 spores/m3"
+    },
+    {
+     "id": "cf-moist-6S",
+     "project": "Coastal environmental findings",
+     "location": "Floor 6 South hallway",
+     "floor": "6",
+     "zone": "B",
+     "orientation": "S",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Moisture indicator: 107 spores/m3, below outdoors, with Chaetomium detected, a type linked to water-damaged materials.",
+     "nextAction": "Find and correct the moisture source; early place in the sequence.",
+     "dependencies": [],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "pulse",
+     "cameraTarget": "floor:6:S",
+     "tourPriority": 82,
+     "quantity": "107 spores/m3"
+    },
+    {
+     "id": "cf-moist-19N",
+     "project": "Coastal environmental findings",
+     "location": "Floor 19 North hallway",
+     "floor": "19",
+     "zone": "A",
+     "orientation": "N",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Moisture indicator: 173 spores/m3, below outdoors, with Chaetomium detected, a type linked to water-damaged materials.",
+     "nextAction": "Find and correct the moisture source; early place in the sequence.",
+     "dependencies": [],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "pulse",
+     "cameraTarget": "floor:19:N",
+     "tourPriority": 82,
+     "quantity": "173 spores/m3"
+    },
+    {
+     "id": "cf-wall-4",
+     "project": "Coastal environmental findings",
+     "location": "Floor 4, east base wall in containment",
+     "floor": "4",
+     "zone": "B",
+     "orientation": "E",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Wall surface sample confirmed growth: 1,271,720 spores/cm2. Coastal's protocol calls for removal 2 feet beyond visible growth.",
+     "nextAction": "Wall removal inside containment once authorized.",
+     "dependencies": [
+      "Board approval of Proposal A"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "highlight",
+     "cameraTarget": "floor:4:E",
+     "tourPriority": 76,
+     "quantity": "1,271,720 spores/cm2"
+    },
+    {
+     "id": "cf-wall-7",
+     "project": "Coastal environmental findings",
+     "location": "Floor 7, west wall of the south hallway",
+     "floor": "7",
+     "zone": "B",
+     "orientation": "S",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Wall surface sample confirmed growth: 12,717,000 spores/cm2. Coastal's protocol calls for removal 2 feet beyond visible growth.",
+     "nextAction": "Wall removal inside containment once authorized.",
+     "dependencies": [
+      "Board approval of Proposal A"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "highlight",
+     "cameraTarget": "floor:7:S",
+     "tourPriority": 76,
+     "quantity": "12,717,000 spores/cm2"
+    },
+    {
+     "id": "cf-wall-17",
+     "project": "Coastal environmental findings",
+     "location": "Floor 17, west wall at the west window",
+     "floor": "17",
+     "zone": "A",
+     "orientation": "W",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Wall surface sample confirmed growth: 565,200 spores/cm2. Coastal's protocol calls for removal 2 feet beyond visible growth.",
+     "nextAction": "Wall removal inside containment once authorized.",
+     "dependencies": [
+      "Board approval of Proposal A"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "highlight",
+     "cameraTarget": "floor:17:W",
+     "tourPriority": 76,
+     "quantity": "565,200 spores/cm2"
+    },
+    {
+     "id": "cf-water-18",
+     "project": "Coastal environmental findings",
+     "location": "Floor 18 west hallway",
+     "floor": "18",
+     "zone": "A",
+     "orientation": "W",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "West hallway window sill: elevated moisture reading.",
+     "nextAction": "Window sealing and drying before reconstruction.",
+     "dependencies": [
+      "West window sealing"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "highlight",
+     "cameraTarget": "floor:18:W",
+     "tourPriority": 66
+    },
+    {
+     "id": "cf-water-20",
+     "project": "Coastal environmental findings",
+     "location": "Floor 20 west hallway",
+     "floor": "20",
+     "zone": "A",
+     "orientation": "W",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "West hallway window sill: elevated moisture reading.",
+     "nextAction": "Window sealing and drying before reconstruction.",
+     "dependencies": [
+      "West window sealing"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "highlight",
+     "cameraTarget": "floor:20:W",
+     "tourPriority": 66
+    },
+    {
+     "id": "cf-water-21",
+     "project": "Coastal environmental findings",
+     "location": "Floor 21 west hallway",
+     "floor": "21",
+     "zone": "A",
+     "orientation": "W",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "West hallway subfloor below carpet: elevated moisture reading.",
+     "nextAction": "Window sealing and drying before reconstruction.",
+     "dependencies": [
+      "West window sealing"
+     ],
+     "source": "Coastal IEC report, Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "highlight",
+     "cameraTarget": "floor:21:W",
+     "tourPriority": 66
+    },
+    {
+     "id": "cf-cat3-21",
+     "project": "Coastal environmental findings",
+     "location": "Floor 21 west hallway carpeting",
+     "floor": "21",
+     "zone": "A",
+     "orientation": "W",
+     "previousStatus": "critical",
+     "currentStatus": "critical",
+     "progress": null,
+     "lastUpdated": "2026-12-14",
+     "description": "Category 3 confirmed: the carpet sample was positive for Coliform and E. coli. Coastal requires removing and discarding carpet, pad and porous materials that contacted the water, then cleaning and disinfecting the subfloor.",
+     "nextAction": "Prioritize this area under the approved carpet removal; confirm subfloor disinfection; identify the water source.",
+     "dependencies": [
+      "SERVPRO scheduling",
+      "Source investigation"
+     ],
+     "source": "Coastal IEC final report with labs, Dec 14, 2026",
+     "verificationStatus": "verified",
+     "animationType": "pulse",
+     "cameraTarget": "floor:21:W",
+     "tourPriority": 98,
+     "title": "Category 3 result · Floor 21 West"
+    },
+    {
+     "id": "cf-cat3-2",
+     "project": "Coastal environmental findings",
+     "location": "Floor 2 south containment flooring",
+     "floor": "2",
+     "zone": "B",
+     "orientation": "S",
+     "previousStatus": "completed",
+     "currentStatus": "completed",
+     "progress": null,
+     "lastUpdated": "2026-12-14",
+     "description": "Laboratory analysis complete: negative for Coliform and E. coli. This is a lab result for the flooring sample, not an environmental clearance of the floor.",
+     "nextAction": "None for Category 3. Floor still requires Coastal clearance.",
+     "dependencies": [],
+     "source": "Coastal IEC final report with labs, Dec 14, 2026",
+     "verificationStatus": "verified",
+     "animationType": "highlight",
+     "cameraTarget": "floor:2:S",
+     "tourPriority": 30,
+     "title": "Category 3 result · Floor 2"
+    },
+    {
+     "id": "cf-cat3-11",
+     "project": "Coastal environmental findings",
+     "location": "Floor 11 subflooring",
+     "floor": "11",
+     "zone": "",
+     "orientation": "all",
+     "previousStatus": "completed",
+     "currentStatus": "completed",
+     "progress": null,
+     "lastUpdated": "2026-12-14",
+     "description": "Laboratory analysis complete: negative for Coliform and E. coli. This is a lab result for the subfloor sample, not an environmental clearance of the floor.",
+     "nextAction": "None for Category 3. Floor still requires Coastal clearance.",
+     "dependencies": [],
+     "source": "Coastal IEC final report with labs, Dec 14, 2026",
+     "verificationStatus": "verified",
+     "animationType": "highlight",
+     "cameraTarget": "floor:11",
+     "tourPriority": 30,
+     "title": "Category 3 result · Floor 11"
+    },
+    {
+     "id": "cf-ph",
+     "project": "Coastal environmental findings",
+     "location": "Penthouse hallways",
+     "floor": "PH",
+     "zone": "A,B",
+     "orientation": "W,S",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-14",
+     "description": "Penthouse sampled Dec 10. West hallway 3,587 spores/m3 (outdoor reference that day 1,533) and South hallway 707 spores/m3 with Chaetomium, both identified for attention. North hallway 240, normal. Moisture stains noted on the walls.",
+     "nextAction": "Add the Penthouse to the priority intervention; window sealing before reconstruction.",
+     "dependencies": [
+      "SERVPRO estimate update",
+      "Board approval"
+     ],
+     "source": "Coastal IEC final report with labs, Dec 14, 2026",
+     "verificationStatus": "verified",
+     "animationType": "pulse",
+     "cameraTarget": "floor:PH:W",
+     "tourPriority": 96,
+     "quantity": "3,587 and 707 spores/m3",
+     "title": "Penthouse sampling"
+    },
+    {
+     "id": "cf-meter",
+     "project": "Coastal environmental findings",
+     "location": "Meter rooms, Floors 3, 4, 6, 8, 9, 10, 15, 17, 18",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "pending_review",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-14",
+     "description": "Meter rooms on Floors 3, 4, 6, 8, 9, 10, 15, 17 and 18 remained inaccessible on the Dec 10 return visit.",
+     "nextAction": "Coordinate keys with management for a further visit.",
+     "dependencies": [
+      "Building access"
+     ],
+     "source": "Coastal IEC final report with labs, Dec 14, 2026",
+     "verificationStatus": "verified",
+     "animationType": "sweep",
+     "cameraTarget": "building",
+     "tourPriority": 35,
+     "title": "Meter rooms not accessed"
+    },
+    {
+     "id": "cf-summary",
+     "project": "Coastal environmental findings",
+     "location": "All hallways, Floors 2 to 21",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "finding",
+     "currentStatus": "finding",
+     "progress": null,
+     "lastUpdated": "2026-12-14",
+     "description": "Final report issued Dec 14. 60 indoor air samples: 51 normal, 9 identified for attention (seven on Dec 7, two in the Penthouse on Dec 10). Visible growth on hallway walls on every floor. Sampling results do not establish post-remediation clearance.",
+     "nextAction": "Adopt Coastal's protocol and clearance criteria.",
+     "dependencies": [
+      "Board approval"
+     ],
+     "source": "Coastal IEC final report with labs, Dec 14, 2026",
+     "verificationStatus": "verified",
+     "animationType": "sweep",
+     "cameraTarget": "building",
+     "tourPriority": 95,
+     "quantity": "51 of 60 air samples normal",
+     "title": "Air sampling overview"
+    },
+    {
+     "id": "cv-submit",
+     "project": "Dewatering and Class V permit",
+     "location": "Miami-Dade RER/DERM",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "completed",
+     "currentStatus": "completed",
+     "progress": null,
+     "lastUpdated": "2026-12-13",
+     "description": "Application CLV-20260370 received by Miami-Dade RER/DERM on Dec 13, 2026.",
+     "nextAction": "None.",
+     "dependencies": [],
+     "source": "Resident notice Dec 14, 2026",
+     "verificationStatus": "verified",
+     "animationType": "tracker",
+     "cameraTarget": "site:garage",
+     "tourPriority": 85,
+     "trackerOrder": 1,
+     "trackerLabel": "Application submitted",
+     "title": "Class V · Application submitted"
+    },
+    {
+     "id": "cv-fees",
+     "project": "Dewatering and Class V permit",
+     "location": "Miami-Dade RER/DERM",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "completed",
+     "currentStatus": "completed",
+     "progress": null,
+     "lastUpdated": "2026-12-14",
+     "description": "Upfront fees paid Dec 14, 2026.",
+     "nextAction": "None.",
+     "dependencies": [
+      "Application submitted"
+     ],
+     "source": "Resident notice Dec 14, 2026",
+     "verificationStatus": "verified",
+     "animationType": "tracker",
+     "cameraTarget": "site:garage",
+     "tourPriority": 20,
+     "trackerOrder": 2,
+     "trackerLabel": "Upfront fees",
+     "title": "Class V · Upfront fees"
+    },
+    {
+     "id": "cv-intake",
+     "project": "Dewatering and Class V permit",
+     "location": "Miami-Dade RER/DERM",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "completed",
+     "currentStatus": "completed",
+     "progress": null,
+     "lastUpdated": "2026-12-14",
+     "description": "Intake review approved Dec 14, 2026 by Stacy Stewart. Class V permit review assigned to Yaima Diaz Fabelo. EPS estimates Dec 31, 2026 at 9:11 AM for permit review only. Issuance date unconfirmed.",
+     "nextAction": "None.",
+     "dependencies": [
+      "Upfront fees"
+     ],
+     "source": "Miami-Dade EPS tracking, Dec 14, 2026",
+     "verificationStatus": "verified",
+     "animationType": "tracker",
+     "cameraTarget": "site:garage",
+     "tourPriority": 84,
+     "trackerOrder": 3,
+     "trackerLabel": "Intake review",
+     "title": "Class V · Intake review"
+    },
+    {
+     "id": "cv-tech",
+     "project": "Dewatering and Class V permit",
+     "location": "Miami-Dade RER/DERM",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "pending_review",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-14",
+     "description": "Technical review pending.",
+     "nextAction": "County technical review.",
+     "dependencies": [
+      "Intake review"
+     ],
+     "source": "Resident notice Dec 14, 2026",
+     "verificationStatus": "verified",
+     "animationType": "tracker",
+     "cameraTarget": "site:garage",
+     "tourPriority": 60,
+     "trackerOrder": 4,
+     "trackerLabel": "Technical review",
+     "title": "Class V · Technical review"
+    },
+    {
+     "id": "cv-issue",
+     "project": "Dewatering and Class V permit",
+     "location": "Miami-Dade RER/DERM",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-12-14",
+     "description": "Permit CLV-20260370 is not issued.",
+     "nextAction": "Permit issuance by the County.",
+     "dependencies": [
+      "Technical review"
+     ],
+     "source": "Resident notice Dec 14, 2026",
+     "verificationStatus": "verified",
+     "animationType": "tracker",
+     "cameraTarget": "site:garage",
+     "tourPriority": 20,
+     "trackerOrder": 5,
+     "trackerLabel": "Permit issued",
+     "title": "Class V · Permit issued"
+    },
+    {
+     "id": "cv-system",
+     "project": "Dewatering and Class V permit",
+     "location": "Lower garage, four pumping stations",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-12-14",
+     "description": "Proposed temporary dewatering: four pumping stations, filtration, and a discharge route toward Indian Creek. Proposed only: the permit is not issued, the system is not authorized for operation, and the discharge is not confirmed.",
+     "nextAction": "Operate only after the County issues the permit.",
+     "dependencies": [
+      "Class V permit issued"
+     ],
+     "source": "App stormwater module (RJM 25-009 plans); resident notice Dec 14, 2026",
+     "verificationStatus": "proposed",
+     "animationType": "flow",
+     "cameraTarget": "site:garage",
+     "tourPriority": 62,
+     "trackerOrder": 6,
+     "trackerLabel": "System authorized to operate",
+     "proposed": true,
+     "title": "Temporary dewatering system (proposed)"
+    },
+    {
+     "id": "el-alarm",
+     "project": "ELSS and fire protection",
+     "location": "Building-wide",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "pending_review",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-11",
+     "description": "Fire alarm permit FP1126-7824 confirmed under review (Dec 11). Not issued.",
+     "nextAction": "City review.",
+     "dependencies": [
+      "City review"
+     ],
+     "source": "Resident notice Dec 11, 2026",
+     "verificationStatus": "verified",
+     "animationType": "riser",
+     "cameraTarget": "core:alarm",
+     "tourPriority": 50,
+     "stage": "permitting",
+     "title": "Fire alarm permit"
+    },
+    {
+     "id": "el-sprinkler",
+     "project": "ELSS and fire protection",
+     "location": "Building-wide",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "pending_review",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-11",
+     "description": "Fire sprinkler permit FP0826-7612 confirmed under review (Dec 11). Not issued.",
+     "nextAction": "City review.",
+     "dependencies": [
+      "City review"
+     ],
+     "source": "Resident notice Dec 11, 2026",
+     "verificationStatus": "verified",
+     "animationType": "riser",
+     "cameraTarget": "core:sprinkler",
+     "tourPriority": 50,
+     "stage": "permitting",
+     "title": "Fire sprinkler permit"
+    },
+    {
+     "id": "el-doors",
+     "project": "ELSS and fire protection",
+     "location": "Elevator lobbies, each floor",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-10-27",
+     "description": "Smoke enclosure doors: design coordination. Permit package not confirmed submitted or issued.",
+     "nextAction": "Finalize drawings and submit.",
+     "dependencies": [
+      "Final plans",
+      "City review"
+     ],
+     "source": "Resident notice Oct 27, 2026",
+     "verificationStatus": "last verified Oct 27, 2026",
+     "animationType": "riser",
+     "cameraTarget": "core:doors",
+     "tourPriority": 30,
+     "stage": "design",
+     "title": "Smoke enclosure doors"
+    },
+    {
+     "id": "el-dampers",
+     "project": "ELSS and fire protection",
+     "location": "Building-wide",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-10-27",
+     "description": "Fire dampers: no verified update on file.",
+     "nextAction": "Confirm status with the design team.",
+     "dependencies": [],
+     "source": "No verified update",
+     "verificationStatus": "not verified",
+     "animationType": "riser",
+     "cameraTarget": "core:dampers",
+     "tourPriority": 15,
+     "stage": "design",
+     "title": "Fire dampers"
+    },
+    {
+     "id": "el-stairs",
+     "project": "ELSS and fire protection",
+     "location": "Stairwells",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "pending_review",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-14",
+     "description": "Stair pressurization and corridor smoke control: Relats Engineering sent preliminary mechanical and electrical drawings on Dec 11 (15 sheets), as a progress submission still in development. HDC sent preliminary architectural door drawings on Dec 13. No permit filed.",
+     "nextAction": "Complete design coordination; combine the drawing set; coordinate permitting.",
+     "dependencies": [
+      "Relats design package"
+     ],
+     "source": "Relats Engineering email Dec 11, 2026; HDC email Dec 13, 2026",
+     "verificationStatus": "received, preliminary",
+     "animationType": "riser",
+     "cameraTarget": "core:stairs",
+     "tourPriority": 45,
+     "stage": "design",
+     "title": "Stair pressurization"
+    },
+    {
+     "id": "el-extension",
+     "project": "ELSS and fire protection",
+     "location": "City of Miami Beach Fire",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "pending_review",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-11",
+     "description": "ELSS extension request for violation FD2025-06502 acknowledged by Chief Joseph Bacallao on Dec 11 and referred to the Fire Marshal and High-Rise Inspector. Extension and revised deadline not confirmed.",
+     "nextAction": "Await the City's decision.",
+     "dependencies": [
+      "Fire Marshal decision"
+     ],
+     "source": "Resident notice Dec 11, 2026",
+     "verificationStatus": "verified",
+     "animationType": "sweep",
+     "cameraTarget": "building",
+     "tourPriority": 40,
+     "title": "ELSS extension request"
+    },
+    {
+     "id": "el-firewatch",
+     "project": "ELSS and fire protection",
+     "location": "Building-wide",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "in_progress",
+     "currentStatus": "in_progress",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Fire Watch active under the Fire Marshal requirement: weekdays 5:00 p.m. to 8:00 a.m. and 24 hours on weekends, until formally released.",
+     "nextAction": "Continue until released by the authority having jurisdiction.",
+     "dependencies": [
+      "Fire Marshal release"
+     ],
+     "source": "Resident notice Dec 9, 2026",
+     "verificationStatus": "verified",
+     "animationType": "firewatch",
+     "cameraTarget": "building",
+     "tourPriority": 55,
+     "layer": "firewatch",
+     "title": "Fire Watch"
+    },
+    {
+     "id": "ev-permit",
+     "project": "Elevators",
+     "location": "Service / freight elevator",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "completed",
+     "currentStatus": "completed",
+     "progress": null,
+     "lastUpdated": "2026-11-24",
+     "description": "Commercial elevator repair permit EVC1026-3372 issued Nov 24, 2026 (valid through May 23, 2027).",
+     "nextAction": "None.",
+     "dependencies": [],
+     "source": "Resident notice Dec 7, 2026",
+     "verificationStatus": "verified",
+     "animationType": "shaft",
+     "cameraTarget": "core:elevator",
+     "tourPriority": 25,
+     "title": "Elevator repair permit"
+    },
+    {
+     "id": "ev-shutdown",
+     "project": "Elevators",
+     "location": "Freight elevator",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-12-09",
+     "description": "Scheduled: freight elevator out of service from Friday, Dec 18, 2026 at 6:00 p.m. for refurbishment by VTS, until the work is complete and it passes the City's final inspection.",
+     "nextAction": "VTS refurbishment; City final inspection.",
+     "dependencies": [
+      "VTS materials",
+      "City final inspection"
+     ],
+     "source": "Resident notice Dec 9, 2026",
+     "verificationStatus": "last verified Dec 9, 2026",
+     "animationType": "shaft",
+     "cameraTarget": "core:elevator",
+     "tourPriority": 65,
+     "scheduled": "2026-12-18",
+     "title": "Freight elevator shutdown"
+    },
+    {
+     "id": "ot-guardrails",
+     "project": "Other projects",
+     "location": "Stairwells",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "pending_review",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-11",
+     "description": "Stairway guardrails (BC2628393): City portal confirmed a file upload on Dec 11; combined plans A1.0/A1.1 signed Dec 10. Resubmittal acceptance and issuance unverified.",
+     "nextAction": "Resubmit and complete the City review.",
+     "dependencies": [
+      "City review"
+     ],
+     "source": "Resident notice Dec 11, 2026",
+     "verificationStatus": "verified",
+     "animationType": "riser",
+     "cameraTarget": "core:stairs",
+     "tourPriority": 30,
+     "title": "Stairway guardrails"
+    },
+    {
+     "id": "ot-parking",
+     "project": "Other projects",
+     "location": "Parking lot",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "pending_review",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-11-18",
+     "description": "Parking lot lighting: electrical application ELC2617980 awaiting clerk review. No permit issued. Compliance deadline reported as Mar 17, 2027.",
+     "nextAction": "Clerk review; permit issuance.",
+     "dependencies": [
+      "City review"
+     ],
+     "source": "Resident notice Nov 18, 2026",
+     "verificationStatus": "last verified Nov 18, 2026",
+     "animationType": "highlight",
+     "cameraTarget": "site:parking",
+     "tourPriority": 28,
+     "title": "Parking lot lighting"
+    },
+    {
+     "id": "ot-lighting",
+     "project": "Other projects",
+     "location": "Hallways",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "pending_review",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-10",
+     "description": "Hallway lighting: separate electrical intake BPI2650811 under BC2628687. Issuance and inspections unverified.",
+     "nextAction": "Confirm trade permit issuance.",
+     "dependencies": [
+      "City review"
+     ],
+     "source": "Resident notice Dec 10, 2026",
+     "verificationStatus": "verified",
+     "animationType": "sweep",
+     "cameraTarget": "building",
+     "tourPriority": 22,
+     "title": "Hallway lighting"
+    },
+    {
+     "id": "ot-chiller",
+     "project": "Other projects",
+     "location": "Mechanical",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "pending_review",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-08",
+     "description": "Trane chiller pump replacement: permit MEC2605440 issued Nov 10. Inspections and completion unverified.",
+     "nextAction": "Schedule inspections.",
+     "dependencies": [
+      "Inspections"
+     ],
+     "source": "Resident notice Dec 8, 2026",
+     "verificationStatus": "verified",
+     "animationType": "highlight",
+     "cameraTarget": "site:roof",
+     "tourPriority": 22,
+     "title": "Chiller pump replacement"
+    },
+    {
+     "id": "ot-boiler",
+     "project": "Other projects",
+     "location": "Mechanical",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "pending_review",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-10",
+     "description": "Boiler #2 replacement: cost estimate requested from Coral Gables Plumbing on Dec 10. No award.",
+     "nextAction": "Receive the estimate.",
+     "dependencies": [
+      "Contractor estimate"
+     ],
+     "source": "Resident notice Dec 10, 2026",
+     "verificationStatus": "verified",
+     "animationType": "highlight",
+     "cameraTarget": "site:roof",
+     "tourPriority": 22,
+     "title": "Boiler #2 replacement"
+    },
+    {
+     "id": "ot-gym",
+     "project": "Other projects",
+     "location": "Gym / Sauna",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "in_progress",
+     "currentStatus": "in_progress",
+     "progress": null,
+     "lastUpdated": "2026-12-07",
+     "description": "Gym: electrical preparation for fire alarm devices complete; device installation date pending. Gym remains closed.",
+     "nextAction": "Fire alarm device installation; inspections.",
+     "dependencies": [
+      "GENSET scheduling"
+     ],
+     "source": "Resident notice Dec 7, 2026",
+     "verificationStatus": "verified",
+     "animationType": "highlight",
+     "cameraTarget": "site:podium",
+     "tourPriority": 24,
+     "title": "Gym / Sauna"
+    },
+    {
+     "id": "ot-planters",
+     "project": "Other projects",
+     "location": "Planters",
+     "floor": null,
+     "zone": "",
+     "orientation": "",
+     "previousStatus": "upcoming",
+     "currentStatus": "upcoming",
+     "progress": null,
+     "lastUpdated": "2026-10-27",
+     "description": "Planter restoration: no new activity reported.",
+     "nextAction": "To be scheduled.",
+     "dependencies": [],
+     "source": "No verified update",
+     "verificationStatus": "not verified",
+     "animationType": "highlight",
+     "cameraTarget": "site:podium",
+     "tourPriority": 10,
+     "title": "Planter restoration"
+    },
+    {
+     "id": "cl-f3T",
+     "project": "Coastal environmental findings",
+     "location": "Floor 3 West and South hallways",
+     "floor": "3",
+     "zone": "A,B",
+     "orientation": "W,S",
+     "previousStatus": "",
+     "currentStatus": "temp_clear",
+     "progress": null,
+     "lastUpdated": "2026-12-22",
+     "description": "Temporary remediation clearance confirmed by Coastal on Dec 22 for the West and South hallways (text message). The full PDF report is pending.",
+     "nextAction": "Coastal's PDF report.",
+     "dependencies": [
+      "Coastal PDF report"
+     ],
+     "source": "Coastal IEC text message, Dec 22, 2026; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026, p. 54",
+     "verificationStatus": "Coastal text message; PDF to follow",
+     "animationType": "highlight",
+     "cameraTarget": "floor:3:W",
+     "tourPriority": 86,
+     "title": "Temporary clearance · Floor 3 West and South",
+     "title_es": "Liberación temporal · Piso 3 Oeste y Sur",
+     "location_es": "Piso 3, pasillos Oeste y Sur",
+     "description_es": "Liberación temporal de remediación confirmada por Coastal el 22 dic. para los pasillos Oeste y Sur (mensaje de texto). El reporte completo en PDF está pendiente.",
+     "nextAction_es": "El PDF de Coastal."
+    },
+    {
+     "id": "cl-f3N",
+     "project": "Coastal environmental findings",
+     "location": "Floor 3 North hallway",
+     "floor": "3",
+     "zone": "A",
+     "orientation": "N",
+     "previousStatus": "",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-22",
+     "description": "North hallway: inspected by Coastal on Dec 21; no result received.",
+     "nextAction": "Coastal's result for the North hallway.",
+     "dependencies": [
+      "Coastal result"
+     ],
+     "source": "Coastal IEC email, Dec 22, 2026; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026, p. 54",
+     "verificationStatus": "result pending",
+     "animationType": "highlight",
+     "cameraTarget": "floor:3:N",
+     "tourPriority": 60,
+     "title": "North hallway result pending · Floor 3",
+     "title_es": "Resultado pendiente del pasillo Norte · Piso 3",
+     "location_es": "Piso 3, pasillo Norte",
+     "description_es": "Pasillo Norte: inspeccionado por Coastal el 21 dic.; sin resultado recibido.",
+     "nextAction_es": "El resultado de Coastal para el pasillo Norte."
+    },
+    {
+     "id": "cl-f2T",
+     "project": "Coastal environmental findings",
+     "location": "Floor 2 West and South hallways",
+     "floor": "2",
+     "zone": "A,B",
+     "orientation": "W,S",
+     "previousStatus": "",
+     "currentStatus": "temp_clear",
+     "progress": null,
+     "lastUpdated": "2026-12-22",
+     "description": "Temporary remediation clearance confirmed by Coastal on Dec 22 for the West and South hallways (text message). The full PDF report is pending.",
+     "nextAction": "Coastal's PDF report.",
+     "dependencies": [
+      "Coastal PDF report"
+     ],
+     "source": "Coastal IEC text message, Dec 22, 2026; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026, p. 54",
+     "verificationStatus": "Coastal text message; PDF to follow",
+     "animationType": "highlight",
+     "cameraTarget": "floor:2:W",
+     "tourPriority": 86,
+     "title": "Temporary clearance · Floor 2 West and South",
+     "title_es": "Liberación temporal · Piso 2 Oeste y Sur",
+     "location_es": "Piso 2, pasillos Oeste y Sur",
+     "description_es": "Liberación temporal de remediación confirmada por Coastal el 22 dic. para los pasillos Oeste y Sur (mensaje de texto). El reporte completo en PDF está pendiente.",
+     "nextAction_es": "El PDF de Coastal."
+    },
+    {
+     "id": "cl-f2N",
+     "project": "Coastal environmental findings",
+     "location": "Floor 2 North hallway",
+     "floor": "2",
+     "zone": "A",
+     "orientation": "N",
+     "previousStatus": "",
+     "currentStatus": "pending_review",
+     "progress": null,
+     "lastUpdated": "2026-12-22",
+     "description": "North hallway: inspected by Coastal on Dec 21; no result received.",
+     "nextAction": "Coastal's result for the North hallway.",
+     "dependencies": [
+      "Coastal result"
+     ],
+     "source": "Coastal IEC email, Dec 22, 2026; MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026, p. 54",
+     "verificationStatus": "result pending",
+     "animationType": "highlight",
+     "cameraTarget": "floor:2:N",
+     "tourPriority": 60,
+     "title": "North hallway result pending · Floor 2",
+     "title_es": "Resultado pendiente del pasillo Norte · Piso 2",
+     "location_es": "Piso 2, pasillo Norte",
+     "description_es": "Pasillo Norte: inspeccionado por Coastal el 21 dic.; sin resultado recibido.",
+     "nextAction_es": "El resultado de Coastal para el pasillo Norte."
+    }
+   ],
+   "dataAsOf": "2026-12-25"
   }
  ],
  "report": {

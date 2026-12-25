@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "version": "20261214-guardrails-review-v32.1",
   "source": "Coastal 12/21 inspection and 12/22 communications, SERVPRO field reports and 12/23 closeouts. SERVPRO project 26-0698 MLD daily field reports December 1–2; other scopes retain their last documented status. December 7 MTD gym fire alarm coordination update. December 7 MTD update on Coastal environmental sampling. December 7 MTD update confirming temporary hallway remediation pause. December 4 Class V package supplied by MTD on December 7. December 7 VTS correspondence, City elevator permit EVC1026-3372 issued November 24 and MTD funding confirmation. December 7 MTD coordination update on Relats Engineering package. December 8 permit record synchronization; City permit card MEC2605440 dated November 10, previously supplied November 16. December 9 confirmed resident notice for the freight elevator shutdown beginning December 18 at 6:00 p.m., together with the supplied City work permit. December 9 MTD confirmation of active Fire Watch coverage hours required by the Fire Marshal. December 10 STONE Boiler #2 estimate request and reconciliation of City correction report BC2628393 dated December 3 and City application BPI2650811 dated November 25. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393. December 11 Bacallao correspondence and City portal upload confirmation; Relats A1.0/A1.1 signed Dec 10. Miami-Dade RER EPS application confirmation Dec 13; ePayment confirmation and Review Summary/Tracking screenshots Dec 14, 2026, 10:37–10:40 AM. December 14 City Civic Access BC2628393 review screenshots.",
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "isLiveSync": false,
-  "notice": "December 9 update: freight elevator shutdown begins Friday, December 18 at 6:00 p.m. and continues through completion and final City inspection. Fire Watch remains active under the Fire Marshal schedule: Monday–Friday 5:00 p.m.–8:00 a.m. and weekends 24 hours. Other project scopes retain their last documented status. Not a live City or Google Drive sync. December 10: Boiler #2 estimate requested; guardrail review and separate corridor electrical intake reconciled from dated City documents. Live City portal status remains unverified. December 10: Coastal assessment received; Board direction and schedule pending. Revised railing file upload confirmed Dec 11; complete resubmittal and issuance pending. On December 11, Chief Joseph Bacallao acknowledged the ELSS extension request for violation FD2025-06502 and referred it to the Fire Marshal and High-Rise Inspector. Fire Alarm FP1126-7824 and Fire Sprinkler FP0826-7612 are confirmed under review. The extension, revised compliance deadline, permit issuance and resolution of prior corrections remain unconfirmed. December 14: Class V CLV-20260370 submitted, upfront fees paid and intake approved; technical review and issuance pending. December 14: guardrail resubmittal received December 11; review due December 28, not permit issuance. December 19: hallway status updated from SERVPRO cleaning reports (Dec 15–16), SERVPRO’s Dec 18 update and Coastal’s final report (Dec 14). See the Dec 23 update for partial results. December 19: stair pressurization updated from Relats’ December 11 preliminary drawings; no permit filed.",
+  "notice": "MTD field update December 24. Confirm service elevator availability with management.",
   "projects": [
     {
       "id": "corridor",
@@ -17,15 +17,15 @@
         "es": "Pasillos en obra · seguimiento por piso"
       },
       "summary": {
-        "en": "Dec 23 · Coastal confirmed temporary clearance only for West and South on floors 2 and 3. North remains pending. SERVPRO reported closeouts on 6, 7, 17, 19 and 20. Written Coastal results are pending and restoration remains open. Floors 4 and 5 need testing after the current work. Penthouse cleaning and testing remain pending. Fire Watch remains active under its existing schedule. Earlier schedules are historical. SERVPRO daily field reports dated December 1 and 2, 2026 (project 26-0698 MLD) report carpet and padding removal, tack strip and nail removal, debris collection, antimicrobial cleaning and encapsulation of affected subfloor areas as 100% complete on Floors 6, 7 and 8. Floor 6 was reported complete December 1; Floor 7 advanced from 35% on December 1 to 100% on December 2; Floor 8 was reported complete December 2. This is completion of the reported scope only, not environmental clearance, drywall completion or final flooring installation. The City application dated November 25, 2026 documents separate electrical intake BPI2650811 under BC2628687 for temporary removal and reinstallation of existing corridor lights, with no new wiring. Electrical trade permit issuance and inspection results remain unverified. Permit BC2628687 was issued November 6; electrical intake BPI2650811 is separate and electrical issuance/inspection remains unverified. Historical pilot record: Air MD performed Floor 2 Side A post-remediation testing on November 16; this historical sampling does not establish current clearance.",
-        "es": "23 dic. · Coastal confirmó la liberación temporal solo en Oeste y Sur de los pisos 2 y 3. Norte sigue pendiente. SERVPRO informó cierres en 6, 7, 17, 19 y 20. Faltan los resultados escritos de Coastal y la restauración. Los pisos 4 y 5 requieren pruebas al terminar los trabajos. En el PH faltan limpieza y pruebas. Fire Watch continúa activo según su horario vigente. Los cronogramas anteriores son históricos. Los reportes diarios de SERVPRO del 1 y 2 de diciembre de 2026 (proyecto 26-0698 MLD) reportan al 100% el retiro de alfombra, padding, tack strips y clavos, retiro de escombros, limpieza antimicrobiana y encapsulación de áreas afectadas del subfloor en los pisos 6, 7 y 8. El piso 6 se reportó completo el 1 de diciembre; el piso 7 pasó del 35% el 1 de diciembre al 100% el 2 de diciembre; el piso 8 se reportó completo el 2 de diciembre. El porcentaje corresponde únicamente al alcance reportado, no al clearance ambiental, drywall o instalación del piso definitivo. La solicitud municipal del 25 de noviembre de 2026 documenta el trámite eléctrico separado BPI2650811 bajo BC2628687 para retiro temporal y reinstalación de luminarias existentes, sin cableado nuevo. La emisión del permiso eléctrico y resultados de inspección siguen sin verificar. El permiso BC2628687 se emitió el 6 de noviembre; BPI2650811 es trámite eléctrico separado y emisión/inspección siguen sin verificar. Registro histórico del piloto: Air MD realizó pruebas posteriores a la remediación del lado A del piso 2 el 16 de noviembre; ese muestreo histórico no establece clearance vigente."
+        "en": "MTD confirmed carpet removal outside containment on Floor 4. Work continues on Floor 5. Coastal tested for temporary stabilization. Written results remain pending for several areas. Only the West and South hallways on Floors 2 and 3 have reported temporary clearance. North remains pending. SERVPRO reported closeouts on 6, 7, 17, 19 and 20. Testing after work on 4 and 5 remains pending. Fire Watch remains active under its existing schedule. Earlier schedules are historical. SERVPRO daily field reports dated December 1 and 2, 2026 (project 26-0698 MLD) report carpet and padding removal, tack strip and nail removal, debris collection, antimicrobial cleaning and encapsulation of affected subfloor areas as 100% complete on Floors 6, 7 and 8. Floor 6 was reported complete December 1; Floor 7 advanced from 35% on December 1 to 100% on December 2; Floor 8 was reported complete December 2. This is completion of the reported scope only, not environmental clearance, drywall completion or final flooring installation. The City application dated November 25, 2026 documents separate electrical intake BPI2650811 under BC2628687 for temporary removal and reinstallation of existing corridor lights, with no new wiring. Electrical trade permit issuance and inspection results remain unverified. Permit BC2628687 was issued November 6; electrical intake BPI2650811 is separate and electrical issuance/inspection remains unverified. Historical pilot record: Air MD performed Floor 2 Side A post-remediation testing on November 16; this historical sampling does not establish current clearance.",
+        "es": "MTD confirmó el retiro de alfombra fuera de la contención en el piso 4. Continúan los trabajos en el piso 5. Coastal hizo pruebas de estabilización temporal. Faltan resultados escritos para varias áreas. Solo se reportó liberación temporal en los pasillos oeste y sur de los pisos 2 y 3. El norte sigue pendiente. SERVPRO reportó cierres en 6, 7, 17, 19 y 20. Faltan pruebas después de las obras en 4 y 5. Fire Watch continúa activo según su horario vigente. Los cronogramas anteriores son históricos. Los reportes diarios de SERVPRO del 1 y 2 de diciembre de 2026 (proyecto 26-0698 MLD) reportan al 100% el retiro de alfombra, padding, tack strips y clavos, retiro de escombros, limpieza antimicrobiana y encapsulación de áreas afectadas del subfloor en los pisos 6, 7 y 8. El piso 6 se reportó completo el 1 de diciembre; el piso 7 pasó del 35% el 1 de diciembre al 100% el 2 de diciembre; el piso 8 se reportó completo el 2 de diciembre. El porcentaje corresponde únicamente al alcance reportado, no al clearance ambiental, drywall o instalación del piso definitivo. La solicitud municipal del 25 de noviembre de 2026 documenta el trámite eléctrico separado BPI2650811 bajo BC2628687 para retiro temporal y reinstalación de luminarias existentes, sin cableado nuevo. La emisión del permiso eléctrico y resultados de inspección siguen sin verificar. El permiso BC2628687 se emitió el 6 de noviembre; BPI2650811 es trámite eléctrico separado y emisión/inspección siguen sin verificar. Registro histórico del piloto: Air MD realizó pruebas posteriores a la remediación del lado A del piso 2 el 16 de noviembre; ese muestreo histórico no establece clearance vigente."
       },
       "next": {
         "en": "Confirm Board direction, Coastal’s technical requirements and supplemental results, and the revised work sequence. Publish the confirmed floor-by-floor schedule after authorizations and coordination. No restart date is confirmed; flooring selection and ordering remain pending.",
         "es": "Confirmar la dirección del Board, los requisitos técnicos y resultados complementarios de Coastal, y la secuencia revisada. Publicar el cronograma confirmado por piso tras las autorizaciones y coordinación. No hay fecha de reanudación confirmada; sigue pendiente la selección y pedido del piso."
       },
       "permit": "BC2628687",
-      "asOf": "2026-12-10"
+      "asOf": "2026-12-24"
     },
     {
       "id": "elevator",
@@ -34,19 +34,19 @@
         "es": "Elevador de servicio y carga"
       },
       "status": {
-        "en": "Shutdown scheduled December 18 at 6:00 p.m. · final City inspection required",
-        "es": "Salida de servicio programada el 18 de diciembre a las 6:00 p. m. · requiere inspección final"
+        "en": "Closeout reported by VTS",
+        "es": "Cierre reportado por VTS"
       },
       "summary": {
-        "en": "The freight elevator is scheduled to be taken out of service Friday, December 18, 2026, at 6:00 p.m. for further refurbishment by Vertical Transportation Services (VTS). It will remain unavailable until the work is complete and it passes the final City of Miami Beach inspection. Permit EVC1026-3372 was issued November 24, 2026, expires May 23, 2027, and lists a job value of $93,294.45. Permit scope includes a new pit inspection station, pit flood device, pit stop switch, governor rope, final limit switch and pit GFCI, plus refurbishment of the governor tail sheave, pit buffer and counterweight buffer.",
-        "es": "El elevador de carga está programado para salir de servicio el viernes 18 de diciembre de 2026 a las 6:00 p. m. para trabajos adicionales de rehabilitación a cargo de Vertical Transportation Services (VTS). Permanecerá fuera de servicio hasta completar los trabajos y aprobar la inspección final de la Ciudad de Miami Beach. El permiso EVC1026-3372 fue emitido el 24 de noviembre de 2026, vence el 23 de mayo de 2027 y registra un valor de trabajo de $93,294.45. El alcance incluye una nueva estación de inspección de foso, dispositivo de inundación, interruptor de parada del foso, cable del gobernador, interruptor de límite final y GFCI en el foso, además de rehabilitación de la polea tensora del gobernador, amortiguador del foso y amortiguador del contrapeso."
+        "en": "VTS reported permit closeout following the December 21 Public Works inspection. Municipal documentation and current service availability remain unverified.",
+        "es": "VTS reportó el cierre del permiso tras la inspección de Obras Públicas del 21 de diciembre. Falta verificar la documentación municipal y la disponibilidad del elevador."
       },
       "next": {
-        "en": "Notify and coordinate all moves and large deliveries before the shutdown. VTS will complete the permitted refurbishment work, then obtain final City of Miami Beach inspection approval before the elevator returns to service. Management will issue the return-to-service notice.",
-        "es": "Notificar y coordinar las mudanzas y entregas grandes antes de la interrupción. VTS completará la rehabilitación permitida y luego obtendrá la aprobación de la inspección final de la Ciudad de Miami Beach antes de devolver el elevador al servicio. La Administración emitirá el aviso de reapertura."
+        "en": "Confirm availability with Building Management before scheduling deliveries.",
+        "es": "Confirme la disponibilidad con la administración antes de programar entregas."
       },
       "permit": "EVC1026-3372",
-      "asOf": "2026-12-09"
+      "asOf": "2026-12-24"
     },
     {
       "id": "lighting",
@@ -497,19 +497,19 @@
         "es": "Barandas de escaleras"
       },
       "status": {
-        "en": "Applied · Under Review · due December 28",
-        "es": "Applied · en revisión · fecha 28 de diciembre"
+        "en": "Approval reported · Permit card pending",
+        "es": "Aprobación reportada · Tarjeta pendiente"
       },
       "summary": {
-        "en": "City Civic Access screenshots dated December 14, 2026 confirm BC2628393 is Applied, with the railings submittal received December 11 and review due December 28. Building Review (Mariela Rancel) and Submittal Version Complete (Anthony Cruz) are Under Review. The portal still displays the earlier complete-set/response narrative corrections and a handrail detailing comment; the date and disposition of the latter comment are not shown. No permit issuance, review approval or installation date is confirmed. Proposed sequence: stairs 1, 2, 3 top-down, one stair and one floor-to-floor segment at a time; reopen daily, maintain required egress, retain existing rails, no on-site hot work; stair 4 excluded. No installation date confirmed.",
-        "es": "Las capturas de Civic Access del 14 de diciembre de 2026 confirman que BC2628393 figura como Applied, con radicación de barandas recibida el 11 de diciembre y revisión prevista para el 28 de diciembre. Building Review (Mariela Rancel) y Submittal Version Complete (Anthony Cruz) están Under Review. El portal mantiene visibles las correcciones de planos completos/narrativa y un comentario sobre detalles de pasamanos; no se muestra fecha ni resolución de este último. No se confirma emisión, aprobación de revisión ni fecha de instalación. Secuencia propuesta: escaleras 1, 2 y 3 de arriba hacia abajo, una escalera y un tramo entre pisos a la vez; reapertura diaria, mantener egreso requerido y barandas existentes, sin trabajo en caliente en sitio; escalera 4 excluida. Sin fecha de instalación confirmada."
+        "en": "MTD reported handrail approval on December 21. Fee payment and the permit card remain pending.",
+        "es": "MTD reportó la aprobación del pasamanos el 21 de diciembre. Quedan pendientes el pago de las tasas y la tarjeta del permiso."
       },
       "next": {
-        "en": "Design team to verify the handrail detail and response narrative against the submitted drawings; track Building and Submittal Version Complete review due December 28. No installation before applicable approvals.",
-        "es": "Verificar con diseño el detalle de pasamanos y narrativa frente a los planos radicados; seguir Building y cierre del ciclo, con fecha de revisión 28 de diciembre. No instalar antes de las aprobaciones aplicables."
+        "en": "Pay the fees and obtain the permit card before installation.",
+        "es": "Pagar las tasas y obtener la tarjeta del permiso antes de la instalación."
       },
       "permit": "BC2628393",
-      "asOf": "2026-12-14"
+      "asOf": "2026-12-21"
     },
     {
       "id": "humidity",
@@ -590,8 +590,8 @@
         "es": "¿Se presentaron los planos de barandas?"
       },
       "answer": {
-        "en": "December 11: City portal confirmed a successful file upload for the matching stair guardrail scope. Relats Engineering’s combined A1.0/A1.1 plans were signed December 10. The screenshot does not show the permit number or filename; BC2628393 is the matching permit in the project tracker. Full resubmittal, response narrative, new review cycle, acceptance and issuance remain unverified. The December 3 failed review remains the last documented outcome. Proposed sequence: stairs 1, 2, 3 top-down, one stair and one floor-to-floor segment at a time; reopen daily, maintain required egress, retain existing rails, no on-site hot work; stair 4 excluded. No installation date confirmed.",
-        "es": "11 de diciembre: el portal municipal confirmó carga exitosa de un archivo para el alcance correspondiente de barandas. Los planos unificados A1.0/A1.1 de Relats Engineering se firmaron el 10 de diciembre. La captura no muestra número de permiso ni nombre de archivo; BC2628393 es el permiso correspondiente del registro del proyecto. No se confirma radicación completa, narrativa, nuevo ciclo, aceptación ni emisión. El ciclo fallido del 3 de diciembre sigue siendo el último resultado documentado. Secuencia propuesta: escaleras 1, 2 y 3 de arriba hacia abajo, una escalera y un tramo entre pisos a la vez; reapertura diaria, mantener egreso requerido y barandas existentes, sin trabajo en caliente en sitio; escalera 4 excluida. Sin fecha de instalación confirmada."
+        "en": "MTD reported handrail approval on December 21. Fee payment and the permit card remain pending.",
+        "es": "MTD reportó la aprobación del pasamanos el 21 de diciembre. Quedan pendientes el pago de las tasas y la tarjeta del permiso."
       }
     },
     {
@@ -670,8 +670,8 @@
         "es": "¿Cuándo estará fuera de servicio el elevador de carga?"
       },
       "answer": {
-        "en": "The freight elevator is scheduled to go out of service Friday, December 18, 2026, at 6:00 p.m. for further refurbishment. It will remain unavailable until the work is complete and it passes the final City of Miami Beach inspection under permit EVC1026-3372. Management will notify residents when it returns to service.",
-        "es": "El elevador de carga está programado para salir de servicio el viernes 18 de diciembre de 2026 a las 6:00 p. m. para trabajos adicionales de rehabilitación. Permanecerá fuera de servicio hasta completar los trabajos y aprobar la inspección final de la Ciudad de Miami Beach bajo el permiso EVC1026-3372. La Administración avisará cuando vuelva a funcionar."
+        "en": "VTS reported permit closeout following the December 21 Public Works inspection. Municipal documentation and current service availability remain unverified.",
+        "es": "VTS reportó el cierre del permiso tras la inspección de Obras Públicas del 21 de diciembre. Falta verificar la documentación municipal y la disponibilidad del elevador."
       }
     },
     {

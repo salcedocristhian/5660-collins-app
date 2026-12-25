@@ -154,26 +154,104 @@ _ch["el-stairs"] = dict(lastUpdated="2026-12-14", source="Relats Engineering ema
     description="Stair pressurization and corridor smoke control: Relats Engineering sent preliminary mechanical and electrical drawings on Dec 11 (15 sheets), as a progress submission still in development. HDC sent preliminary architectural door drawings on Dec 13. No permit filed.",
     nextAction="Complete design coordination; combine the drawing set; coordinate permitting.")
 s3 = apply(copy.deepcopy(s2), _ch)
+# --- Current snapshot: derived from data/hallway-progress.json (the same file "Your hallway" and the Schedule read) ---
+# To update the model after a new report: edit data/hallway-progress.json, then run this script. No per-floor text lives here.
+_HP = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "hallway-progress.json"), encoding="utf-8"))
+_ASOF = _HP["asOf"]
+SRC_R9 = "MTD Hallway Water Damage Baseline Rev 9, Dec 25, 2026"
+_HN = {"West": ("West", "Oeste", "W"), "North": ("North", "Norte", "N"), "South": ("South", "Sur", "S")}
+def _d(x, es=False):
+    y, m, dd = x.split("-"); en_m = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][int(m) - 1]
+    es_m = ["ene.", "feb.", "mar.", "abr.", "may.", "jun.", "jul.", "ago.", "sep.", "oct.", "nov.", "dic."][int(m) - 1]
+    return ("%d %s" % (int(dd), es_m)) if es else ("%s %d" % (en_m, int(dd)))
+_DEF_EN = "Visible growth encapsulated and carpet sealed as interim stabilization. Definitive remediation not started."
+_DEF_ES = "Crecimiento visible encapsulado y alfombra sellada como estabilización provisional. La remediación definitiva no ha iniciado."
+_WAIT_EN = "This floor waits its turn in the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction."
+_WAIT_ES = "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+_c5 = {}
+for _p in _HP["floors"]:
+    _f = _p["floor"]; _sd = {}; _st = {}; _name_es = "Pasillos del Penthouse" if _f == "PH" else "Pasillos del piso " + _f
+    _tc = _p.get("temporaryClearance") or []; _co = _p.get("contractorCloseout"); _pw = _p.get("plannedWork"); _cl = _p.get("cleaned"); _cc = _p.get("containmentComplete")
+    if _cl: _st["emergency"] = "completed"; _sd["emergency"] = _cl
+    if _cc: _st["containment"] = "completed"; _sd["containment"] = _cc
+    if _p.get("airTestAfter"): _sd["testing"] = _p["airTestAfter"]
+    ch = dict(stageDates=_sd, location_es=_name_es, description_es=_DEF_ES, nextAction_es=_WAIT_ES, nextAction=_WAIT_EN)
+    _sum = _p.get("summary")
+    if _p.get("cleared"):
+        ch.update(currentStatus="completed"); _st["testing"] = "completed"
+    elif _tc:
+        ch.update(currentStatus="temp_clear", tourPriority=85, verificationStatus="Coastal text message; PDF report to follow", source="Coastal IEC email and text message, Dec 22, 2026; " + SRC_R9 + ", p. 54")
+        _st.update(cleaning="in_progress", testing="temp_clear")
+    elif _co:
+        ch.update(currentStatus="reported", verificationStatus="reported by SERVPRO; Coastal written result not received", source="SERVPRO Final Remediation Closeout Report 26-0312-MLD, Dec 23, 2026; " + SRC_R9 + ", p. 51")
+        _st["testing"] = "reported"
+    elif _pw or (_cc and not _tc):
+        ch.update(currentStatus="in_progress", tourPriority=80, verificationStatus="reported by SERVPRO", source="SERVPRO 26-0698-MLD field reports, Dec 21-22, 2026; " + SRC_R9 + ", p. 50, 52, 53")
+        if _f == "5": _st["carpet"] = "completed"; _sd["carpet"] = "2026-12-22"
+        if _f == "4": _st.update(carpet="in_progress", cleaning="in_progress"); _sd["carpet"] = "2026-12-21"
+    if _sum:
+        ch.update(description=_sum["en"], description_es=_sum["es"])
+        if "currentStatus" in ch:
+            ch.update(lastUpdated=_co or ("2026-12-22" if _tc else (_pw or {}).get("start") or _ASOF),
+                      nextAction="Coastal's written result; then the floor follows the working schedule." if _co else "Coastal's PDF report and the North hallway result; City wall inspection; then reconstruction of the cleared side and the containment moves to the other side." if _tc else "Complete the scope behind containment, then Coastal's test and the City wall inspection.",
+                      nextAction_es="El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo." if _co else "El PDF de Coastal y el resultado del pasillo Norte; inspección municipal de muros; luego la reconstrucción del lado liberado y la contención pasa al otro lado." if _tc else "Terminar el alcance dentro de la contención; luego la prueba de Coastal y la inspección municipal de muros.")
+    if _p.get("fieldUpdate"):
+        ch.update(lastUpdated=_p["fieldUpdate"], source=ch["source"] + "; MTD field update Dec 24")
+    if _p.get("containmentPending"):
+        ch["description"] += " " + _p["containmentPending"]["en"]; ch["description_es"] += " " + _p["containmentPending"]["es"]
+        ch["nextAction"] = "Fire Marshal decision on opening this floor; then containment, remediation and Coastal's test."; ch["nextAction_es"] = "Decisión del Fire Marshal para abrir este piso; luego contención, remediación y prueba de Coastal."
+    if _p.get("airElevated") and not _cl:
+        ch["nextAction"] = "Emergency cleaning date from SERVPRO; follow-up test by Coastal."; ch["nextAction_es"] = "Fecha de limpieza de emergencia por parte de SERVPRO; prueba de seguimiento de Coastal."
+    if not _sum and _f in ("6", "7", "8"):
+        ch["description_es"] = "Retiro de alfombra, bajo alfombra y listones con tratamiento del subpiso reportado 100% completo (reportes de campo de SERVPRO del 1 y 2 dic.). La remediación de muros no ha iniciado."
+    ch["_stages"] = _st; _c5["hr-f" + _f] = ch
+    if _tc:
+        hs = [_HN[h] for h in _tc]; pend = [_HN[h] for h in ("West", "North", "South") if h not in _tc]
+        _c5["cl-f%sT" % _f] = A("cl-f%sT" % _f, "Coastal environmental findings", "Floor %s %s hallways" % (_f, " and ".join(h[0] for h in hs)), _f, "A,B", ",".join(h[2] for h in hs), "temp_clear",
+            "Temporary remediation clearance confirmed by Coastal on Dec 22 for the %s hallways (text message). The full PDF report is pending." % " and ".join(h[0] for h in hs), "Coastal's PDF report.", ["Coastal PDF report"],
+            "Coastal IEC text message, Dec 22, 2026; " + SRC_R9 + ", p. 54", "Coastal text message; PDF to follow", "highlight", "floor:%s:%s" % (_f, hs[0][2]), 86, "2026-12-22",
+            title="Temporary clearance · Floor %s %s" % (_f, " and ".join(h[0] for h in hs)), title_es="Liberación temporal · Piso %s %s" % (_f, " y ".join(h[1] for h in hs)), location_es="Piso %s, pasillos %s" % (_f, " y ".join(h[1] for h in hs)),
+            description_es="Liberación temporal de remediación confirmada por Coastal el 22 dic. para los pasillos %s (mensaje de texto). El reporte completo en PDF está pendiente." % " y ".join(h[1] for h in hs), nextAction_es="El PDF de Coastal.")
+        for h in pend:
+            _c5["cl-f%s%s" % (_f, h[2])] = A("cl-f%s%s" % (_f, h[2]), "Coastal environmental findings", "Floor %s %s hallway" % (_f, h[0]), _f, "A", h[2], "pending_review",
+                "%s hallway: inspected by Coastal on Dec 21; no result received." % h[0], "Coastal's result for the %s hallway." % h[0], ["Coastal result"], "Coastal IEC email, Dec 22, 2026; " + SRC_R9 + ", p. 54", "result pending", "highlight", "floor:%s:%s" % (_f, h[2]), 60, "2026-12-22",
+                title="%s hallway result pending · Floor %s" % (h[0], _f), title_es="Resultado pendiente del pasillo %s · Piso %s" % (h[1], _f), location_es="Piso %s, pasillo %s" % (_f, h[1]),
+                description_es="Pasillo %s: inspeccionado por Coastal el 21 dic.; sin resultado recibido." % h[1], nextAction_es="El resultado de Coastal para el pasillo %s." % h[1])
+_n = lambda k: sorted((f["floor"] for f in _HP["floors"] if f.get(k)), key=lambda x: (x == "PH", int(x) if x != "PH" else 0))
+_c5["hr-priority"] = dict(currentStatus="reported", lastUpdated="2026-12-23", verificationStatus="reported by SERVPRO", source="SERVPRO reports Dec 15-23, 2026; " + SRC_R9,
+    description="Emergency cleaning: SERVPRO reported %d floors cleaned on Dec 15 and 16 and sent closeouts on Dec 23 for floors %s. Coastal inspected on Dec 21; its written results for those floors have not been received. The Penthouse has no cleaning report." % (len(_n("cleaned")), ", ".join(_n("contractorCloseout"))),
+    description_es="Limpieza de emergencia: SERVPRO reportó %d pisos limpiados el 15 y 16 dic. y envió cierres el 23 dic. para los pisos %s. Coastal inspeccionó el 21 dic.; no se han recibido sus resultados escritos para esos pisos. El Penthouse no tiene reporte de limpieza." % (len(_n("cleaned")), ", ".join(_n("contractorCloseout"))),
+    nextAction="Coastal's written results; Penthouse cleaning date.", nextAction_es="Resultados escritos de Coastal; fecha de limpieza del Penthouse.", title_es="Limpieza de emergencia")
+_c5["hr-carpet"] = dict(lastUpdated="2026-12-24", description="Carpet, pad and tack strip removal: floors 6, 7 and 8 reported complete Dec 1-2; floor 5 complete Dec 22; floor 4 complete outside containment per MTD (about 70% overall reported Dec 21). Floor 21 west hallway remains the priority after the Category 3 result.",
+    description_es="Retiro de alfombra, bajo alfombra y listones: pisos 6, 7 y 8 reportados completos el 1 y 2 dic.; piso 5 completo el 22 dic.; piso 4 completo fuera de la contención según MTD (cerca del 70 % del total al 21 dic.). El pasillo oeste del piso 21 sigue siendo prioridad por el resultado Categoría 3.",
+    quantity="4 of 20 floors reported complete", source="SERVPRO field reports; " + SRC_R9, title_es="Retiro de alfombra")
+s4 = apply(copy.deepcopy(s3), _c5)
+for x in s4:
+    if not x["id"].startswith("hr-f"): continue
+    st = x["stages"]; st.setdefault("emergency", "upcoming"); st.update(x.pop("_stages", {}))
+for snap in (s0, s1, s2, s3):
+    for x in snap:
+        if x["id"].startswith("hr-f"): x["stages"]["emergency"] = "completed" if (snap is s3 and x["floor"] in ("20", "19", "17", "7", "6", "5", "3")) else "upcoming"
 TITLES = {"hr-proposal-a": "Proposal A · additional remediation", "hr-proposal-b": "Proposal B · reconstruction", "hr-priority": "Priority interim intervention", "hr-windows": "West window sealing", "hr-carpet": "Carpet and pad removal",
  "cf-summary": "Air sampling overview", "cf-ph": "Penthouse sampling", "cf-cat3-21": "Category 3 result · Floor 21 West", "cf-cat3-2": "Category 3 result · Floor 2", "cf-cat3-11": "Category 3 result · Floor 11", "cf-meter": "Meter rooms not accessed",
  "cv-system": "Temporary dewatering system (proposed)", "el-alarm": "Fire alarm permit", "el-sprinkler": "Fire sprinkler permit", "el-doors": "Smoke enclosure doors", "el-dampers": "Fire dampers", "el-stairs": "Stair pressurization",
  "el-extension": "ELSS extension request", "el-firewatch": "Fire Watch", "ev-permit": "Elevator repair permit", "ev-shutdown": "Freight elevator shutdown", "ot-guardrails": "Stairway guardrails", "ot-parking": "Parking lot lighting",
  "ot-lighting": "Hallway lighting", "ot-chiller": "Chiller pump replacement", "ot-boiler": "Boiler #2 replacement", "ot-gym": "Gym / Sauna", "ot-planters": "Planter restoration"}
-for snap in (s0, s1, s2, s3):
+for snap in (s0, s1, s2, s3, s4):
     for x in snap:
         t = TITLES.get(x["id"]) or (("Class V · " + x["trackerLabel"]) if x.get("trackerLabel") else None)
         if t: x["title"] = t
-for prev, cur in ((s0, s1), (s1, s2), (s2, s3)):
+for prev, cur in ((s0, s1), (s1, s2), (s2, s3), (s3, s4)):
     pb = {x["id"]: x for x in prev}
     for x in cur: x["previousStatus"] = pb[x["id"]]["currentStatus"] if x["id"] in pb else ""
 out = {
-    "schemaVersion": 1, "generatedAt": "2026-12-18",
-    "notes": "Single source for the Environmental Digital Twin layer in reconstruction.html. Hallway names follow Coastal's report (West, North, South). They are drawn on the existing Relats corridor model as: West = Wing A west arm, North = Wing A north arm, South = Wing B arm, which the app labels East. Confirm the South / Wing B match with the project team.",
-    "statuses": {"completed": {"label": "Completed", "color": "#2e9e6b"}, "in_progress": {"label": "In progress", "color": "#2f7fd6"}, "pending_review": {"label": "Pending approval / review", "color": "#e0a021"}, "critical": {"label": "Critical attention / blocked", "color": "#d64545"}, "upcoming": {"label": "Upcoming / not started", "color": "#c5cbd1"}, "finding": {"label": "Environmental finding", "color": "#8b5cf6"}},
+    "schemaVersion": 1, "generatedAt": "2026-12-25",
+    "notes": "Single source for the Environmental Digital Twin layer in reconstruction.html. Hallway names follow Coastal's report (West, North, South). They are drawn on the existing Relats corridor model as: West = Wing A west arm, North = Wing A north arm, South = Wing B arm. Status through Dec 23 follows MTD's Hallway Water Damage Baseline Rev 9.",
+    "statuses": {"completed": {"label": "Completed", "color": "#2e9e6b"}, "in_progress": {"label": "In progress", "color": "#2f7fd6"}, "pending_review": {"label": "Pending approval / review", "color": "#e0a021"}, "critical": {"label": "Critical attention / blocked", "color": "#d64545"}, "upcoming": {"label": "Upcoming / not started", "color": "#c5cbd1"}, "reported": {"label": "Reported by contractor · Coastal confirmation pending", "color": "#4b5fa8"}, "temp_clear": {"label": "Temporary clearance (Coastal)", "color": "#17a398"}, "finding": {"label": "Environmental finding", "color": "#8b5cf6"}},
     "building": {"floors": FLOORS, "armMap": {"W": "left", "N": "spine", "S": "right", "E": "right"}, "armNames": {"left": "West hallway · Wing A", "spine": "North hallway · Wing A", "right": "South hallway · Wing B"}},
-    "stageOrder": ["containment", "carpet", "drywall", "cleaning", "testing", "reconstruction"],
-    "stageLabels": {"containment": "Containment", "carpet": "Carpet removal", "drywall": "Drywall removal", "cleaning": "Environmental cleaning", "testing": "Independent testing", "reconstruction": "Reconstruction"},
-    "snapshots": [{"id": "2026-12-09", "label": "Dec 9", "title": "Coastal report received", "activities": s0}, {"id": "2026-12-11", "label": "Dec 11", "title": "Dec 11 update", "activities": s1}, {"id": "2026-12-14", "label": "Dec 14", "title": "Previous verified update", "activities": s2}, {"id": "2026-12-18", "label": "Dec 18", "title": "Current", "activities": s3}],
+    "stageOrder": ["emergency", "containment", "carpet", "drywall", "cleaning", "testing", "reconstruction"],
+    "stageLabels": {"emergency": "Emergency cleaning", "containment": "Containment", "carpet": "Carpet removal", "drywall": "Drywall removal", "cleaning": "Environmental cleaning", "testing": "Coastal testing", "reconstruction": "Reconstruction"},
+    "snapshots": [{"id": "2026-12-09", "label": "Dec 9", "title": "Coastal report received", "activities": s0}, {"id": "2026-12-11", "label": "Dec 11", "title": "Dec 11 update", "activities": s1}, {"id": "2026-12-14", "label": "Dec 14", "title": "Previous verified update", "activities": s2}, {"id": "2026-12-18", "label": "Dec 18", "title": "Dec 18 update", "activities": s3}, {"id": "2026-12-25", "label": "Dec 25", "title": "Current", "activities": s4, "dataAsOf": _ASOF}],
 }
 p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "project-state.json")
 from pathlib import Path

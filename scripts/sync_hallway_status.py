@@ -52,6 +52,15 @@ def derive(m, f, cur):
     if f.get('cleared'): pend = (f"cleared by Coastal {en(f['cleared'])}", f"liberado por Coastal el {es(f['cleared'])}")
     elif f.get('airTestAfter'): pend = ('air test taken, result pending', 'prueba de aire tomada, resultado pendiente')
     out = {}
+    if f.get('summary'):  # the summary written for this floor is the card text; the short status line is edited by hand
+        o = {'detail': {'en': f['summary']['en'], 'es': f['summary']['es']}}
+        w = f.get('scheduleWeeks')
+        if w:  # weeks from the start of MTD's working schedule; never calendar dates
+            o['windowText'] = {'en': f"Working schedule: weeks {w[0]}–{w[1]} from the start · dates not confirmed", 'es': f"Cronograma de trabajo: semanas {w[0]}–{w[1]} desde el inicio · fechas sin confirmar"}
+            pw0 = (f.get('plannedWork') or {}).get('start')
+            if pw0 and f.get('containmentComplete'):
+                o['windowText'] = {'en': f"Started {en(pw0)} · working schedule: weeks {w[0]}–{w[1]} · end not confirmed", 'es': f"Inició el {es(pw0)} · cronograma de trabajo: semanas {w[0]}–{w[1]} · fin sin confirmar"}
+        return o
     if c and pw:
         w_en, w_es = work_sentence(pw)
         out['status'] = {'en': f"Cleaned {en(c)} · removal and cleaning work starts {en(pw)}", 'es': f"Limpiado el {es(c)} · retiro y limpieza inician el {es(pw)}"}
@@ -93,7 +102,7 @@ def main():
         cur = r['floors'].get(f['floor'])
         if cur is None: problems.append(f"floor {f['floor']} missing in schedule"); continue
         new = derive(m, f, cur)
-        if 'windowText' not in new and 'windowText' in cur: new['windowText'] = None
+        if 'windowText' not in new and 'windowText' in cur and not f.get('summary'): new['windowText'] = None
         for k, v in new.items():
             if v is None:
                 if k in cur: problems.append(f"floor {f['floor']}: {k} should be removed"); cur.pop(k, None)

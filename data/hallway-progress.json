@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-23",
+ "asOf": "2026-12-25",
  "status": "draft-preview",
  "stages": [
   "inspected",
@@ -24,7 +24,8 @@
   "floorsCleaned": 7,
   "followUpFloors": 8,
   "partialFloors": 2,
-  "contractorCloseouts": 5
+  "contractorCloseouts": 5,
+  "airTestsAfterCleaning": 7
  },
  "floors": [
   {
@@ -43,7 +44,11 @@
    "summary": {
     "en": "West and South were elevated. No cleaning report or follow-up test recorded. SERVPRO cleaning, then testing by Coastal.",
     "es": "Oeste y Sur presentaron niveles elevados. Sin reporte de limpieza ni prueba posterior. Limpieza de SERVPRO y luego prueba de Coastal."
-   }
+   },
+   "scheduleWeeks": [
+    18,
+    21
+   ]
   },
   {
    "floor": "21",
@@ -54,7 +59,15 @@
    "airTestAfter": null,
    "cleared": null,
    "rebuilt": null,
-   "stage": 1
+   "stage": 1,
+   "scheduleWeeks": [
+    18,
+    21
+   ],
+   "summary": {
+    "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal confirmed Category 3 water in the West hallway carpet; that carpet and pad are to be removed and the subfloor disinfected. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+    "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal confirmó agua Categoría 3 en la alfombra del pasillo Oeste; esa alfombra y su bajo alfombra deben retirarse y el subpiso desinfectarse. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+   }
   },
   {
    "floor": "20",
@@ -73,7 +86,11 @@
    "summary": {
     "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
     "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
-   }
+   },
+   "scheduleWeeks": [
+    16,
+    19
+   ]
   },
   {
    "floor": "19",
@@ -92,7 +109,11 @@
    "summary": {
     "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
     "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
-   }
+   },
+   "scheduleWeeks": [
+    15,
+    18
+   ]
   },
   {
    "floor": "18",
@@ -103,7 +124,15 @@
    "airTestAfter": null,
    "cleared": null,
    "rebuilt": null,
-   "stage": 1
+   "stage": 1,
+   "scheduleWeeks": [
+    15,
+    18
+   ],
+   "summary": {
+    "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+    "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+   }
   },
   {
    "floor": "17",
@@ -122,7 +151,11 @@
    "summary": {
     "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
     "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
-   }
+   },
+   "scheduleWeeks": [
+    13,
+    16
+   ]
   },
   {
    "floor": "16",
@@ -133,7 +166,15 @@
    "airTestAfter": null,
    "cleared": null,
    "rebuilt": null,
-   "stage": 1
+   "stage": 1,
+   "scheduleWeeks": [
+    12,
+    15
+   ],
+   "summary": {
+    "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+    "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+   }
   },
   {
    "floor": "15",
@@ -144,7 +185,15 @@
    "airTestAfter": null,
    "cleared": null,
    "rebuilt": null,
-   "stage": 1
+   "stage": 1,
+   "scheduleWeeks": [
+    12,
+    15
+   ],
+   "summary": {
+    "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+    "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+   }
   },
   {
    "floor": "14",
@@ -155,7 +204,15 @@
    "airTestAfter": null,
    "cleared": null,
    "rebuilt": null,
-   "stage": 1
+   "stage": 1,
+   "scheduleWeeks": [
+    10,
+    13
+   ],
+   "summary": {
+    "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+    "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+   }
   },
   {
    "floor": "12",
@@ -166,7 +223,15 @@
    "airTestAfter": null,
    "cleared": null,
    "rebuilt": null,
-   "stage": 1
+   "stage": 1,
+   "scheduleWeeks": [
+    9,
+    12
+   ],
+   "summary": {
+    "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+    "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+   }
   },
   {
    "floor": "11",
@@ -177,7 +242,15 @@
    "airTestAfter": null,
    "cleared": null,
    "rebuilt": null,
-   "stage": 1
+   "stage": 1,
+   "scheduleWeeks": [
+    9,
+    12
+   ],
+   "summary": {
+    "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+    "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+   }
   },
   {
    "floor": "10",
@@ -188,7 +261,15 @@
    "airTestAfter": null,
    "cleared": null,
    "rebuilt": null,
-   "stage": 1
+   "stage": 1,
+   "scheduleWeeks": [
+    7,
+    10
+   ],
+   "summary": {
+    "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+    "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+   }
   },
   {
    "floor": "9",
@@ -199,7 +280,15 @@
    "airTestAfter": null,
    "cleared": null,
    "rebuilt": null,
-   "stage": 1
+   "stage": 1,
+   "scheduleWeeks": [
+    6,
+    9
+   ],
+   "summary": {
+    "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+    "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+   }
   },
   {
    "floor": "8",
@@ -210,7 +299,15 @@
    "airTestAfter": null,
    "cleared": null,
    "rebuilt": null,
-   "stage": 1
+   "stage": 1,
+   "scheduleWeeks": [
+    6,
+    9
+   ],
+   "summary": {
+    "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Carpet removal reported complete on Dec 2. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+    "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Retiro de alfombra reportado completo el 2 dic. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+   }
   },
   {
    "floor": "7",
@@ -229,7 +326,11 @@
    "summary": {
     "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
     "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
-   }
+   },
+   "scheduleWeeks": [
+    4,
+    7
+   ]
   },
   {
    "floor": "6",
@@ -248,7 +349,11 @@
    "summary": {
     "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
     "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
-   }
+   },
+   "scheduleWeeks": [
+    3,
+    6
+   ]
   },
   {
    "floor": "5",
@@ -268,9 +373,18 @@
    },
    "inspectionDate": "2026-12-21",
    "summary": {
-    "en": "Dec 22 · SERVPRO completed carpet and related material removal only. This excludes subfloor treatment. The Dec 21 inspection preceded removal. Complete scope 26-0698, then obtain a new Coastal test.",
-    "es": "22 dic. · SERVPRO completó únicamente el retiro de alfombra y materiales asociados. No incluye el tratamiento del contrapiso. La inspección del 21 fue anterior al retiro. Terminar el alcance 26-0698 y luego realizar una nueva prueba con Coastal."
-   }
+    "en": "SERVPRO reported carpet and related material removal on Dec 22. Work continues. Subfloor treatment remains unconfirmed. Coastal inspected before removal, so another test is needed after the work.",
+    "es": "SERVPRO reportó el retiro de alfombra y materiales asociados el 22 de diciembre. Continúan los trabajos. Falta confirmar el tratamiento del contrapiso. Coastal inspeccionó antes del retiro y se requiere otra prueba al terminar."
+   },
+   "containmentPending": {
+    "en": "No containment yet; to be requested from the Fire Marshal.",
+    "es": "Aún sin contención; se solicitará al Fire Marshal."
+   },
+   "scheduleWeeks": [
+    3,
+    6
+   ],
+   "fieldUpdate": "2026-12-24"
   },
   {
    "floor": "4",
@@ -287,9 +401,15 @@
     "scope": "SERVPRO 26-0698"
    },
    "summary": {
-    "en": "Dec 21 · Carpet removal was complete outside containment. SERVPRO estimated about 70% overall that day. Complete scope 26-0698, then obtain a new Coastal test.",
-    "es": "21 dic. · Se retiró la alfombra fuera de las contenciones. SERVPRO estimó un avance total del 70 % ese día. Terminar el alcance 26-0698 y luego realizar una nueva prueba con Coastal."
-   }
+    "en": "MTD confirmed carpet removal outside the containment areas. SERVPRO reported about 70% removed overall on Dec 21 and cleaning, treatment and encapsulation of the exposed subfloor. The remaining scope and follow-up testing are pending.",
+    "es": "MTD confirmó el retiro de alfombra fuera de las áreas de contención. El 21 de diciembre SERVPRO reportó cerca del 70 % del total retirado y la limpieza, tratamiento y encapsulado del contrapiso expuesto. Faltan trabajos y pruebas de seguimiento."
+   },
+   "containmentComplete": "2026-12-21",
+   "scheduleWeeks": [
+    1,
+    4
+   ],
+   "fieldUpdate": "2026-12-24"
   },
   {
    "floor": "3",
@@ -312,7 +432,11 @@
    "summary": {
     "en": "SERVPRO reported additional work Dec 18. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report.",
     "es": "SERVPRO reportó trabajo adicional el 18 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal."
-   }
+   },
+   "scheduleWeeks": [
+    1,
+    3
+   ]
   },
   {
    "floor": "2",
@@ -337,7 +461,11 @@
    "summary": {
     "en": "SERVPRO reported additional work Dec 17. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report.",
     "es": "SERVPRO reportó trabajo adicional el 17 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal."
-   }
+   },
+   "scheduleWeeks": [
+    1,
+    3
+   ]
   }
  ],
  "followUpTest": {
@@ -358,5 +486,11 @@
   "inspectionDate": "2026-12-21",
   "fullReportReceived": false
  },
- "howToUpdate": "This file is the single place to edit hallway status by floor. After editing, run: python3 scripts/sync_hallway_status.py  (it rewrites the Schedule floor cards and their embedded copy). Run with --check to verify without writing."
+ "howToUpdate": "This file is the single place to edit hallway status by floor. After editing, run: python3 scripts/sync_hallway_status.py  (it rewrites the Schedule floor cards and their embedded copy). Run with --check to verify without writing.",
+ "workingSchedule": {
+  "floorsAtATime": 3,
+  "unit": "weeks from the start",
+  "status": "MTD working schedule; subject to the Fire Marshal, Coastal clearance and inspections",
+  "source": "reconstruction.html rolling schedule, Dec 25, 2026"
+ }
 }

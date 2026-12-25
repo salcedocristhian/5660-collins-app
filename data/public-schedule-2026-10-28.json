@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "source": "Coastal 12/21 inspection and 12/22 communications, SERVPRO field reports and 12/23 closeouts. SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372. December 7 MTD coordination reports Relats package delivery target December 11. December 8 chiller permit record synchronization only; no new construction or inspection dates confirmed. December 10 Boiler #2 estimate request and City guardrail correction report dated December 3; no construction start confirmed. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393. December 11 City portal upload confirmation and Fire Department email; no new construction start or compliance deadline confirmed. December 11 floor selector synchronized with MTD Rev01 pages 3–5 conditional capacity planning; not an authorized schedule. December 14: Class V application CLV-20260370 intake approved; no construction or discharge authorization or start date confirmed. December 14 Civic Access guardrail review due December 28.",
   "isVerifiedCalendar": false,
   "timeline": [
@@ -582,8 +582,8 @@
     }
   ],
   "scheduleNotice": {
-    "en": "Dec 23 · Coastal confirmed temporary clearance only for West and South on floors 2 and 3. North remains pending. SERVPRO reported closeouts on 6, 7, 17, 19 and 20. Written Coastal results are pending and restoration remains open. Floors 4 and 5 need testing after the current work. Penthouse cleaning and testing remain pending.",
-    "es": "23 dic. · Coastal confirmó la liberación temporal solo en Oeste y Sur de los pisos 2 y 3. Norte sigue pendiente. SERVPRO informó cierres en 6, 7, 17, 19 y 20. Faltan los resultados escritos de Coastal y la restauración. Los pisos 4 y 5 requieren pruebas al terminar los trabajos. En el PH faltan limpieza y pruebas."
+    "en": "MTD confirmed carpet removal outside containment on Floor 4. Work continues on Floor 5. Coastal tested for temporary stabilization. Written results remain pending for several areas. Only the West and South hallways on Floors 2 and 3 have reported temporary clearance. North remains pending.",
+    "es": "MTD confirmó el retiro de alfombra fuera de la contención en el piso 4. Continúan los trabajos en el piso 5. Coastal hizo pruebas de estabilización temporal. Faltan resultados escritos para varias áreas. Solo se reportó liberación temporal en los pasillos oeste y sur de los pisos 2 y 3. El norte sigue pendiente."
   },
   "carpetFieldReports": {
     "project": "26-0698 MLD",
@@ -619,12 +619,12 @@
   },
   "version": "20261214-guardrails-review-v32.1",
   "residentFloorSchedule": {
-    "asOf": "2026-12-23",
+    "asOf": "2026-12-25",
     "basis": "Coastal 12/21 inspection and 12/22 communications, SERVPRO field reports and 12/23 closeouts.",
     "authorization": "proposed",
     "notice": {
-      "en": "Dates are planning estimates. Management will confirm access. Dec 23 · Coastal confirmed temporary clearance only for West and South on floors 2 and 3. North remains pending. SERVPRO reported closeouts on 6, 7, 17, 19 and 20. Written Coastal results are pending and restoration remains open. Floors 4 and 5 need testing after the current work. Penthouse cleaning and testing remain pending.",
-      "es": "Las fechas son estimadas. Administración confirmará el acceso. 23 dic. · Coastal confirmó la liberación temporal solo en Oeste y Sur de los pisos 2 y 3. Norte sigue pendiente. SERVPRO informó cierres en 6, 7, 17, 19 y 20. Faltan los resultados escritos de Coastal y la restauración. Los pisos 4 y 5 requieren pruebas al terminar los trabajos. En el PH faltan limpieza y pruebas."
+      "en": "Weeks are counted from the start of MTD’s working schedule (3 floors at a time) and are not calendar dates; the number of floors open at once is subject to the Fire Marshal. Management will confirm access. Dec 23 · Coastal confirmed temporary clearance only for West and South on floors 2 and 3. North remains pending. SERVPRO reported closeouts on 6, 7, 17, 19 and 20. Written Coastal results are pending and restoration remains open. Floors 4 and 5 need testing after the current work. Penthouse cleaning and testing remain pending.",
+      "es": "Las semanas se cuentan desde el inicio del cronograma de trabajo de MTD (3 pisos a la vez) y no son fechas de calendario; el número de pisos abiertos a la vez está sujeto al Fire Marshal. Administración confirmará el acceso. 23 dic. · Coastal confirmó la liberación temporal solo en Oeste y Sur de los pisos 2 y 3. Norte sigue pendiente. SERVPRO informó cierres en 6, 7, 17, 19 y 20. Faltan los resultados escritos de Coastal y la restauración. Los pisos 4 y 5 requieren pruebas al terminar los trabajos. En el PH faltan limpieza y pruebas."
     },
     "drywall": {
       "en": "After written Coastal area clearance, moisture correction, approved rated assembly and required pre-concealment inspections. No separate installation date confirmed.",
@@ -647,7 +647,11 @@
           "en": "SERVPRO reported additional work Dec 17. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report.",
           "es": "SERVPRO reportó trabajo adicional el 17 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal."
         },
-        "priority": null
+        "priority": null,
+        "windowText": {
+          "en": "Working schedule: weeks 1–3 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 1–3 desde el inicio · fechas sin confirmar"
+        }
       },
       "3": {
         "start": "2026-12-14",
@@ -664,6 +668,10 @@
         "priority": {
           "en": "Additional air indicator; West corridor listed for proposed interim controls.",
           "es": "Indicador adicional de aire; pasillo oeste incluido en controles provisionales propuestos."
+        },
+        "windowText": {
+          "en": "Working schedule: weeks 1–3 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 1–3 desde el inicio · fechas sin confirmar"
         }
       },
       "4": {
@@ -675,16 +683,16 @@
           "es": "En curso"
         },
         "detail": {
-          "en": "Dec 21 · Carpet removal was complete outside containment. SERVPRO estimated about 70% overall that day. Complete scope 26-0698, then obtain a new Coastal test.",
-          "es": "21 dic. · Se retiró la alfombra fuera de las contenciones. SERVPRO estimó un avance total del 70 % ese día. Terminar el alcance 26-0698 y luego realizar una nueva prueba con Coastal."
+          "en": "MTD confirmed carpet removal outside the containment areas. SERVPRO reported about 70% removed overall on Dec 21 and cleaning, treatment and encapsulation of the exposed subfloor. The remaining scope and follow-up testing are pending.",
+          "es": "MTD confirmó el retiro de alfombra fuera de las áreas de contención. El 21 de diciembre SERVPRO reportó cerca del 70 % del total retirado y la limpieza, tratamiento y encapsulado del contrapiso expuesto. Faltan trabajos y pruebas de seguimiento."
         },
         "priority": {
           "en": "Surface finding reported; priority corrective evaluation.",
           "es": "Hallazgo superficial reportado; evaluación correctiva prioritaria."
         },
         "windowText": {
-          "en": "Started Dec 21 · end pending",
-          "es": "Inicio el 21 dic. · fin por confirmar"
+          "en": "Started Dec 21 · working schedule: weeks 1–4 · end not confirmed",
+          "es": "Inició el 21 dic. · cronograma de trabajo: semanas 1–4 · fin sin confirmar"
         }
       },
       "5": {
@@ -696,16 +704,16 @@
           "es": "En curso"
         },
         "detail": {
-          "en": "Dec 22 · SERVPRO completed carpet and related material removal only. This excludes subfloor treatment. The Dec 21 inspection preceded removal. Complete scope 26-0698, then obtain a new Coastal test.",
-          "es": "22 dic. · SERVPRO completó únicamente el retiro de alfombra y materiales asociados. No incluye el tratamiento del contrapiso. La inspección del 21 fue anterior al retiro. Terminar el alcance 26-0698 y luego realizar una nueva prueba con Coastal."
+          "en": "SERVPRO reported carpet and related material removal on Dec 22. Work continues. Subfloor treatment remains unconfirmed. Coastal inspected before removal, so another test is needed after the work.",
+          "es": "SERVPRO reportó el retiro de alfombra y materiales asociados el 22 de diciembre. Continúan los trabajos. Falta confirmar el tratamiento del contrapiso. Coastal inspeccionó antes del retiro y se requiere otra prueba al terminar."
         },
         "priority": {
           "en": "South corridor: priority air-count location.",
           "es": "Pasillo sur: ubicación prioritaria por recuento de aire."
         },
         "windowText": {
-          "en": "Started Dec 22 · end pending",
-          "es": "Inicio el 22 dic. · fin por confirmar"
+          "en": "Working schedule: weeks 3–6 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 3–6 desde el inicio · fechas sin confirmar"
         }
       },
       "6": {
@@ -723,6 +731,10 @@
         "priority": {
           "en": "Additional air indicator reported; carpet removal and subfloor treatment reported complete Dec 1, not clearance.",
           "es": "Indicador adicional de aire; retiro de alfombra y tratamiento del contrapiso reportados completos el 1 dic., no equivale a clearance."
+        },
+        "windowText": {
+          "en": "Working schedule: weeks 3–6 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 3–6 desde el inicio · fechas sin confirmar"
         }
       },
       "7": {
@@ -740,6 +752,10 @@
         "priority": {
           "en": "West corridor: priority air-count location; surface finding. Carpet removal and subfloor treatment reported complete Dec 2, not clearance.",
           "es": "Pasillo oeste: ubicación prioritaria por recuento de aire; hallazgo superficial. Retiro de alfombra y tratamiento del contrapiso reportados completos el 2 dic., no equivale a clearance."
+        },
+        "windowText": {
+          "en": "Working schedule: weeks 4–7 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 4–7 desde el inicio · fechas sin confirmar"
         }
       },
       "8": {
@@ -747,16 +763,20 @@
         "end": "2027-03-19",
         "front": "A",
         "status": {
-          "en": "Lower front · proposed sequential work",
-          "es": "Frente inferior · trabajo secuencial propuesto"
+          "en": "Not started · waits its turn",
+          "es": "Sin iniciar · espera su turno"
         },
         "detail": {
-          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
-          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+          "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Carpet removal reported complete on Dec 2. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+          "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Retiro de alfombra reportado completo el 2 dic. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
         },
         "priority": {
           "en": "Carpet removal and subfloor treatment reported complete Dec 2; not environmental clearance.",
           "es": "Retiro de alfombra y tratamiento del contrapiso reportados completos el 2 dic.; no equivale a clearance ambiental."
+        },
+        "windowText": {
+          "en": "Working schedule: weeks 6–9 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 6–9 desde el inicio · fechas sin confirmar"
         }
       },
       "9": {
@@ -764,98 +784,126 @@
         "end": "2027-03-26",
         "front": "A",
         "status": {
-          "en": "Lower front · proposed sequential work",
-          "es": "Frente inferior · trabajo secuencial propuesto"
+          "en": "Not started · waits its turn",
+          "es": "Sin iniciar · espera su turno"
         },
         "detail": {
-          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
-          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+          "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+          "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
         },
-        "priority": null
+        "priority": null,
+        "windowText": {
+          "en": "Working schedule: weeks 6–9 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 6–9 desde el inicio · fechas sin confirmar"
+        }
       },
       "10": {
         "start": "2027-03-22",
         "end": "2027-04-09",
         "front": "A",
         "status": {
-          "en": "Lower front · proposed sequential work",
-          "es": "Frente inferior · trabajo secuencial propuesto"
+          "en": "Not started · waits its turn",
+          "es": "Sin iniciar · espera su turno"
         },
         "detail": {
-          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
-          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+          "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+          "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
         },
-        "priority": null
+        "priority": null,
+        "windowText": {
+          "en": "Working schedule: weeks 7–10 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 7–10 desde el inicio · fechas sin confirmar"
+        }
       },
       "11": {
         "start": "2027-03-29",
         "end": "2027-04-16",
         "front": "A",
         "status": {
-          "en": "Lower front · proposed sequential work",
-          "es": "Frente inferior · trabajo secuencial propuesto"
+          "en": "Not started · waits its turn",
+          "es": "Sin iniciar · espera su turno"
         },
         "detail": {
-          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
-          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+          "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+          "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
         },
-        "priority": null
+        "priority": null,
+        "windowText": {
+          "en": "Working schedule: weeks 9–12 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 9–12 desde el inicio · fechas sin confirmar"
+        }
       },
       "12": {
         "start": "2027-04-12",
         "end": "2027-04-30",
         "front": "A",
         "status": {
-          "en": "Lower front · proposed sequential work",
-          "es": "Frente inferior · trabajo secuencial propuesto"
+          "en": "Not started · waits its turn",
+          "es": "Sin iniciar · espera su turno"
         },
         "detail": {
-          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
-          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+          "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+          "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
         },
-        "priority": null
+        "priority": null,
+        "windowText": {
+          "en": "Working schedule: weeks 9–12 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 9–12 desde el inicio · fechas sin confirmar"
+        }
       },
       "14": {
         "start": "2027-04-19",
         "end": "2027-05-07",
         "front": "A",
         "status": {
-          "en": "Lower front · proposed sequential work",
-          "es": "Frente inferior · trabajo secuencial propuesto"
+          "en": "Not started · waits its turn",
+          "es": "Sin iniciar · espera su turno"
         },
         "detail": {
-          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
-          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+          "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+          "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
         },
-        "priority": null
+        "priority": null,
+        "windowText": {
+          "en": "Working schedule: weeks 10–13 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 10–13 desde el inicio · fechas sin confirmar"
+        }
       },
       "15": {
         "start": "2027-05-03",
         "end": "2027-05-21",
         "front": "A",
         "status": {
-          "en": "Lower front · proposed sequential work",
-          "es": "Frente inferior · trabajo secuencial propuesto"
+          "en": "Not started · waits its turn",
+          "es": "Sin iniciar · espera su turno"
         },
         "detail": {
-          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
-          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+          "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+          "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
         },
-        "priority": null
+        "priority": null,
+        "windowText": {
+          "en": "Working schedule: weeks 12–15 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 12–15 desde el inicio · fechas sin confirmar"
+        }
       },
       "16": {
         "start": "2027-05-10",
         "end": "2027-05-28",
         "front": "A",
         "status": {
-          "en": "Lower front · proposed sequential work",
-          "es": "Frente inferior · trabajo secuencial propuesto"
+          "en": "Not started · waits its turn",
+          "es": "Sin iniciar · espera su turno"
         },
         "detail": {
-          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
-          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+          "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+          "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
         },
-        "priority": null
+        "priority": null,
+        "windowText": {
+          "en": "Working schedule: weeks 12–15 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 12–15 desde el inicio · fechas sin confirmar"
+        }
       },
       "17": {
         "start": "2027-01-25",
@@ -872,6 +920,10 @@
         "priority": {
           "en": "North corridor: priority air-count location and reported surface finding.",
           "es": "Pasillo norte: ubicación prioritaria por recuento de aire y hallazgo superficial reportado."
+        },
+        "windowText": {
+          "en": "Working schedule: weeks 13–16 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 13–16 desde el inicio · fechas sin confirmar"
         }
       },
       "18": {
@@ -879,16 +931,20 @@
         "end": "2027-05-07",
         "front": "B",
         "status": {
-          "en": "Upper front · moisture/readiness release required",
-          "es": "Frente superior · requiere liberación por humedad y preparación"
+          "en": "Not started · waits its turn",
+          "es": "Sin iniciar · espera su turno"
         },
         "detail": {
-          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
-          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+          "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+          "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
         },
         "priority": {
           "en": "West window moisture concern reported; source correction and accepted retest required.",
           "es": "Humedad reportada en ventana oeste; se requiere corregir fuente y repetir prueba con aceptación."
+        },
+        "windowText": {
+          "en": "Working schedule: weeks 15–18 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 15–18 desde el inicio · fechas sin confirmar"
         }
       },
       "19": {
@@ -906,6 +962,10 @@
         "priority": {
           "en": "North corridor: additional air indicator reported.",
           "es": "Pasillo norte: indicador adicional de aire reportado."
+        },
+        "windowText": {
+          "en": "Working schedule: weeks 15–18 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 15–18 desde el inicio · fechas sin confirmar"
         }
       },
       "20": {
@@ -923,6 +983,10 @@
         "priority": {
           "en": "West corridor: priority air-count location and window moisture concern.",
           "es": "Pasillo oeste: ubicación prioritaria por recuento de aire y humedad en ventana."
+        },
+        "windowText": {
+          "en": "Working schedule: weeks 16–19 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 16–19 desde el inicio · fechas sin confirmar"
         }
       },
       "21": {
@@ -930,16 +994,20 @@
         "end": "2027-04-16",
         "front": "B",
         "status": {
-          "en": "Upper front · moisture/readiness release required",
-          "es": "Frente superior · requiere liberación por humedad y preparación"
+          "en": "Not started · waits its turn",
+          "es": "Sin iniciar · espera su turno"
         },
         "detail": {
-          "en": "Remediation requires approved zone scope, notice, containment, cleaning, drying and independent Coastal verification.",
-          "es": "La remediación requiere alcance por zona aprobado, aviso, containment, limpieza, secado y verificación independiente de Coastal."
+          "en": "Inspected by Coastal on Dec 7; the three hallway air samples were normal. Coastal confirmed Category 3 water in the West hallway carpet; that carpet and pad are to be removed and the subfloor disinfected. Coastal reports visible mold on hallway walls on every floor, so this floor also follows the working schedule: containment, remediation, Coastal clearance and City inspection, reconstruction.",
+          "es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal confirmó agua Categoría 3 en la alfombra del pasillo Oeste; esa alfombra y su bajo alfombra deben retirarse y el subpiso desinfectarse. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
         },
         "priority": {
           "en": "West subfloor moisture concern reported; source correction and accepted retest required.",
           "es": "Humedad reportada en contrapiso oeste; se requiere corregir fuente y repetir prueba con aceptación."
+        },
+        "windowText": {
+          "en": "Working schedule: weeks 18–21 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 18–21 desde el inicio · fechas sin confirmar"
         }
       },
       "PH": {
@@ -957,6 +1025,10 @@
         "priority": {
           "en": "Two air samples above Coastal’s reference level, South and West (Coastal final report, Dec 14).",
           "es": "Dos muestras de aire por encima del nivel de referencia de Coastal, Sur y Oeste (reporte final de Coastal, 14 dic.)."
+        },
+        "windowText": {
+          "en": "Working schedule: weeks 18–21 from the start · dates not confirmed",
+          "es": "Cronograma de trabajo: semanas 18–21 desde el inicio · fechas sin confirmar"
         }
       }
     }
