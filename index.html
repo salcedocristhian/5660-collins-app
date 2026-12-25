@@ -62,6 +62,13 @@ button:active,nav a:active{transform:scale(.96)}
 <script src="./assets/premium-motion.js?v=preview20261118" defer></script>
 <link rel="stylesheet" href="./assets/motion.css?v=20261218-m5"><script src="./assets/motion.js?v=20261218-m1" defer></script>
 <link rel="stylesheet" href="./assets/unify.css?v=20261219-m23"><script src="./assets/shell.js?v=20261219-m23" defer></script>
+<style>
+#wind-notice{margin:14px 0 18px;padding:16px 18px;border:1px solid #c3dad4;border-left:4px solid #22645a;border-radius:14px;background:#f3faf7;color:#163f39;font-size:16px;line-height:1.5}
+#wind-notice time{display:block;font-size:13px;font-weight:600;color:#42655d}
+#wind-notice h2{font-size:20px;line-height:1.25;margin:5px 0 10px;color:inherit}
+#wind-notice p{margin:8px 0 0;font:inherit;color:inherit}
+html:lang(es) #wind-notice [lang=en],html:not(:lang(es)) #wind-notice [lang=es]{display:none}
+</style>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="svg-defs">
@@ -94,6 +101,20 @@ button:active,nav a:active{transform:scale(.96)}
 <main id="main" tabindex="-1">
 <section id="tab-updates" class="screen current" data-tab="updates" aria-labelledby="heading-updates">
 <h1 id="heading-updates" data-t="updates">Updates</h1>
+<aside id="wind-notice" role="note">
+  <div lang="en">
+    <time datetime="2026-12-25">December 25, 2026</time>
+    <h2>A note to residents about hallway repairs</h2>
+    <p>We sincerely apologize for the disruption to your Christmas holiday. Strong winds overnight damaged the temporary plastic tubing in the hallways on <strong>floors 3, 5, 6, 8, 10, 12, 14, 21 and PH</strong>.</p>
+    <p>We’re coordinating repairs with building management. Thank you for your patience, especially during this time with family and friends.</p>
+  </div>
+  <div lang="es">
+    <time datetime="2026-12-25">25 de diciembre de 2026</time>
+    <h2>Aviso a los residentes sobre las reparaciones en los pasillos</h2>
+    <p>Les pedimos disculpas por las molestias en plena Navidad. Los fuertes vientos de anoche dañaron los tubos plásticos temporales en los pasillos de los <strong>pisos 3, 5, 6, 8, 10, 12, 14, 21 y PH</strong>.</p>
+    <p>Estamos coordinando las reparaciones con la administración del edificio. Gracias por su paciencia, especialmente en estos días de celebración con sus seres queridos.</p>
+  </div>
+</aside>
 <div class="feature-card" id="featured"><div class="feature-meta"><span data-t="latest">LATEST</span><time id="featureDate">Dec 19</time></div><h2 id="featureTitle">Floors 4 and 5 · hallway work starts Monday, December 21</h2><p id="featureBody">SERVPRO is scheduled to begin hallway work on Floors 4 and 5 on Monday, December 21, 2026 (SERVPRO scope 26-0698). The work includes removing the carpet, pad and baseboards, removing designated drywall and the insulation behind it, HEPA vacuuming, antimicrobial cleaning and encapsulation. Each hallway is worked one half at a time behind a containment barrier. The end date is not confirmed. Daily work hours and any access changes will be communicated by Building Management.</p></div>
 <a id="coastalQuick" onclick="this.href='./coastal.html?report=coastal&amp;lang='+document.documentElement.lang+'#findings'"  style="display:block;padding:16px;border-radius:14px;background:#174842;color:white;margin:12px 0;text-decoration:none;font-weight:600" href="./coastal.html?report=coastal#findings">Coastal · Dec 14 &nbsp; | &nbsp; Key findings / Hallazgos →</a>
 <h2 class="section-heading" data-t="recent">Recent</h2>
