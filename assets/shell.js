@@ -135,12 +135,13 @@
       function draw(){
         var s=es(),t=D.totals,pl=D.floors.filter(function(f){return f.plannedWork}),names=pl.map(function(f){return f.floor}).sort(function(a,b){return a-b}).join(s?' y ':' and ');
         var days=s?['Lun','Mar','Mié','Jue','Vie']:['Mon','Tue','Wed','Thu','Fri'],ST=s?['Inspeccionado','Limpiado','Prueba de aire','Liberado','Reconstruido']:['Inspected','Cleaned','Air tested','Cleared','Rebuilt'];
-        var h='<div class="u-week-k">'+(s?'PASILLOS · SEMANA DEL 21 DE DICIEMBRE':'HALLWAYS · WEEK OF DECEMBER 21')+'</div><h2>'+(s?'Esta semana en los pasillos':'This week in the hallways')+'</h2><div class="u-week-days">';
-        for(var i=0;i<5;i++){h+='<div class="u-day'+(i<4?' on':'')+'"><small>'+days[i]+'</small><b>'+(21+i)+'</b></div>'}
-        h+='</div><div class="u-week-bar"><span>'+(s?'Pisos ':'Floors ')+esc(names)+(s?' · inicia el lunes':' · work starts Monday')+'</span><em>'+(s?'Por confirmar':'To be confirmed')+'</em></div>';
-        h+='<div class="u-week-n">'+(s?'Según el alcance de SERVPRO; la secuencia diaria puede cambiar. Se cierra medio pasillo a la vez con una barrera.':'From SERVPRO\'s scope of work; the daily sequence may change. Half of each hallway is closed off by a barrier at a time.')+'</div>';
-        h+='<div class="u-week-c"><div><b>'+t.floorsCleaned+'</b><span>'+(s?'pisos limpiados':'floors cleaned')+'</span></div><div><b>'+t.airTestsAfterCleaning+'</b><span>'+(s?'pruebas de aire':'air tests after')+'</span></div><div><b>'+pl.length+'</b><span>'+(s?'inician el 21 dic':'start Dec 21')+'</span></div></div>';
-        var cur=sel?String(sel.value).replace(/^Floor\s*/i,''):'',f=D.floors.filter(function(x){return x.floor===cur})[0];
+        var h='<div class="u-week-k">'+(s?'PASILLOS · 23 DIC':'HALLWAYS · DEC 23')+'</div><h2>'+(s?'Seguimiento por piso':'Follow-up by floor')+'</h2><div class="u-week-n">'+(s?'Pisos 4 y 5 en curso. Solo Oeste y Sur de 2 y 3 tienen liberación temporal de Coastal.':'Work continues on 4 and 5. Only West and South on 2 and 3 have temporary clearance from Coastal.')+'</div>';
+        h+='<div class="u-week-c"><div><b>'+t.floorsCleaned+'</b><span>'+(s?'pisos limpiados':'floors cleaned')+'</span></div><div><b>'+t.followUpFloors+'</b><span>'+(s?'pisos con seguimiento':'floors inspected Dec 21')+'</span></div><div><b>'+t.contractorCloseouts+'</b><span>'+(s?'cierres de SERVPRO':'SERVPRO closeouts')+'</span></div></div>';
+
+
+
+        if(f&&f.summary)h+='<div class="u-week-f"><b>'+esc(f.floor)+'</b> · '+esc(f.summary[s?'es':'en'])+'</div>';
+        else var cur=sel?String(sel.value).replace(/^Floor\s*/i,''):'',f=D.floors.filter(function(x){return x.floor===cur})[0];
         if(f){h+='<div class="u-week-f"><div class="u-week-k">'+(f.floor==='PH'?'PENTHOUSE':(s?'PISO ':'FLOOR ')+esc(f.floor))+' · '+(s?'PASO ':'STEP ')+f.stage+(s?' DE 5':' OF 5')+'</div><div class="u-steps">';
           for(var j=0;j<5;j++)h+='<div class="'+(j<f.stage?'on':j===f.stage?'cur':'')+'"><i></i><span>'+ST[j]+(j===f.stage?'<em>'+(s?'sigue':'next')+'</em>':'')+'</span></div>';
           h+='</div></div>'}
@@ -162,7 +163,7 @@
         var sel=d.getElementById('myFloorNumber');if(sel&&sel.value)fl=sel.value;
         var f=D.floors.filter(function(x){return x.floor===fl})[0],b=card.querySelector('b'),sp=card.querySelector('span span');if(!b||!sp)return;
         if(!f){b.textContent=s?'Tu pasillo':'Your hallway';sp.textContent=s?'Qué se encontró, qué se hizo y qué sigue en tu piso':'What was found, what was done and what comes next on your floor';card.setAttribute('href','./coastal.html?lang='+(s?'es':'en'));return}
-        var nm=f.floor==='PH'?'Penthouse':(s?'Piso ':'Floor ')+f.floor,pw=f.plannedWork&&(f.plannedWork.start||f.plannedWork),t;
+        if(f.summary)t=f.summary[s?'es':'en'];else var nm=f.floor==='PH'?'Penthouse':(s?'Piso ':'Floor ')+f.floor,pw=f.plannedWork&&(f.plannedWork.start||f.plannedWork),t;
         if(f.cleaned&&pw)t=s?'Pasillo limpiado el '+dt(f.cleaned,1)+'. Más trabajo desde el '+dt(pw,1)+'.':'Hallway cleaned on '+dt(f.cleaned)+'. More work starts '+dt(pw)+'.';
         else if(f.cleaned)t=s?'Pasillo limpiado el '+dt(f.cleaned,1)+'. Sigue la prueba de aire.':'Hallway cleaned on '+dt(f.cleaned)+'. The air test is next.';
         else if(pw)t=s?'Inspeccionado. El trabajo comienza el '+dt(pw,1)+'.':'Inspected. Hallway work starts '+dt(pw)+'.';

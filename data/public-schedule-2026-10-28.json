@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-19",
-  "source": "SERVPRO December 15–16 cleaning reports and December 18 update to Coastal (floors reported ready for follow-up testing; Floors 4–5 start December 21). SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372. December 7 MTD coordination reports Relats package delivery target December 11. December 8 chiller permit record synchronization only; no new construction or inspection dates confirmed. December 10 Boiler #2 estimate request and City guardrail correction report dated December 3; no construction start confirmed. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393. December 11 City portal upload confirmation and Fire Department email; no new construction start or compliance deadline confirmed. December 11 floor selector synchronized with MTD Rev01 pages 3–5 conditional capacity planning; not an authorized schedule. December 14: Class V application CLV-20260370 intake approved; no construction or discharge authorization or start date confirmed. December 14 Civic Access guardrail review due December 28.",
+  "asOf": "2026-12-23",
+  "source": "Coastal 12/21 inspection and 12/22 communications, SERVPRO field reports and 12/23 closeouts. SERVPRO December 1–2 daily reports and November 30 PM update; dated planning snapshot, not a verified calendar. December 7 MTD report: hallway remediation paused pending Coastal written protocol. December 7 VTS correspondence and City permit EVC1026-3372. December 7 MTD coordination reports Relats package delivery target December 11. December 8 chiller permit record synchronization only; no new construction or inspection dates confirmed. December 10 Boiler #2 estimate request and City guardrail correction report dated December 3; no construction start confirmed. December 10 MTD Board summary and Coastal/SERVPRO coordination; MTD Remediation Execution Plan Rev01 (Dec 10, p. 2), a derivative summary of the Dec 9 Coastal report, not the full laboratory report. December 10 signed Relats railing plans A1.0/A1.1 and December 3 City correction report BC2628393. December 11 City portal upload confirmation and Fire Department email; no new construction start or compliance deadline confirmed. December 11 floor selector synchronized with MTD Rev01 pages 3–5 conditional capacity planning; not an authorized schedule. December 14: Class V application CLV-20260370 intake approved; no construction or discharge authorization or start date confirmed. December 14 Civic Access guardrail review due December 28.",
   "isVerifiedCalendar": false,
   "timeline": [
     {
@@ -62,7 +62,7 @@
       "start": 1,
       "length": 1,
       "group": "pilot",
-      "note": "Historical November pilot. SERVPRO reported its work inside the Floors 2 and 3 containment complete on Dec 18; Coastal follow-up testing requested for Dec 21, not confirmed."
+      "note": "Historical pilot. Dec 23 · Coastal confirmed temporary clearance only for West and South on floors 2 and 3. North remains pending. SERVPRO reported closeouts on 6, 7, 17, 19 and 20. Written Coastal results are pending and restoration remains open. Floors 4 and 5 need testing after the current work. Penthouse cleaning and testing remain pending."
     },
     {
       "name": {
@@ -582,8 +582,8 @@
     }
   ],
   "scheduleNotice": {
-    "en": "Coastal’s hallway assessment (final report December 14) found 9 air samples above its reference level on 8 floors. Those hallways were cleaned first: SERVPRO reported cleaning seven of them on December 15 and 16 (Floors 20, 19, 17 and 7, then 6, 5 and 3). No cleaning report has been received for the Penthouse. SERVPRO has requested Coastal’s follow-up air tests for December 21 on Floors 2, 3, 5, 6, 7, 17, 19 and 20; Coastal has not confirmed the date. SERVPRO’s removal and cleaning work on Floors 4 and 5 is scheduled to start December 21. No hallway is cleared yet. Written results from Coastal and the required inspections come before containment is removed and walls are closed. Drywall, painting and flooring dates are not confirmed. Fire Watch remains active under its existing schedule. Earlier schedules are historical.",
-    "es": "La evaluación de pasillos de Coastal (reporte final del 14 de diciembre) encontró 9 muestras de aire por encima de su nivel de referencia en 8 pisos. Esos pasillos se limpiaron primero: SERVPRO reportó la limpieza de siete de ellos el 15 y 16 de diciembre (pisos 20, 19, 17 y 7, luego 6, 5 y 3). No se ha recibido reporte de limpieza del Penthouse. SERVPRO solicitó a Coastal las pruebas de aire de seguimiento para el 21 de diciembre en los pisos 2, 3, 5, 6, 7, 17, 19 y 20; Coastal no ha confirmado la fecha. El trabajo de retiro y limpieza de SERVPRO en los pisos 4 y 5 está programado para iniciar el 21 de diciembre. Ningún pasillo está liberado todavía. Los resultados escritos de Coastal y las inspecciones requeridas van antes de retirar la contención y cerrar paredes. Las fechas de drywall, pintura y piso no están confirmadas. Fire Watch continúa activo según su horario vigente. Los cronogramas anteriores son históricos."
+    "en": "Dec 23 · Coastal confirmed temporary clearance only for West and South on floors 2 and 3. North remains pending. SERVPRO reported closeouts on 6, 7, 17, 19 and 20. Written Coastal results are pending and restoration remains open. Floors 4 and 5 need testing after the current work. Penthouse cleaning and testing remain pending.",
+    "es": "23 dic. · Coastal confirmó la liberación temporal solo en Oeste y Sur de los pisos 2 y 3. Norte sigue pendiente. SERVPRO informó cierres en 6, 7, 17, 19 y 20. Faltan los resultados escritos de Coastal y la restauración. Los pisos 4 y 5 requieren pruebas al terminar los trabajos. En el PH faltan limpieza y pruebas."
   },
   "carpetFieldReports": {
     "project": "26-0698 MLD",
@@ -619,12 +619,12 @@
   },
   "version": "20261214-guardrails-review-v32.1",
   "residentFloorSchedule": {
-    "asOf": "2026-12-19",
-    "basis": "SERVPRO cleaning reports Dec 15–16 and SERVPRO update Dec 18, 2026; Coastal final report Dec 14, 2026. Planning windows: MTD Hallway Mold Remediation Integrated Execution Plan Rev01, Dec 10, 2026, pp. 3–5; MTD Dec 10 coordination and Dec 1–2 SERVPRO field reports.",
+    "asOf": "2026-12-23",
+    "basis": "Coastal 12/21 inspection and 12/22 communications, SERVPRO field reports and 12/23 closeouts.",
     "authorization": "proposed",
     "notice": {
-      "en": "Planning model only, not a confirmed resident access schedule. Windows for floors not yet started come from the Dec 10 plan and have not been reissued. Reported so far: SERVPRO cleaned seven hallways on Dec 15 and 16, and its work on Floors 4 and 5 is scheduled to start Dec 21. Coastal’s follow-up air tests were requested for Dec 21 and are not confirmed. No hallway is cleared. The freight elevator shutdown was scheduled to begin Dec 18 at 6 PM; its return requires VTS and City release and has no confirmed date.",
-      "es": "Modelo de planificación, no es un calendario confirmado de acceso. Las ventanas de los pisos que no han iniciado vienen del plan del 10 dic. y no se han vuelto a emitir. Reportado hasta ahora: SERVPRO limpió siete pasillos el 15 y 16 dic., y su trabajo en los pisos 4 y 5 está programado para iniciar el 21 dic. Las pruebas de aire de seguimiento de Coastal se solicitaron para el 21 dic. y no están confirmadas. Ningún pasillo está liberado. La salida de servicio del elevador de carga estaba programada desde el 18 dic. a las 6 PM; su retorno requiere liberación de VTS y la Ciudad y no tiene fecha confirmada."
+      "en": "Dates are planning estimates. Management will confirm access. Dec 23 · Coastal confirmed temporary clearance only for West and South on floors 2 and 3. North remains pending. SERVPRO reported closeouts on 6, 7, 17, 19 and 20. Written Coastal results are pending and restoration remains open. Floors 4 and 5 need testing after the current work. Penthouse cleaning and testing remain pending.",
+      "es": "Las fechas son estimadas. Administración confirmará el acceso. 23 dic. · Coastal confirmó la liberación temporal solo en Oeste y Sur de los pisos 2 y 3. Norte sigue pendiente. SERVPRO informó cierres en 6, 7, 17, 19 y 20. Faltan los resultados escritos de Coastal y la restauración. Los pisos 4 y 5 requieren pruebas al terminar los trabajos. En el PH faltan limpieza y pruebas."
     },
     "drywall": {
       "en": "After written Coastal area clearance, moisture correction, approved rated assembly and required pre-concealment inspections. No separate installation date confirmed.",
@@ -640,12 +640,12 @@
         "end": "2027-01-15",
         "front": "A",
         "status": {
-          "en": "Work inside containment reported complete · follow-up air test pending",
-          "es": "Trabajo dentro de la contención reportado completo · prueba de aire de seguimiento pendiente"
+          "en": "Partial",
+          "es": "Parcial"
         },
         "detail": {
-          "en": "SERVPRO reported its work inside the containment complete (Dec 18 update). SERVPRO has requested Coastal’s follow-up air test for Dec 21; Coastal has not confirmed the date. The hallway is not cleared until Coastal reports acceptable results in writing. Historical Floor 2 Side A Air MD sampling on Nov 16 is not current clearance.",
-          "es": "SERVPRO reportó su trabajo dentro de la contención completo (actualización del 18 dic.). SERVPRO solicitó a Coastal la prueba de aire de seguimiento para el 21 dic.; Coastal no ha confirmado la fecha. El pasillo no está liberado hasta que Coastal reporte por escrito resultados aceptables. El muestreo histórico de Air MD del lado A del piso 2 del 16 nov. no constituye liberación vigente."
+          "en": "SERVPRO reported additional work Dec 17. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report.",
+          "es": "SERVPRO reportó trabajo adicional el 17 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal."
         },
         "priority": null
       },
@@ -654,12 +654,12 @@
         "end": "2027-01-15",
         "front": "A",
         "status": {
-          "en": "Hallway cleaned Dec 16 · follow-up air test pending",
-          "es": "Pasillo limpiado el 16 dic. · prueba de aire de seguimiento pendiente"
+          "en": "Partial",
+          "es": "Parcial"
         },
         "detail": {
-          "en": "SERVPRO reported the hallway cleaning complete on Dec 16 and its work inside the containment complete (Dec 18 update). SERVPRO has requested Coastal’s follow-up air test for Dec 21; Coastal has not confirmed the date. The hallway is not cleared until Coastal reports acceptable results in writing.",
-          "es": "SERVPRO reportó la limpieza del pasillo completa el 16 dic. y su trabajo dentro de la contención completo (actualización del 18 dic.). SERVPRO solicitó a Coastal la prueba de aire de seguimiento para el 21 dic.; Coastal no ha confirmado la fecha. El pasillo no está liberado hasta que Coastal reporte por escrito resultados aceptables."
+          "en": "SERVPRO reported additional work Dec 18. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report.",
+          "es": "SERVPRO reportó trabajo adicional el 18 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal."
         },
         "priority": {
           "en": "Additional air indicator; West corridor listed for proposed interim controls.",
@@ -671,20 +671,20 @@
         "end": "2027-02-05",
         "front": "A",
         "status": {
-          "en": "Removal and cleaning scheduled to start Dec 21",
-          "es": "Retiro y limpieza programados para iniciar el 21 dic."
+          "en": "In progress",
+          "es": "En curso"
         },
         "detail": {
-          "en": "SERVPRO is scheduled to start on Dec 21: removal of carpet, pad, baseboards and designated drywall and insulation, followed by cleaning. The work is done one half of the hallway at a time, behind a containment barrier. The end date is not confirmed.",
-          "es": "SERVPRO tiene programado iniciar el 21 dic.: retiro de alfombra, bajo alfombra, zócalos y el drywall y aislamiento designados, seguido de limpieza. El trabajo se hace por mitades del pasillo, detrás de una barrera de contención. La fecha de terminación no está confirmada."
+          "en": "Dec 21 · Carpet removal was complete outside containment. SERVPRO estimated about 70% overall that day. Complete scope 26-0698, then obtain a new Coastal test.",
+          "es": "21 dic. · Se retiró la alfombra fuera de las contenciones. SERVPRO estimó un avance total del 70 % ese día. Terminar el alcance 26-0698 y luego realizar una nueva prueba con Coastal."
         },
         "priority": {
           "en": "Surface finding reported; priority corrective evaluation.",
           "es": "Hallazgo superficial reportado; evaluación correctiva prioritaria."
         },
         "windowText": {
-          "en": "Starts Dec 21, 2026 · end date not confirmed",
-          "es": "Inicia el 21 dic. 2026 · fecha de terminación sin confirmar"
+          "en": "Started Dec 21 · end pending",
+          "es": "Inicio el 21 dic. · fin por confirmar"
         }
       },
       "5": {
@@ -692,20 +692,20 @@
         "end": "2027-02-12",
         "front": "A",
         "status": {
-          "en": "Cleaned Dec 16 · removal and cleaning work starts Dec 21",
-          "es": "Limpiado el 16 dic. · retiro y limpieza inician el 21 dic."
+          "en": "In progress",
+          "es": "En curso"
         },
         "detail": {
-          "en": "SERVPRO reported the hallway cleaning complete on Dec 16. SERVPRO is scheduled to start on Dec 21: removal of carpet, pad, baseboards and designated drywall and insulation, followed by cleaning. The work is done one half of the hallway at a time, behind a containment barrier. The end date is not confirmed. No hallway is cleared until Coastal reports acceptable results in writing.",
-          "es": "SERVPRO reportó la limpieza del pasillo completa el 16 dic. SERVPRO tiene programado iniciar el 21 dic.: retiro de alfombra, bajo alfombra, zócalos y el drywall y aislamiento designados, seguido de limpieza. El trabajo se hace por mitades del pasillo, detrás de una barrera de contención. La fecha de terminación no está confirmada. Ningún pasillo está liberado hasta que Coastal reporte por escrito resultados aceptables."
+          "en": "Dec 22 · SERVPRO completed carpet and related material removal only. This excludes subfloor treatment. The Dec 21 inspection preceded removal. Complete scope 26-0698, then obtain a new Coastal test.",
+          "es": "22 dic. · SERVPRO completó únicamente el retiro de alfombra y materiales asociados. No incluye el tratamiento del contrapiso. La inspección del 21 fue anterior al retiro. Terminar el alcance 26-0698 y luego realizar una nueva prueba con Coastal."
         },
         "priority": {
           "en": "South corridor: priority air-count location.",
           "es": "Pasillo sur: ubicación prioritaria por recuento de aire."
         },
         "windowText": {
-          "en": "Starts Dec 21, 2026 · end date not confirmed",
-          "es": "Inicia el 21 dic. 2026 · fecha de terminación sin confirmar"
+          "en": "Started Dec 22 · end pending",
+          "es": "Inicio el 22 dic. · fin por confirmar"
         }
       },
       "6": {
@@ -713,12 +713,12 @@
         "end": "2027-02-26",
         "front": "A",
         "status": {
-          "en": "Hallway cleaned Dec 16 · follow-up air test pending",
-          "es": "Pasillo limpiado el 16 dic. · prueba de aire de seguimiento pendiente"
+          "en": "SERVPRO closeout · Coastal pending",
+          "es": "Cierre de SERVPRO · falta Coastal"
         },
         "detail": {
-          "en": "SERVPRO reported the hallway cleaning complete on Dec 16. SERVPRO has requested Coastal’s follow-up air test for Dec 21; Coastal has not confirmed the date. The hallway is not cleared until Coastal reports acceptable results in writing.",
-          "es": "SERVPRO reportó la limpieza del pasillo completa el 16 dic. SERVPRO solicitó a Coastal la prueba de aire de seguimiento para el 21 dic.; Coastal no ha confirmado la fecha. El pasillo no está liberado hasta que Coastal reporte por escrito resultados aceptables."
+          "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+          "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
         },
         "priority": {
           "en": "Additional air indicator reported; carpet removal and subfloor treatment reported complete Dec 1, not clearance.",
@@ -730,12 +730,12 @@
         "end": "2027-03-05",
         "front": "A",
         "status": {
-          "en": "Hallway cleaned Dec 15 · follow-up air test pending",
-          "es": "Pasillo limpiado el 15 dic. · prueba de aire de seguimiento pendiente"
+          "en": "SERVPRO closeout · Coastal pending",
+          "es": "Cierre de SERVPRO · falta Coastal"
         },
         "detail": {
-          "en": "SERVPRO reported the hallway cleaning complete on Dec 15. SERVPRO has requested Coastal’s follow-up air test for Dec 21; Coastal has not confirmed the date. The hallway is not cleared until Coastal reports acceptable results in writing.",
-          "es": "SERVPRO reportó la limpieza del pasillo completa el 15 dic. SERVPRO solicitó a Coastal la prueba de aire de seguimiento para el 21 dic.; Coastal no ha confirmado la fecha. El pasillo no está liberado hasta que Coastal reporte por escrito resultados aceptables."
+          "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+          "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
         },
         "priority": {
           "en": "West corridor: priority air-count location; surface finding. Carpet removal and subfloor treatment reported complete Dec 2, not clearance.",
@@ -862,12 +862,12 @@
         "end": "2027-02-12",
         "front": "B",
         "status": {
-          "en": "Hallway cleaned Dec 15 · follow-up air test pending",
-          "es": "Pasillo limpiado el 15 dic. · prueba de aire de seguimiento pendiente"
+          "en": "SERVPRO closeout · Coastal pending",
+          "es": "Cierre de SERVPRO · falta Coastal"
         },
         "detail": {
-          "en": "SERVPRO reported the hallway cleaning complete on Dec 15. SERVPRO has requested Coastal’s follow-up air test for Dec 21; Coastal has not confirmed the date. The hallway is not cleared until Coastal reports acceptable results in writing.",
-          "es": "SERVPRO reportó la limpieza del pasillo completa el 15 dic. SERVPRO solicitó a Coastal la prueba de aire de seguimiento para el 21 dic.; Coastal no ha confirmado la fecha. El pasillo no está liberado hasta que Coastal reporte por escrito resultados aceptables."
+          "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+          "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
         },
         "priority": {
           "en": "North corridor: priority air-count location and reported surface finding.",
@@ -896,12 +896,12 @@
         "end": "2027-03-26",
         "front": "B",
         "status": {
-          "en": "Hallway cleaned Dec 15 · follow-up air test pending",
-          "es": "Pasillo limpiado el 15 dic. · prueba de aire de seguimiento pendiente"
+          "en": "SERVPRO closeout · Coastal pending",
+          "es": "Cierre de SERVPRO · falta Coastal"
         },
         "detail": {
-          "en": "SERVPRO reported the hallway cleaning complete on Dec 15. SERVPRO has requested Coastal’s follow-up air test for Dec 21; Coastal has not confirmed the date. The hallway is not cleared until Coastal reports acceptable results in writing.",
-          "es": "SERVPRO reportó la limpieza del pasillo completa el 15 dic. SERVPRO solicitó a Coastal la prueba de aire de seguimiento para el 21 dic.; Coastal no ha confirmado la fecha. El pasillo no está liberado hasta que Coastal reporte por escrito resultados aceptables."
+          "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+          "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
         },
         "priority": {
           "en": "North corridor: additional air indicator reported.",
@@ -913,12 +913,12 @@
         "end": "2027-03-05",
         "front": "B",
         "status": {
-          "en": "Hallway cleaned Dec 15 · follow-up air test pending",
-          "es": "Pasillo limpiado el 15 dic. · prueba de aire de seguimiento pendiente"
+          "en": "SERVPRO closeout · Coastal pending",
+          "es": "Cierre de SERVPRO · falta Coastal"
         },
         "detail": {
-          "en": "SERVPRO reported the hallway cleaning complete on Dec 15. SERVPRO has requested Coastal’s follow-up air test for Dec 21; Coastal has not confirmed the date. The hallway is not cleared until Coastal reports acceptable results in writing.",
-          "es": "SERVPRO reportó la limpieza del pasillo completa el 15 dic. SERVPRO solicitó a Coastal la prueba de aire de seguimiento para el 21 dic.; Coastal no ha confirmado la fecha. El pasillo no está liberado hasta que Coastal reporte por escrito resultados aceptables."
+          "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+          "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
         },
         "priority": {
           "en": "West corridor: priority air-count location and window moisture concern.",
@@ -947,12 +947,12 @@
         "end": "2027-05-28",
         "front": "B",
         "status": {
-          "en": "No cleaning date reported",
-          "es": "Sin fecha de limpieza reportada"
+          "en": "Pending",
+          "es": "Pendiente"
         },
         "detail": {
-          "en": "Coastal’s final report (Dec 14) includes two air samples above its reference level on this floor (South and West). MTD has not received a cleaning report or date from SERVPRO for the Penthouse and is following up.",
-          "es": "El reporte final de Coastal (14 dic.) incluye dos muestras de aire por encima de su nivel de referencia en este piso (Sur y Oeste). MTD no ha recibido de SERVPRO reporte ni fecha de limpieza del Penthouse y está dando seguimiento."
+          "en": "West and South were elevated. No cleaning report or follow-up test recorded. SERVPRO cleaning, then testing by Coastal.",
+          "es": "Oeste y Sur presentaron niveles elevados. Sin reporte de limpieza ni prueba posterior. Limpieza de SERVPRO y luego prueba de Coastal."
         },
         "priority": {
           "en": "Two air samples above Coastal’s reference level, South and West (Coastal final report, Dec 14).",

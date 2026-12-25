@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": "20261214-guardrails-review-v32.1",
-  "publishedAt": "2026-12-22",
+  "publishedAt": "2026-12-23",
   "approvalStatus": "draft",
   "approvalNote": "December 9 resident update: freight elevator shutdown confirmed for Friday, December 18, 2026 at 6:00 p.m. under City permit EVC1026-3372; return to service requires completion and final City of Miami Beach inspection. Fire Watch coverage confirmed active per Fire Marshal requirement: Monday–Friday 5:00 p.m.–8:00 a.m. and 24-hour coverage on weekends. No push notification sent. December 10 PM-authorized publication of Boiler #2 coordination and documented permit reconciliation; no resident push sent. Dec 10: MTD project-status information only; Board approval of the resident notice and new work remains pending. No push sent. December 11: PM-authorized informational permit updates; no Board-approved resident notice or push notification implied. December 14 Class V: informational update based on County portal and payment confirmation; not issuance or discharge authorization. December 14 guardrail review reconciliation from City portal; no push notification sent. December 19: MTD project-status update based on SERVPRO reports (Dec 15–16 and Dec 18) and Coastal’s final report (Dec 14); not a Board-approved resident notice. No push notification sent. December 19: stair pressurization status from Relats’ December 11 email and HDC’s December 13 email; informational, not a Board-approved resident notice. No push sent. December 19: Floors 4–5 start notice from SERVPRO’s December 18 update and scope 26-0698; informational, not a Board-approved resident notice; Building Management’s own notice to those floors is still required. No push sent. December 22: PM-authorized informational updates for December 21 field progress and VTS reported closeout; no push notification or independent municipal closeout verification.",
   "property": {
@@ -10,6 +10,25 @@
     "managementEmail": "Manager@5660condo.com"
   },
   "notices": [
+    {
+      "id": "hallway-followup-20261223",
+      "date": "2026-12-23",
+      "category": "construction",
+      "priority": "important",
+      "projectId": "corridor",
+      "title": {
+        "en": "Hallways · follow-up by floor",
+        "es": "Pasillos · seguimiento por piso"
+      },
+      "message": {
+        "en": "Dec 23 · Coastal confirmed temporary clearance only for West and South on floors 2 and 3. North remains pending. SERVPRO reported closeouts on 6, 7, 17, 19 and 20. Written Coastal results are pending and restoration remains open. Floors 4 and 5 need testing after the current work. Penthouse cleaning and testing remain pending.",
+        "es": "23 dic. · Coastal confirmó la liberación temporal solo en Oeste y Sur de los pisos 2 y 3. Norte sigue pendiente. SERVPRO informó cierres en 6, 7, 17, 19 y 20. Faltan los resultados escritos de Coastal y la restauración. Los pisos 4 y 5 requieren pruebas al terminar los trabajos. En el PH faltan limpieza y pruebas."
+      },
+      "residentAction": {
+        "en": "Follow Building Management access and safety instructions.",
+        "es": "Siga las instrucciones de acceso y seguridad de Administración."
+      }
+    },
     {
       "id": "jensen-site-visit-2026-12-21",
       "date": "2026-12-21",
@@ -795,8 +814,8 @@
         "es": "Remediación y restauración de pasillos"
       },
       "summary": {
-        "en": "On December 21, SERVPRO completed carpet removal outside the designated containment areas on Floor 4; work continues on Floor 5 on December 22. Coastal Environmental conducted follow-up air quality testing on Floors 3, 5, 6, 7, 17, 19 and 20 to evaluate temporary stabilization. SERVPRO also reported completion of remediation inside designated containment areas on Floors 2 and 3, ready for independent verification. Written results are expected by the end of December 22; clearance remains pending. Required inspections and written clearance must precede applicable containment removal and reconstruction. Management will communicate access instructions.",
-        "es": "El 21 de diciembre SERVPRO completó el retiro de alfombra fuera de las áreas de contención designadas del piso 4; los trabajos continúan en el piso 5 el 22 de diciembre. Coastal Environmental realizó pruebas de seguimiento de calidad del aire en los pisos 3, 5, 6, 7, 17, 19 y 20 para evaluar la estabilización temporal. SERVPRO también reportó la finalización de la remediación dentro de las áreas de contención designadas de los pisos 2 y 3, listas para verificación independiente. Se esperan resultados escritos al final del 22 de diciembre; la liberación sigue pendiente. Las inspecciones requeridas y la liberación escrita deben preceder el retiro de contención y la reconstrucción que correspondan. Administración comunicará las instrucciones de acceso."
+        "en": "Dec 23 · Coastal confirmed temporary clearance only for West and South on floors 2 and 3. North remains pending. SERVPRO reported closeouts on 6, 7, 17, 19 and 20. Written Coastal results are pending and restoration remains open. Floors 4 and 5 need testing after the current work. Penthouse cleaning and testing remain pending.",
+        "es": "23 dic. · Coastal confirmó la liberación temporal solo en Oeste y Sur de los pisos 2 y 3. Norte sigue pendiente. SERVPRO informó cierres en 6, 7, 17, 19 y 20. Faltan los resultados escritos de Coastal y la restauración. Los pisos 4 y 5 requieren pruebas al terminar los trabajos. En el PH faltan limpieza y pruebas."
       }
     },
     {
@@ -1020,8 +1039,8 @@
         "es": "¿Por qué cambia la secuencia de trabajo en los pasillos?"
       },
       "answer": {
-        "en": "On December 21, SERVPRO completed carpet removal outside the designated containment areas on Floor 4; work continues on Floor 5 on December 22. Coastal Environmental conducted follow-up air quality testing on Floors 3, 5, 6, 7, 17, 19 and 20 to evaluate temporary stabilization. SERVPRO also reported completion of remediation inside designated containment areas on Floors 2 and 3, ready for independent verification. Written results are expected by the end of December 22; clearance remains pending. Required inspections and written clearance must precede applicable containment removal and reconstruction. Management will communicate access instructions.",
-        "es": "El 21 de diciembre SERVPRO completó el retiro de alfombra fuera de las áreas de contención designadas del piso 4; los trabajos continúan en el piso 5 el 22 de diciembre. Coastal Environmental realizó pruebas de seguimiento de calidad del aire en los pisos 3, 5, 6, 7, 17, 19 y 20 para evaluar la estabilización temporal. SERVPRO también reportó la finalización de la remediación dentro de las áreas de contención designadas de los pisos 2 y 3, listas para verificación independiente. Se esperan resultados escritos al final del 22 de diciembre; la liberación sigue pendiente. Las inspecciones requeridas y la liberación escrita deben preceder el retiro de contención y la reconstrucción que correspondan. Administración comunicará las instrucciones de acceso."
+        "en": "The sequence depends on the results for each hallway. Dec 23 · Coastal confirmed temporary clearance only for West and South on floors 2 and 3. North remains pending. SERVPRO reported closeouts on 6, 7, 17, 19 and 20. Written Coastal results are pending and restoration remains open. Floors 4 and 5 need testing after the current work. Penthouse cleaning and testing remain pending.",
+        "es": "La secuencia depende de los resultados de cada pasillo. 23 dic. · Coastal confirmó la liberación temporal solo en Oeste y Sur de los pisos 2 y 3. Norte sigue pendiente. SERVPRO informó cierres en 6, 7, 17, 19 y 20. Faltan los resultados escritos de Coastal y la restauración. Los pisos 4 y 5 requieren pruebas al terminar los trabajos. En el PH faltan limpieza y pruebas."
       }
     },
     {

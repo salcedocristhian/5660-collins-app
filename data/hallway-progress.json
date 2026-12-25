@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "asOf": "2026-12-19",
+ "asOf": "2026-12-23",
  "status": "draft-preview",
  "stages": [
   "inspected",
@@ -13,7 +13,7 @@
   "inspection": "Coastal IEC, Report of Limited Moisture and Mold Assessment, 2026-12-14",
   "cleaning": "SERVPRO Team Hrbek-Iglesias, Remediation Reports, project 26-0312-MLD, 2026-12-15 and 2026-12-16",
   "planned": "SERVPRO Scope of Work 26-0698",
-  "followUpTest": "SERVPRO update to Coastal, 2026-12-18"
+  "followUpTest": "Coastal 12/21 inspection and 12/22 communications, SERVPRO field reports and 12/23 closeouts."
  },
  "totals": {
   "floors": 20,
@@ -22,7 +22,9 @@
   "airElevated": 9,
   "floorsElevated": 8,
   "floorsCleaned": 7,
-  "airTestsAfterCleaning": 0
+  "followUpFloors": 8,
+  "partialFloors": 2,
+  "contractorCloseouts": 5
  },
  "floors": [
   {
@@ -37,7 +39,11 @@
    "airTestAfter": null,
    "cleared": null,
    "rebuilt": null,
-   "stage": 1
+   "stage": 1,
+   "summary": {
+    "en": "West and South were elevated. No cleaning report or follow-up test recorded. SERVPRO cleaning, then testing by Coastal.",
+    "es": "Oeste y Sur presentaron niveles elevados. Sin reporte de limpieza ni prueba posterior. Limpieza de SERVPRO y luego prueba de Coastal."
+   }
   },
   {
    "floor": "21",
@@ -58,10 +64,16 @@
    ],
    "airSamples": 3,
    "cleaned": "2026-12-15",
-   "airTestAfter": null,
+   "airTestAfter": "2026-12-21",
    "cleared": null,
    "rebuilt": null,
-   "stage": 2
+   "stage": 3,
+   "contractorCloseout": "2026-12-23",
+   "inspectionDate": "2026-12-21",
+   "summary": {
+    "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+    "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
+   }
   },
   {
    "floor": "19",
@@ -71,10 +83,16 @@
    ],
    "airSamples": 3,
    "cleaned": "2026-12-15",
-   "airTestAfter": null,
+   "airTestAfter": "2026-12-21",
    "cleared": null,
    "rebuilt": null,
-   "stage": 2
+   "stage": 3,
+   "contractorCloseout": "2026-12-23",
+   "inspectionDate": "2026-12-21",
+   "summary": {
+    "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+    "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
+   }
   },
   {
    "floor": "18",
@@ -95,10 +113,16 @@
    ],
    "airSamples": 3,
    "cleaned": "2026-12-15",
-   "airTestAfter": null,
+   "airTestAfter": "2026-12-21",
    "cleared": null,
    "rebuilt": null,
-   "stage": 2
+   "stage": 3,
+   "contractorCloseout": "2026-12-23",
+   "inspectionDate": "2026-12-21",
+   "summary": {
+    "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+    "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
+   }
   },
   {
    "floor": "16",
@@ -196,10 +220,16 @@
    ],
    "airSamples": 3,
    "cleaned": "2026-12-15",
-   "airTestAfter": null,
+   "airTestAfter": "2026-12-21",
    "cleared": null,
    "rebuilt": null,
-   "stage": 2
+   "stage": 3,
+   "contractorCloseout": "2026-12-23",
+   "inspectionDate": "2026-12-21",
+   "summary": {
+    "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+    "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
+   }
   },
   {
    "floor": "6",
@@ -209,10 +239,16 @@
    ],
    "airSamples": 3,
    "cleaned": "2026-12-16",
-   "airTestAfter": null,
+   "airTestAfter": "2026-12-21",
    "cleared": null,
    "rebuilt": null,
-   "stage": 2
+   "stage": 3,
+   "contractorCloseout": "2026-12-23",
+   "inspectionDate": "2026-12-21",
+   "summary": {
+    "en": "After the Dec 21 inspection, SERVPRO reported clearance and equipment removal on Dec 23. Restoration remains open. Await written confirmation from Coastal.",
+    "es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal."
+   }
   },
   {
    "floor": "5",
@@ -227,8 +263,13 @@
    "rebuilt": null,
    "stage": 2,
    "plannedWork": {
-    "start": "2026-12-21",
+    "start": "2026-12-22",
     "scope": "SERVPRO 26-0698"
+   },
+   "inspectionDate": "2026-12-21",
+   "summary": {
+    "en": "Dec 22 · SERVPRO completed carpet and related material removal only. This excludes subfloor treatment. The Dec 21 inspection preceded removal. Complete scope 26-0698, then obtain a new Coastal test.",
+    "es": "22 dic. · SERVPRO completó únicamente el retiro de alfombra y materiales asociados. No incluye el tratamiento del contrapiso. La inspección del 21 fue anterior al retiro. Terminar el alcance 26-0698 y luego realizar una nueva prueba con Coastal."
    }
   },
   {
@@ -240,10 +281,14 @@
    "airTestAfter": null,
    "cleared": null,
    "rebuilt": null,
-   "stage": 1,
+   "stage": 2,
    "plannedWork": {
     "start": "2026-12-21",
     "scope": "SERVPRO 26-0698"
+   },
+   "summary": {
+    "en": "Dec 21 · Carpet removal was complete outside containment. SERVPRO estimated about 70% overall that day. Complete scope 26-0698, then obtain a new Coastal test.",
+    "es": "21 dic. · Se retiró la alfombra fuera de las contenciones. SERVPRO estimó un avance total del 70 % ese día. Terminar el alcance 26-0698 y luego realizar una nueva prueba con Coastal."
    }
   },
   {
@@ -254,11 +299,20 @@
    ],
    "airSamples": 3,
    "cleaned": "2026-12-16",
-   "airTestAfter": null,
+   "airTestAfter": "2026-12-21",
    "cleared": null,
    "rebuilt": null,
-   "stage": 2,
-   "containmentComplete": "2026-12-18"
+   "stage": 3,
+   "containmentComplete": "2026-12-18",
+   "temporaryClearance": [
+    "West",
+    "South"
+   ],
+   "inspectionDate": "2026-12-21",
+   "summary": {
+    "en": "SERVPRO reported additional work Dec 18. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report.",
+    "es": "SERVPRO reportó trabajo adicional el 18 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal."
+   }
   },
   {
    "floor": "2",
@@ -266,14 +320,23 @@
    "airElevated": [],
    "airSamples": 3,
    "cleaned": null,
-   "airTestAfter": null,
+   "airTestAfter": "2026-12-21",
    "cleared": null,
    "rebuilt": null,
-   "stage": 1,
+   "stage": 3,
    "containmentComplete": "2026-12-18",
    "note": {
     "en": "Historical Floor 2 Side A Air MD sampling on Nov 16 is not current clearance.",
     "es": "El muestreo histórico de Air MD del lado A del piso 2 del 16 nov. no constituye liberación vigente."
+   },
+   "temporaryClearance": [
+    "West",
+    "South"
+   ],
+   "inspectionDate": "2026-12-21",
+   "summary": {
+    "en": "SERVPRO reported additional work Dec 17. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report.",
+    "es": "SERVPRO reportó trabajo adicional el 17 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal."
    }
   }
  ],
@@ -281,7 +344,7 @@
   "requestedFor": "2026-12-21",
   "requestedBy": "SERVPRO",
   "requestedOn": "2026-12-18",
-  "confirmed": false,
+  "confirmed": true,
   "floors": [
    "2",
    "3",
@@ -291,7 +354,9 @@
    "17",
    "19",
    "20"
-  ]
+  ],
+  "inspectionDate": "2026-12-21",
+  "fullReportReceived": false
  },
  "howToUpdate": "This file is the single place to edit hallway status by floor. After editing, run: python3 scripts/sync_hallway_status.py  (it rewrites the Schedule floor cards and their embedded copy). Run with --check to verify without writing."
 }
