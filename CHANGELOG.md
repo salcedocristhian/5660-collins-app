@@ -1,5 +1,24 @@
 # Changelog
 
+## December 28, 2026 — Progress simplified to three views; Stairs view added
+- Progress now has three options: Hallway Remediation, Storm Drains and Stair Pressurization. The 3D model fills the screen. One toolbar sits over the model (Tour, Floor, Details); every other menu is folded into Details. The "Your hallway" link moved into Details.
+- Hallway Remediation: one Tour button. It opens with what changed and then plays the Rev 10 story on the resident's floor. Scheduled / Accomplished is a switch inside Details.
+- Stair Pressurization (new, same 3D model, `assets/stairs.js`, loaded only when opened): Stairs 1, 2 and 3 built with real flights and landings from the riser counts on sheet A1.1 (Relats, signed Dec 10, 2026). Two layers: Pressurization (Stairs 2 and 3, supply fans, relief, corridor exhaust; sheets M-1.0 to M-5.0 signed Dec 23, 2026) and Guardrail infill (permit BC2628393, status read from `data/permits.json`). Six-scene tour of 75 seconds with play, previous, next, replay, scrub and speed. Everything is labelled as design illustration.
+- Engineering data is in `data/stairs-v1.json` (sources, revisions, confidence, open items). Floor heights are normalised to the model; fan, duct and damper positions are schematic and say so. No photographs, PDFs or downloads in 3D.
+- Flags: `reconstruction.html?focus=0` restores the previous layout; `?stairs=0` turns the Stairs view off. If the Stairs module or its data fail to load, the hallway model keeps working.
+- Public copy: the Stairs data names the engineering firm, sheet and date only. Engineer names, licence numbers and the internal list of open engineering questions are kept out of the site.
+- Desktop: the floor card in Hallway Remediation now opens as a one-line chip, as on phones.
+- Not changed: Storm Drains content, the Permits tab text for stair pressurization (still dated Dec 11), Schedule, Budget.
+
+## December 28, 2026 — Guided tour of the Hallway Environmental Record, Rev 10
+- Guided tour rebuilt as a seven-scene story of about 90 seconds on the existing 3D model: overview, what Coastal found, one floor, its evidence, the work SERVPRO reported, clearance, what is next. Every figure, floor list and checklist is computed from the data. "What's changed" is unchanged. New "My floor" tour (about 50 seconds) for the resident's floor.
+- Accomplished view, on the chosen floor: wood tone where carpet removal is reported, a white veil where containment is reported, three boxes where air scrubbers are reported in place. Shown only where a report says so; the position inside the hallway is schematic and the legend says it.
+- Floors with elevated samples, and later the floors with a clearance result, stay lit while the rest of the building fades.
+- Floor cards and the tour link to the record: "View supporting evidence · Rev 10, pages X–Y". The last scene lists the report revisions. No photographs were added to the model; they remain in Your hallway.
+- Data: `data/hallway-report.json` now holds the Rev 10 page range of each floor and the revision list. `data/hallway-progress.json` adds the first half reported complete on floors 2 and 3 and the cleaning closeout of floor 5 (SERVPRO reports dated December 23, received December 25). `scripts/build_project_state.py` carries them into the model. For Rev 11: edit those two files and run the two scripts.
+- Dates in the Accomplished view follow the language (Spanish: "28 dic. 2026").
+- Service worker cache name refreshed.
+
 ## December 25, 2026 — Scheduled vs Accomplished on the building model
 - Bilingual Christmas intro and December 24 field update. VTS closeout and handrail approval are reported by the project team, pending municipal documentation.
 - The existing 3D model in Progress now has two views: **Scheduled** and **Accomplished**. No new page; the trial page `hallways-3d.html` is removed.

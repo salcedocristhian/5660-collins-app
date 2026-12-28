@@ -204,6 +204,10 @@ for _p in _HP["floors"]:
         ch["nextAction"] = "Emergency cleaning date from SERVPRO; follow-up test by Coastal."; ch["nextAction_es"] = "Fecha de limpieza de emergencia por parte de SERVPRO; prueba de seguimiento de Coastal."
     if not _sum and _f in ("6", "7", "8"):
         ch["description_es"] = "Retiro de alfombra, bajo alfombra y listones con tratamiento del subpiso reportado 100% completo (reportes de campo de SERVPRO del 1 y 2 dic.). La remediación de muros no ha iniciado."
+    if _p.get("firstHalfComplete"): _st["drywall"] = "in_progress"; _sd["drywall"] = _p["firstHalfComplete"]; ch["firstHalf"] = _p["firstHalfComplete"]
+    if _p.get("cleaningCloseout"): _st["testing"] = "reported"; _sd["testing"] = _p["cleaningCloseout"]
+    ch["airElevated"] = list(_p.get("airElevated") or [])
+    ch["scrubbers"] = bool((_cl or _cc) and not _co)   # air scrubbers reported in place; removed on the closeout floors
     ch["_stages"] = _st; _c5["hr-f" + _f] = ch
     if _tc:
         hs = [_HN[h] for h in _tc]; pend = [_HN[h] for h in ("West", "North", "South") if h not in _tc]
@@ -245,7 +249,9 @@ for prev, cur in ((s0, s1), (s1, s2), (s2, s3), (s3, s4)):
     pb = {x["id"]: x for x in prev}
     for x in cur: x["previousStatus"] = pb[x["id"]]["currentStatus"] if x["id"] in pb else ""
 out = {
-    "schemaVersion": 1, "generatedAt": "2026-12-25",
+    "schemaVersion": 1, "generatedAt": "2026-12-28",
+    "record": {k: v for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "hallway-report.json"), encoding="utf-8"))["report"].items() if k in ("title", "rev", "sheets", "revisionDate", "viewUrl", "floorPages", "revisions")},
+    "hallwayTotals": _HP["totals"],
     "notes": "Single source for the Environmental Digital Twin layer in reconstruction.html. Hallway names follow Coastal's report (West, North, South). They are drawn on the existing Relats corridor model as: West = Wing A west arm, North = Wing A north arm, South = Wing B arm. Status through Dec 23 follows MTD's Hallway Water Damage Baseline Rev 9.",
     "statuses": {"completed": {"label": "Completed", "color": "#2e9e6b"}, "in_progress": {"label": "In progress", "color": "#2f7fd6"}, "pending_review": {"label": "Pending approval / review", "color": "#e0a021"}, "critical": {"label": "Critical attention / blocked", "color": "#d64545"}, "upcoming": {"label": "Upcoming / not started", "color": "#c5cbd1"}, "reported": {"label": "Reported by contractor · Coastal confirmation pending", "color": "#4b5fa8"}, "temp_clear": {"label": "Temporary clearance (Coastal)", "color": "#17a398"}, "finding": {"label": "Environmental finding", "color": "#8b5cf6"}},
     "building": {"floors": FLOORS, "armMap": {"W": "left", "N": "spine", "S": "right", "E": "right"}, "armNames": {"left": "West hallway · Wing A", "spine": "North hallway · Wing A", "right": "South hallway · Wing B"}},

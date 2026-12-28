@@ -131,7 +131,7 @@
       "group": "issued",
       "scope": "Hallway remediation / drywall",
       "number": "BC2628687",
-      "status": "Issued Nov 6 · Reinspection required",
+      "status": "Issued November 6 · Reinspection required",
       "next": "Coordinate three reinspections",
       "bond": "Yes",
       "duration": "Rolling schedule by floor, subject to approvals and inspections.",
@@ -169,7 +169,7 @@
       "group": "issued",
       "scope": "Service / freight elevator · permanent repairs",
       "number": "EVC1026-3372",
-      "status": "Finaled · Dec 22, 2026",
+      "status": "Issued November 24 · Finaled December 22, 2026",
       "next": "Final inspection passed",
       "duration": "Shutdown began December 18 · return to service unverified",
       "completion": "Finaled Dec 22, 2026",
@@ -177,7 +177,7 @@
       "asOf": "2026-12-28",
       "es": {
         "scope": "Elevador de servicio y carga · reparaciones permanentes",
-        "status": "Cerrado el 22 dic. de 2026",
+        "status": "Emitido el 24 nov. · Cerrado el 22 dic. de 2026",
         "next": "Inspección final aprobada",
         "note": "La Ciudad aprobó la inspección EVI-941703-2026 y cerró el permiso el 22 de diciembre. Consultar la disponibilidad del elevador con la administración."
       }

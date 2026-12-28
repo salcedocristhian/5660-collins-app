@@ -1,6 +1,137 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-25",
+ "generatedAt": "2026-12-28",
+ "record": {
+  "title": "Hallway Environmental Record",
+  "rev": "10",
+  "sheets": 66,
+  "revisionDate": "2026-12-28",
+  "viewUrl": "https://drive.google.com/file/d/1Tu87xvWOVIFZlJr_QFHhFp8Pl66Yox5y/view",
+  "floorPages": {
+   "PH": [
+    8,
+    9
+   ],
+   "21": [
+    10,
+    11
+   ],
+   "20": [
+    12,
+    15
+   ],
+   "19": [
+    16,
+    19
+   ],
+   "18": [
+    20,
+    21
+   ],
+   "17": [
+    22,
+    25
+   ],
+   "16": [
+    26,
+    27
+   ],
+   "15": [
+    28,
+    29
+   ],
+   "14": [
+    30,
+    31
+   ],
+   "12": [
+    32,
+    33
+   ],
+   "11": [
+    34,
+    35
+   ],
+   "10": [
+    36,
+    37
+   ],
+   "9": [
+    38,
+    39
+   ],
+   "8": [
+    40,
+    41
+   ],
+   "7": [
+    42,
+    45
+   ],
+   "6": [
+    46,
+    49
+   ],
+   "5": [
+    50,
+    55
+   ],
+   "4": [
+    56,
+    59
+   ],
+   "3": [
+    60,
+    63
+   ],
+   "2": [
+    64,
+    66
+   ]
+  },
+  "revisions": [
+   {
+    "rev": "10",
+    "date": "2026-12-28",
+    "sheets": 66,
+    "current": true,
+    "note": {
+     "en": "Letter and 11 x 17 format; adds the Dec 21 inspection, Coastal’s Dec 22 result, the closeouts and the reports received Dec 25.",
+     "es": "Formato carta y 11 x 17; agrega la inspección del 21 dic., el resultado de Coastal del 22 dic., los cierres y los reportes recibidos el 25 dic."
+    }
+   },
+   {
+    "rev": "9",
+    "date": "2026-12-25",
+    "sheets": 56,
+    "note": {
+     "en": "Issued as Hallway Water Damage Baseline.",
+     "es": "Emitido como Hallway Water Damage Baseline."
+    }
+   },
+   {
+    "rev": "0",
+    "date": "2026-12-18",
+    "sheets": 56,
+    "note": {
+     "en": "First issue.",
+     "es": "Primera emisión."
+    }
+   }
+  ]
+ },
+ "hallwayTotals": {
+  "floors": 20,
+  "airSamples": 60,
+  "airNormal": 51,
+  "airElevated": 9,
+  "floorsElevated": 8,
+  "floorsCleaned": 7,
+  "followUpFloors": 8,
+  "partialFloors": 2,
+  "contractorCloseouts": 5,
+  "airTestsAfterCleaning": 7
+ },
  "notes": "Single source for the Environmental Digital Twin layer in reconstruction.html. Hallway names follow Coastal's report (West, North, South). They are drawn on the existing Relats corridor model as: West = Wing A west arm, North = Wing A north arm, South = Wing B arm. Status through Dec 23 follows MTD's Hallway Water Damage Baseline Rev 9.",
  "statuses": {
   "completed": {
@@ -7038,7 +7169,7 @@
      "currentStatus": "temp_clear",
      "progress": null,
      "lastUpdated": "2026-12-22",
-     "description": "SERVPRO reported additional work Dec 17. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report.",
+     "description": "SERVPRO reported additional work Dec 17. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report. SERVPRO’s report of Dec 23 states the first half of the hallway is 100% complete and the air scrubbers stay for the reconstruction; the second half follows once the first is rebuilt.",
      "nextAction": "Coastal's PDF report and the North hallway result; City wall inspection; then reconstruction of the cleared side and the containment moves to the other side.",
      "dependencies": [
       "Board approval of Proposal A",
@@ -7061,11 +7192,15 @@
      },
      "stageDates": {
       "containment": "2026-12-18",
-      "testing": "2026-12-21"
+      "testing": "2026-12-21",
+      "drywall": "2026-12-23"
      },
      "location_es": "Pasillos del piso 2",
-     "description_es": "SERVPRO reportó trabajo adicional el 17 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal.",
-     "nextAction_es": "El PDF de Coastal y el resultado del pasillo Norte; inspección municipal de muros; luego la reconstrucción del lado liberado y la contención pasa al otro lado."
+     "description_es": "SERVPRO reportó trabajo adicional el 17 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal. El reporte de SERVPRO del 23 dic. indica que la primera mitad del pasillo está 100% completa y que los depuradores de aire se quedan para la reconstrucción; la segunda mitad sigue cuando la primera esté reconstruida.",
+     "nextAction_es": "El PDF de Coastal y el resultado del pasillo Norte; inspección municipal de muros; luego la reconstrucción del lado liberado y la contención pasa al otro lado.",
+     "firstHalf": "2026-12-23",
+     "airElevated": [],
+     "scrubbers": true
     },
     {
      "id": "hr-f3",
@@ -7078,7 +7213,7 @@
      "currentStatus": "temp_clear",
      "progress": null,
      "lastUpdated": "2026-12-22",
-     "description": "SERVPRO reported additional work Dec 18. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report.",
+     "description": "SERVPRO reported additional work Dec 18. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report. SERVPRO’s report of Dec 23 states the first half of the hallway is 100% complete and the air scrubbers stay for the reconstruction; the second half follows once the first is rebuilt.",
      "nextAction": "Coastal's PDF report and the North hallway result; City wall inspection; then reconstruction of the cleared side and the containment moves to the other side.",
      "dependencies": [
       "Board approval of Proposal A",
@@ -7102,11 +7237,17 @@
      "stageDates": {
       "emergency": "2026-12-16",
       "containment": "2026-12-18",
-      "testing": "2026-12-21"
+      "testing": "2026-12-21",
+      "drywall": "2026-12-23"
      },
      "location_es": "Pasillos del piso 3",
-     "description_es": "SERVPRO reportó trabajo adicional el 18 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal.",
-     "nextAction_es": "El PDF de Coastal y el resultado del pasillo Norte; inspección municipal de muros; luego la reconstrucción del lado liberado y la contención pasa al otro lado."
+     "description_es": "SERVPRO reportó trabajo adicional el 18 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal. El reporte de SERVPRO del 23 dic. indica que la primera mitad del pasillo está 100% completa y que los depuradores de aire se quedan para la reconstrucción; la segunda mitad sigue cuando la primera esté reconstruida.",
+     "nextAction_es": "El PDF de Coastal y el resultado del pasillo Norte; inspección municipal de muros; luego la reconstrucción del lado liberado y la contención pasa al otro lado.",
+     "firstHalf": "2026-12-23",
+     "airElevated": [
+      "West"
+     ],
+     "scrubbers": true
     },
     {
      "id": "hr-f4",
@@ -7146,7 +7287,9 @@
      },
      "location_es": "Pasillos del piso 4",
      "description_es": "MTD confirmó el retiro de alfombra fuera de las áreas de contención. El 21 de diciembre SERVPRO reportó cerca del 70 % del total retirado y la limpieza, tratamiento y encapsulado del contrapiso expuesto. Faltan trabajos y pruebas de seguimiento.",
-     "nextAction_es": "Terminar el alcance dentro de la contención; luego la prueba de Coastal y la inspección municipal de muros."
+     "nextAction_es": "Terminar el alcance dentro de la contención; luego la prueba de Coastal y la inspección municipal de muros.",
+     "airElevated": [],
+     "scrubbers": true
     },
     {
      "id": "hr-f5",
@@ -7159,7 +7302,7 @@
      "currentStatus": "in_progress",
      "progress": null,
      "lastUpdated": "2026-12-24",
-     "description": "SERVPRO reported carpet and related material removal on Dec 22. Work continues. Subfloor treatment remains unconfirmed. Coastal inspected before removal, so another test is needed after the work. No containment yet; to be requested from the Fire Marshal.",
+     "description": "SERVPRO reported carpet and related material removal on Dec 22. Work continues. Subfloor treatment remains unconfirmed. Coastal inspected before removal, so another test is needed after the work. SERVPRO’s closeout of the cleaning project (dated Dec 23, received Dec 25) states the inspector granted clearance; Coastal’s written result has not been received. No containment yet; to be requested from the Fire Marshal.",
      "nextAction": "Fire Marshal decision on opening this floor; then containment, remediation and Coastal's test.",
      "dependencies": [
       "Board approval of Proposal A",
@@ -7176,17 +7319,22 @@
       "carpet": "completed",
       "drywall": "upcoming",
       "cleaning": "upcoming",
-      "testing": "upcoming",
+      "testing": "reported",
       "reconstruction": "upcoming",
       "emergency": "completed"
      },
      "stageDates": {
       "emergency": "2026-12-16",
-      "carpet": "2026-12-22"
+      "carpet": "2026-12-22",
+      "testing": "2026-12-23"
      },
      "location_es": "Pasillos del piso 5",
-     "description_es": "SERVPRO reportó el retiro de alfombra y materiales asociados el 22 de diciembre. Continúan los trabajos. Falta confirmar el tratamiento del contrapiso. Coastal inspeccionó antes del retiro y se requiere otra prueba al terminar. Aún sin contención; se solicitará al Fire Marshal.",
-     "nextAction_es": "Decisión del Fire Marshal para abrir este piso; luego contención, remediación y prueba de Coastal."
+     "description_es": "SERVPRO reportó el retiro de alfombra y materiales asociados el 22 de diciembre. Continúan los trabajos. Falta confirmar el tratamiento del contrapiso. Coastal inspeccionó antes del retiro y se requiere otra prueba al terminar. El cierre de SERVPRO del proyecto de limpieza (con fecha 23 dic., recibido el 25 dic.) indica que el inspector otorgó la liberación; no se ha recibido el resultado escrito de Coastal. Aún sin contención; se solicitará al Fire Marshal.",
+     "nextAction_es": "Decisión del Fire Marshal para abrir este piso; luego contención, remediación y prueba de Coastal.",
+     "airElevated": [
+      "South"
+     ],
+     "scrubbers": true
     },
     {
      "id": "hr-f6",
@@ -7226,7 +7374,11 @@
      },
      "location_es": "Pasillos del piso 6",
      "description_es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal.",
-     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo."
+     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo.",
+     "airElevated": [
+      "South"
+     ],
+     "scrubbers": false
     },
     {
      "id": "hr-f7",
@@ -7266,7 +7418,11 @@
      },
      "location_es": "Pasillos del piso 7",
      "description_es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal.",
-     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo."
+     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo.",
+     "airElevated": [
+      "West"
+     ],
+     "scrubbers": false
     },
     {
      "id": "hr-f8",
@@ -7303,7 +7459,9 @@
      "stageDates": {},
      "location_es": "Pasillos del piso 8",
      "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Retiro de alfombra reportado completo el 2 dic. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
-     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "airElevated": [],
+     "scrubbers": false
     },
     {
      "id": "hr-f9",
@@ -7340,7 +7498,9 @@
      "stageDates": {},
      "location_es": "Pasillos del piso 9",
      "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
-     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "airElevated": [],
+     "scrubbers": false
     },
     {
      "id": "hr-f10",
@@ -7377,7 +7537,9 @@
      "stageDates": {},
      "location_es": "Pasillos del piso 10",
      "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
-     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "airElevated": [],
+     "scrubbers": false
     },
     {
      "id": "hr-f11",
@@ -7414,7 +7576,9 @@
      "stageDates": {},
      "location_es": "Pasillos del piso 11",
      "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
-     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "airElevated": [],
+     "scrubbers": false
     },
     {
      "id": "hr-f12",
@@ -7451,7 +7615,9 @@
      "stageDates": {},
      "location_es": "Pasillos del piso 12",
      "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
-     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "airElevated": [],
+     "scrubbers": false
     },
     {
      "id": "hr-f14",
@@ -7488,7 +7654,9 @@
      "stageDates": {},
      "location_es": "Pasillos del piso 14",
      "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
-     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "airElevated": [],
+     "scrubbers": false
     },
     {
      "id": "hr-f15",
@@ -7525,7 +7693,9 @@
      "stageDates": {},
      "location_es": "Pasillos del piso 15",
      "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
-     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "airElevated": [],
+     "scrubbers": false
     },
     {
      "id": "hr-f16",
@@ -7562,7 +7732,9 @@
      "stageDates": {},
      "location_es": "Pasillos del piso 16",
      "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
-     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "airElevated": [],
+     "scrubbers": false
     },
     {
      "id": "hr-f17",
@@ -7602,7 +7774,11 @@
      },
      "location_es": "Pasillos del piso 17",
      "description_es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal.",
-     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo."
+     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo.",
+     "airElevated": [
+      "North"
+     ],
+     "scrubbers": false
     },
     {
      "id": "hr-f18",
@@ -7639,7 +7815,9 @@
      "stageDates": {},
      "location_es": "Pasillos del piso 18",
      "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
-     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "airElevated": [],
+     "scrubbers": false
     },
     {
      "id": "hr-f19",
@@ -7679,7 +7857,11 @@
      },
      "location_es": "Pasillos del piso 19",
      "description_es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal.",
-     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo."
+     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo.",
+     "airElevated": [
+      "North"
+     ],
+     "scrubbers": false
     },
     {
      "id": "hr-f20",
@@ -7719,7 +7901,11 @@
      },
      "location_es": "Pasillos del piso 20",
      "description_es": "Tras la inspección del 21 dic., SERVPRO reportó la liberación y el retiro de equipos el 23 dic. La restauración sigue pendiente. Falta la confirmación escrita de Coastal.",
-     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo."
+     "nextAction_es": "El resultado escrito de Coastal; luego el piso sigue el cronograma de trabajo.",
+     "airElevated": [
+      "West"
+     ],
+     "scrubbers": false
     },
     {
      "id": "hr-f21",
@@ -7756,7 +7942,9 @@
      "stageDates": {},
      "location_es": "Pasillos del piso 21",
      "description_es": "Inspeccionado por Coastal el 7 dic.; las tres muestras de aire del pasillo salieron normales. Coastal confirmó agua Categoría 3 en la alfombra del pasillo Oeste; esa alfombra y su bajo alfombra deben retirarse y el subpiso desinfectarse. Coastal reporta moho visible en paredes de pasillo en todos los pisos, así que este piso también sigue el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
-     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción."
+     "nextAction_es": "Este piso espera su turno en el cronograma de trabajo: contención, remediación, clearance de Coastal e inspección municipal, reconstrucción.",
+     "airElevated": [],
+     "scrubbers": false
     },
     {
      "id": "hr-fPH",
@@ -7793,7 +7981,12 @@
      "stageDates": {},
      "location_es": "Pasillos del Penthouse",
      "description_es": "Oeste y Sur presentaron niveles elevados. Sin reporte de limpieza ni prueba posterior. Limpieza de SERVPRO y luego prueba de Coastal.",
-     "nextAction_es": "Fecha de limpieza de emergencia por parte de SERVPRO; prueba de seguimiento de Coastal."
+     "nextAction_es": "Fecha de limpieza de emergencia por parte de SERVPRO; prueba de seguimiento de Coastal.",
+     "airElevated": [
+      "South",
+      "West"
+     ],
+     "scrubbers": false
     },
     {
      "id": "hr-proposal-a",
@@ -8975,7 +9168,7 @@
      "nextAction_es": "El resultado de Coastal para el pasillo Norte."
     }
    ],
-   "dataAsOf": "2026-12-25"
+   "dataAsOf": "2026-12-28"
   }
  ],
  "report": {

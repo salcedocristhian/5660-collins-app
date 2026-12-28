@@ -619,7 +619,7 @@
   },
   "version": "20261214-guardrails-review-v32.1",
   "residentFloorSchedule": {
-    "asOf": "2026-12-25",
+    "asOf": "2026-12-28",
     "basis": "Coastal 12/21 inspection and 12/22 communications, SERVPRO field reports and 12/23 closeouts.",
     "authorization": "proposed",
     "notice": {
@@ -644,8 +644,8 @@
           "es": "Parcial"
         },
         "detail": {
-          "en": "SERVPRO reported additional work Dec 17. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report.",
-          "es": "SERVPRO reportó trabajo adicional el 17 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal."
+          "en": "SERVPRO reported additional work Dec 17. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report. SERVPRO’s report of Dec 23 states the first half of the hallway is 100% complete and the air scrubbers stay for the reconstruction; the second half follows once the first is rebuilt.",
+          "es": "SERVPRO reportó trabajo adicional el 17 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal. El reporte de SERVPRO del 23 dic. indica que la primera mitad del pasillo está 100% completa y que los depuradores de aire se quedan para la reconstrucción; la segunda mitad sigue cuando la primera esté reconstruida."
         },
         "priority": null,
         "windowText": {
@@ -662,8 +662,8 @@
           "es": "Parcial"
         },
         "detail": {
-          "en": "SERVPRO reported additional work Dec 18. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report.",
-          "es": "SERVPRO reportó trabajo adicional el 18 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal."
+          "en": "SERVPRO reported additional work Dec 18. After the Dec 21 inspection, Coastal confirmed temporary clearance on Dec 22 for West and South only. Await the North result and Coastal’s full report. SERVPRO’s report of Dec 23 states the first half of the hallway is 100% complete and the air scrubbers stay for the reconstruction; the second half follows once the first is rebuilt.",
+          "es": "SERVPRO reportó trabajo adicional el 18 dic. Tras la inspección del 21, Coastal confirmó el 22 dic. la liberación temporal solo para Oeste y Sur. Faltan el resultado de Norte y el informe completo de Coastal. El reporte de SERVPRO del 23 dic. indica que la primera mitad del pasillo está 100% completa y que los depuradores de aire se quedan para la reconstrucción; la segunda mitad sigue cuando la primera esté reconstruida."
         },
         "priority": {
           "en": "Additional air indicator; West corridor listed for proposed interim controls.",
@@ -704,8 +704,8 @@
           "es": "En curso"
         },
         "detail": {
-          "en": "SERVPRO reported carpet and related material removal on Dec 22. Work continues. Subfloor treatment remains unconfirmed. Coastal inspected before removal, so another test is needed after the work.",
-          "es": "SERVPRO reportó el retiro de alfombra y materiales asociados el 22 de diciembre. Continúan los trabajos. Falta confirmar el tratamiento del contrapiso. Coastal inspeccionó antes del retiro y se requiere otra prueba al terminar."
+          "en": "SERVPRO reported carpet and related material removal on Dec 22. Work continues. Subfloor treatment remains unconfirmed. Coastal inspected before removal, so another test is needed after the work. SERVPRO’s closeout of the cleaning project (dated Dec 23, received Dec 25) states the inspector granted clearance; Coastal’s written result has not been received.",
+          "es": "SERVPRO reportó el retiro de alfombra y materiales asociados el 22 de diciembre. Continúan los trabajos. Falta confirmar el tratamiento del contrapiso. Coastal inspeccionó antes del retiro y se requiere otra prueba al terminar. El cierre de SERVPRO del proyecto de limpieza (con fecha 23 dic., recibido el 25 dic.) indica que el inspector otorgó la liberación; no se ha recibido el resultado escrito de Coastal."
         },
         "priority": {
           "en": "South corridor: priority air-count location.",

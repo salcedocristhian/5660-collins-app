@@ -6,7 +6,7 @@
   'use strict';
   var B = window.__B5660; if (!B || !B.THREE) return;
   var T = B.THREE, ENV = window.ENV5660 = { on: false, tick: function () { } };
-  var VER = '20261225-sched-acc3';
+  var VER = '20261228-focus2';
   var $ = function (id) { return document.getElementById(id); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var L = function (es, en) { return B.lang === 'en' ? en : es; };
@@ -17,7 +17,8 @@
     var ST_ES = { completed: 'Completado', in_progress: 'En curso', pending_review: 'Pendiente de aprobación / revisión', critical: 'Atención crítica', upcoming: 'Próximo / sin iniciar', finding: 'Hallazgo ambiental', reported: 'Reportado por el contratista · falta confirmación de Coastal', temp_clear: 'Liberación temporal (Coastal)' };
     var color = function (s) { return ST[s] ? ST[s].color : '#999'; }, label = function (s) { return ST[s] ? L(ST_ES[s] || ST[s].label, ST[s].label) : (s || '—'); };
     var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-    var fmt = function (d) { if (!d) return '—'; var p = d.split('-'); return MON[+p[1] - 1] + ' ' + (+p[2]) + ', ' + p[0]; };
+    var MES = ['ene.', 'feb.', 'mar.', 'abr.', 'may.', 'jun.', 'jul.', 'ago.', 'sep.', 'oct.', 'nov.', 'dic.'];
+    var fmt = function (d) { if (!d) return '—'; var p = d.split('-'); return B.lang === 'en' ? MON[+p[1] - 1] + ' ' + (+p[2]) + ', ' + p[0] : (+p[2]) + ' ' + MES[+p[1] - 1] + ' ' + p[0]; };
     var toF = function (lbl) { if (lbl === 'PH') return 21; var n = parseInt(lbl, 10); return n <= 12 ? n : n - 1; };
     var floorName = function (lbl) { return lbl === 'PH' ? 'Penthouse' : L('Piso ', 'Floor ') + lbl; };
     var MODULES = [], seen = {}; SNAPS[LAST].activities.forEach(function (a) { if (!seen[a.project]) { seen[a.project] = 1; MODULES.push(a.project); } });
@@ -57,8 +58,17 @@
         var G = armGeo(fl.k, a), m = new T.Mesh(G.g, new T.MeshBasicMaterial({ color: 0x8b5cf6, transparent: true, opacity: 0.9, side: T.DoubleSide, depthWrite: false, depthTest: false }));
         m.renderOrder = 6; m.visible = false; fl.g.add(m); arms[a] = { m: m, G: G };
       });
-      F[fl.f] = { fl: fl, arms: arms };
+      F[fl.f] = { fl: fl, arms: arms, fx: null };
     });
+    /* Documented-work overlays for the focused floor (Accomplished view). Location is schematic: the reports give the floor, not the point. */
+    var SCR = new T.BoxGeometry(5, 7, 5);
+    function fxOf(f) {
+      var R = F[f]; if (!R) return null; if (R.fx) return R.fx;
+      var wood = [], tent = [], scr = [], mk = function (g, col, y, ro) { var m = new T.Mesh(g, new T.MeshBasicMaterial({ color: col, transparent: true, opacity: 0, side: T.DoubleSide, depthWrite: false, depthTest: false })); m.position.y = y; m.renderOrder = ro; m.visible = false; R.fl.g.add(m); return m; };
+      ['left', 'spine', 'right'].forEach(function (a) { var G = R.arms[a].G; wood.push(mk(G.g, 0xB98A55, 0.4, 5)); tent.push(mk(G.g, 0xffffff, 9, 7)); });
+      [[-9, -6], [0, 9], [9, -6]].forEach(function (o) { var m = mk(SCR, 0x1F8A80, 6, 8); m.position.x = JUNC.x + o[0]; m.position.z = JUNC.z + o[1]; scr.push(m); });
+      return R.fx = { wood: wood, tent: tent, scr: scr };
+    }
     var ring = new T.Mesh(new T.TorusGeometry(4.2, 0.7, 8, 40), new T.MeshBasicMaterial({ color: 0xd64545, transparent: true, opacity: 0.95, depthTest: false })); ring.rotation.x = Math.PI / 2; ring.renderOrder = 8; ring.visible = false; B.bG.add(ring);
     var WHITE = new T.Color(0xffffff), TMP = new T.Color();
 
@@ -80,10 +90,10 @@
       '.envstrip{display:grid;grid-template-columns:auto repeat(7,1fr);gap:3px 3px;align-items:center;margin:8px 0 6px;font-size:.66rem}.envstrip b{font-weight:600;color:var(--muted);padding-right:4px}.envstrip .s{text-align:center;background:var(--chip,#E8ECE9);border-radius:5px;padding:3px 0;font-weight:600}.envstrip .a{height:12px;border-radius:5px}.envstrip small{text-align:center;color:var(--muted);font-size:.6rem;overflow:hidden;white-space:nowrap}.envtbl{width:100%;border-collapse:collapse;font-size:.76rem}.envtbl th,.envtbl td{padding:5px 4px;border-bottom:1px solid var(--line);text-align:center}.envtbl th:first-child,.envtbl td:first-child{text-align:left;font-weight:600}.envtbl th{font-weight:600;color:var(--muted);font-size:.66rem}.envtbl td i{width:11px;height:11px;border-radius:50%;display:inline-block}.envnote{font-size:.76rem;color:var(--muted);border:1px dashed var(--line);border-radius:10px;padding:8px 10px;margin:8px 0}' +
       '.envkpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:4px 0 8px}.envkpis div{border:1px solid var(--line);border-radius:12px;padding:6px 8px}.envkpis b{display:block;font-size:1.25rem;line-height:1.1}.envkpis span{font-size:.68rem;color:var(--muted)}' +
       'body.envmode #bldPanel,body.envmode #intPanel,body.envmode .vtools,body.envmode .phud,body.envmode .stamp,body.envmode .cappill,body.envmode #bChip,body.envmode .psim,body.envmode .pcard,body.envmode .pchap,body.envmode .fa-sim,body.envmode .fa-banner,body.envmode #pLeg,body.envmode #pZz,body.envmode .tourcard,body.envmode #floorSeg{display:none!important}' +
-      '@media (max-width:640px){.envbar{flex-wrap:nowrap;gap:6px}.envbar button{flex:1 1 auto;min-height:44px;padding:0 8px;font-size:.82rem;white-space:nowrap}.envcard{top:auto;bottom:104px;left:8px;right:8px;width:auto;max-height:50%;-webkit-overflow-scrolling:touch;padding:10px 12px;transition:max-height .3s}.envcard{max-height:62%;padding-top:34px}.envcard.mini{top:auto;bottom:106px;left:8px;right:auto;max-width:calc(100% - 16px);max-height:none;overflow:hidden;display:flex;align-items:center;gap:8px;padding:0 6px 0 12px;min-height:40px;border-radius:999px;background:rgba(255,255,255,.94);color:#17231F;box-shadow:0 4px 14px rgba(0,0,0,.14);cursor:pointer}.envcard.mini>*{display:none}.envcard.mini>h4{display:block;margin:0;font-size:.84rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.envcard.mini>h4 .envdot{display:inline-block}.envmore{display:inline-flex!important;align-items:center;justify-content:center;min-height:36px;min-width:36px;padding:0 8px;border:0;border-radius:999px;background:none;font:inherit;font-weight:700;font-size:.8rem;color:#1F5A5C;cursor:pointer;flex:0 0 auto}.envcard:not(.mini)>.envmore{position:absolute;top:2px;right:6px}.envleg{display:none}.envleg.open{display:block}.envkpis{grid-template-columns:repeat(2,1fr)}}';
+      '@media (max-width:640px){.envbar{flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none}.envbar button{flex:1 1 auto;min-height:44px;padding:0 8px;font-size:.82rem;white-space:nowrap}.envcard{top:auto;bottom:104px;left:8px;right:8px;width:auto;max-height:50%;-webkit-overflow-scrolling:touch;padding:10px 12px;transition:max-height .3s}.envcard{max-height:62%;padding-top:34px}.envcard.mini{top:auto;bottom:106px;left:8px;right:auto;max-width:calc(100% - 16px);max-height:none;overflow:hidden;display:flex;align-items:center;gap:8px;padding:0 6px 0 12px;min-height:40px;border-radius:999px;background:rgba(255,255,255,.94);color:#17231F;box-shadow:0 4px 14px rgba(0,0,0,.14);cursor:pointer}.envcard.mini>*{display:none}.envcard.mini>h4{display:block;margin:0;font-size:.84rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.envcard.mini>h4 .envdot{display:inline-block}.envmore{display:inline-flex!important;align-items:center;justify-content:center;min-height:36px;min-width:36px;padding:0 8px;border:0;border-radius:999px;background:none;font:inherit;font-weight:700;font-size:.8rem;color:#1F5A5C;cursor:pointer;flex:0 0 auto}.envcard:not(.mini)>.envmore{position:absolute;top:2px;right:6px}.envleg{display:none}.envleg.open{display:block}.envkpis{grid-template-columns:repeat(2,1fr)}}';
     document.head.appendChild(css);
     var bar = document.createElement('div'); bar.className = 'envbar';
-    bar.innerHTML = '<button type="button" id="envSched" aria-pressed="true"></button><button type="button" id="envToggle" aria-pressed="false"></button><button type="button" class="pri" id="envChanged"></button><button type="button" id="envTour"></button>';
+    bar.innerHTML = '<button type="button" id="envSched" aria-pressed="true"></button><button type="button" id="envToggle" aria-pressed="false"></button><button type="button" class="pri" id="envChanged"></button><button type="button" id="envTour"></button><button type="button" id="envMine" hidden></button>';
     viewer.parentNode.insertBefore(bar, viewer);
     var ov = document.createElement('div'); ov.hidden = true;
     ov.innerHTML = '<div class="envleg" id="envLeg"></div><div class="envtag" id="envTag" hidden></div><aside class="envcard" id="envCard" hidden aria-live="polite"></aside>' +
@@ -97,10 +107,10 @@
     viewer.insertAdjacentElement('afterend', panel);
     var tab = 'report';
     function texts() {
-      var nar = viewer.clientWidth < 640, lb = [[L('Realizado', 'Accomplished'), L('Realizado', 'Accomplished')], [L('¿Qué cambió hoy?', 'What’s changed today?'), L('Qué cambió', 'What’s changed')], [L('▶ Recorrido guiado', '▶ Guided tour'), L('▶ Recorrido', '▶ Tour')]]; ['envToggle', 'envChanged', 'envTour'].forEach(function (id, i) { var b = $(id); b.textContent = lb[i][nar ? 1 : 0]; b.setAttribute('aria-label', lb[i][0].replace('▶ ', '')); }); $('envSched').textContent = L('Programado', 'Scheduled'); $('envChanged').hidden = $('envTour').hidden = !ENV.on && nar;
+      var nar = viewer.clientWidth < 640, lb = [[L('Realizado', 'Accomplished'), L('Realizado', 'Accomplished')], [L('¿Qué cambió hoy?', 'What’s changed today?'), L('Qué cambió', 'What’s changed')], [L('▶ Recorrido guiado', '▶ Guided tour'), L('▶ Recorrido', '▶ Tour')]]; ['envToggle', 'envChanged', 'envTour'].forEach(function (id, i) { var b = $(id); b.textContent = lb[i][nar ? 1 : 0]; b.setAttribute('aria-label', lb[i][0].replace('▶ ', '')); }); $('envSched').textContent = L('Programado', 'Scheduled'); $('envMine').textContent = L('▶ Mi piso', '▶ My floor'); $('envMine').hidden = !ENV.on || !myLbl(); $('envChanged').hidden = $('envTour').hidden = !ENV.on && nar;
       var s = $('envSeg').children; s[0].textContent = L('Antes', 'Before'); s[1].textContent = L('Actual', 'Current'); s[2].textContent = L('Final previsto', 'Planned completion'); s[2].hidden = true;
       $('envTabs').innerHTML = [['report',L('Hallazgos','Key findings')], ['floor', L('Mi piso', 'My floor')], ['clear', L('Programado vs. realizado', 'Scheduled vs accomplished')], ['permit', L('Permiso Class V', 'Class V permit')], ['sum', L('Resumen', 'Summary')], ['all', L('Todo', 'All items')]].map(function (t) { return '<button type="button" role="tab" data-tab="' + t[0] + '" aria-selected="' + (t[0] === tab) + '">' + t[1] + '</button>'; }).join('');
-      $('envLeg').innerHTML = Object.keys(ST).map(function (k) { return '<div><i style="background:' + ST[k].color + '"></i>' + esc(label(k)) + '</div>'; }).join('') + '<small>' + L('Realizado: solo lo documentado. Pulso: activo o crítico.', 'Accomplished: documented facts only. Pulsing: active or critical.') + '</small>';
+      $('envLeg').innerHTML = Object.keys(ST).map(function (k) { return '<div><i style="background:' + ST[k].color + '"></i>' + esc(label(k)) + '</div>'; }).join('') + '<small>' + L('Realizado: solo lo documentado. En el piso elegido: madera = alfombra retirada; velo blanco = contención; cajas = depuradores de aire. Posición esquemática.', 'Accomplished: documented facts only. On the chosen floor: wood = carpet removed; white veil = containment; boxes = air scrubbers. Position is schematic.') + '</small>';
     }
 
     var tx = function (a, k) { return B.lang === 'en' ? a[k] : (a[k + '_es'] || a[k]); };
@@ -128,11 +138,11 @@
       if (a.id === 'cf-cat3-21' && !a.projected && a.currentStatus === 'critical') h += '<ol class="envsteps">' + ['Remove and discard carpet, pad and porous materials', 'Clean and disinfect the subfloor', 'Identify the water source', 'Coastal verification'].map(function (t, i) { return '<li style="animation-delay:' + (0.5 + i * 0.6) + 's"><i style="width:10px;height:10px;border-radius:50%;background:' + color('upcoming') + '"></i>' + t + ' · ' + esc(label('upcoming')) + '</li>'; }).join('') + '</ol>';
       h += '<dl>' + (a.quantity ? '<dt>' + L('Dato', 'Figure') + '</dt><dd>' + esc(a.quantity) + '</dd>' : '') + (a.progress != null ? '<dt>' + L('Avance', 'Progress') + '</dt><dd>' + esc(a.progress) + '%</dd>' : '') +
         '<dt>' + L('Actualizado', 'Updated') + '</dt><dd>' + fmt(a.lastUpdated) + '</dd><dt>' + L('Sigue', 'Next') + '</dt><dd>' + esc(tx(a, 'nextAction')) + '</dd><dt>' + L('Depende de', 'Depends on') + '</dt><dd>' + ((a.dependencies || []).map(esc).join('; ') || '—') + '</dd><dt>' + L('Fuente', 'Source') + '</dt><dd>' + esc(a.source) + ' · ' + esc(a.verificationStatus) + '</dd></dl>';
-      if (a.id.indexOf('hr-f') === 0 && !a.projected) h += sva(a);
+      if (a.id.indexOf('hr-f') === 0 && !a.projected) h += evid(a.floor) + sva(a);
       if (a.project.indexOf('Dewatering') === 0) h += '<p><a href="./stormwater.html" style="font-weight:700;color:#1F5A5C">' + L('Abrir el modelo de dewatering →', 'Open the dewatering model →') + '</a></p>';
       c.innerHTML = h; c.hidden = false; c.scrollTop = 0; mini(c);
     }
-    function mini(c) { if (viewer.clientWidth >= 640) { c.classList.remove('mini'); return; } c.classList.add('mini'); var b = document.createElement('button'); b.type = 'button'; b.className = 'envmore'; b.textContent = L('Detalle', 'Details') + ' ▴'; b.setAttribute('aria-expanded', 'false'); c.appendChild(b); }
+    function mini(c) { if (viewer.clientWidth >= 640 && !document.body.classList.contains('pf')) { c.classList.remove('mini'); return; } c.classList.add('mini'); var b = document.createElement('button'); b.type = 'button'; b.className = 'envmore'; b.textContent = L('Detalle', 'Details') + ' ▴'; b.setAttribute('aria-expanded', 'false'); c.appendChild(b); }
     function infoCard(k, title, html) { var c = $('envCard'); c.innerHTML = '<div class="k">' + esc(k) + '</div><h4>' + esc(title) + '</h4>' + html; c.hidden = false; c.scrollTop = 0; mini(c); }
 
     /* ---------- camera and focus on the existing model ---------- */
@@ -151,7 +161,7 @@
       } else if (p[0] === 'site') B.flyTo(new T.Vector3(210, 70, 300), new T.Vector3(0, 20, 0));
       else aerial();
     }
-    function select(a, mode) { if (!a) return; selId = a.id; goTo(a); card(a, mode); speak(a); }
+    function select(a, mode) { if (!a) return; selId = a.id; goTo(a); if (focus) focus.t0 = performance.now(); card(a, mode); speak(a); }
 
     /* ---------- narration removed (Dec 18, 2026); hush() kept so callers stay valid ---------- */
     function hush() { }
@@ -168,11 +178,63 @@
       var per = Math.max(5, Math.min(9, 105 / (list.length + 2)));
       return [{ type: 'intro', dur: per }].concat(list.map(function (a) { return { type: 'act', act: a, dur: per }; }), [{ type: 'summary', dur: per + 3 }]);
     }
+    /* Story tour: seven scenes, about 90 s, all text and lists computed from the data. No photographs (they live in Your hallway). */
+    var hrOf = function (l) { return byId(acts())['hr-f' + l]; };
+    var flist = function (a) { var n = a.map(function (x) { return x === 'PH' ? 'PH' : x; }); return n.length > 1 ? n.slice(0, -1).join(', ') + L(' y ', ' and ') + n[n.length - 1] : n.join(''); };
+    var byFloor = function (l) { return l.slice().sort(function (x, y) { return toF(x) - toF(y); }); };
+    function facts() {
+      var all = acts(), hr = all.filter(function (a) { return a.id.indexOf('hr-f') === 0; }), co = all.filter(function (a) { return a.project.indexOf('Coastal') === 0 && a.floor; });
+      var has = function (st) { return byFloor(hr.filter(function (a) { return a.currentStatus === st; }).map(function (a) { return a.floor; })); };
+      var el = {}; hr.forEach(function (a) { if ((a.airElevated || []).length) el[a.floor] = 1; });
+      return { all: all, hr: hr, co: co, elev: byFloor(Object.keys(el)), temp: has('temp_clear'), rep: byFloor(hr.filter(function (a) { return a.stages && a.stages.testing === 'reported'; }).map(function (a) { return a.floor; })), prog: has('in_progress'), pendN: byFloor(co.filter(function (a) { return /^cl-/.test(a.id) && a.currentStatus === 'pending_review'; }).map(function (a) { return a.floor; })), noClean: byFloor(hr.filter(function (a) { return el[a.floor] && a.stages && a.stages.emergency !== 'completed' && a.stages.containment !== 'completed'; }).map(function (a) { return a.floor; })), rebuilt: hr.filter(function (a) { return a.stages && a.stages.reconstruction === 'completed'; }).length };
+    }
+    function buildStory(mineOnly) {
+      var X = facts(), mine = myLbl(), pick = mine || (X.prog.filter(function (l) { return X.elev.indexOf(l) >= 0; })[0]) || X.elev[0] || '2', hrA = hrOf(pick);
+      var fA = X.co.filter(function (a) { return a.floor === pick && /finding|critical|temp_clear/.test(a.currentStatus); })[0] || hrA;
+      var mid = [{ type: 's_floor', act: fA, dur: 12 }, { type: 's_evid', act: hrA, lbl: pick, dur: 11 }, { type: 's_work', act: hrA, lbl: pick, dur: 16 }];
+      if (mineOnly) return mid.concat([{ type: 's_next', dur: 12, lbl: pick }]);
+      return [{ type: 's_over', dur: 9 }, { type: 's_find', dur: 12, hl: X.elev }].concat(mid, [{ type: 's_clear', dur: 13, hl: X.temp.concat(X.rep) }, { type: 's_next', dur: 14 }]);
+    }
+    var REC = DATA.record || {}, TOT = DATA.hallwayTotals || {};
+    function evid(l) { var p = (REC.floorPages || {})[l]; if (!p || !REC.viewUrl) return ''; return '<p style="margin:8px 0 2px"><a href="' + esc(REC.viewUrl) + '" target="_blank" rel="noopener" style="font-weight:700;color:#1F5A5C">' + L('Ver la evidencia de respaldo · Rev ', 'View supporting evidence · Rev ') + esc(REC.rev) + L(', páginas ', ', pages ') + p[0] + '–' + p[1] + ' →</a></p>'; }
+    function steps(items) { return '<ol class="envsteps">' + items.map(function (x, i) { return '<li style="animation-delay:' + (0.4 + i * 0.9) + 's"><b style="width:14px;text-align:center;color:' + (x[0] ? '#2e7d4f' : '#9aa39e') + '">' + (x[0] ? '✓' : '◷') + '</b><span>' + esc(x[1]) + '</span></li>'; }).join('') + '</ol>'; }
+    function workList(a) {
+      var st = a.stages || {}, sd = a.stageDates || {}, d = function (k) { return sd[k] ? ' · ' + fmt(sd[k]) : ''; }, o = [];
+      if (st.emergency === 'completed') o.push([1, L('Limpieza de emergencia reportada', 'Emergency cleaning reported') + d('emergency')]);
+      if (st.carpet === 'completed') o.push([1, L('Alfombra retirada', 'Carpet removed') + d('carpet')]); else if (st.carpet === 'in_progress') o.push([0, L('Retiro de alfombra en curso', 'Carpet removal in progress') + d('carpet')]);
+      if (st.containment === 'completed') o.push([1, L('Contención instalada', 'Containment installed') + d('containment')]); else if (a.currentStatus === 'in_progress') o.push([0, L('Contención: aún no instalada', 'Containment: not installed yet')]);
+      if (a.firstHalf) o.push([1, L('Primera mitad del pasillo 100% (SERVPRO)', 'First half of the hallway 100% (SERVPRO)') + ' · ' + fmt(a.firstHalf)]);
+      if (a.scrubbers) o.push([1, L('Depuradores de aire en sitio', 'Air scrubbers in place')]);
+      if (st.testing === 'temp_clear') o.push([1, L('Coastal: liberación temporal, Oeste y Sur', 'Coastal: temporary clearance, West and South')]);
+      if (st.testing === 'reported') o.push([1, L('Cierre de SERVPRO recibido', 'SERVPRO closeout received')]);
+      if (st.testing !== 'completed') o.push([0, L('Resultado escrito de Coastal pendiente', 'Written Coastal results pending')]);
+      if (st.reconstruction !== 'completed') o.push([0, L('Reconstrucción sin iniciar', 'Reconstruction not started')]);
+      if (!o.length) o.push([0, L('Sin trabajo reportado en este piso', 'No work reported on this floor')]);
+      return o;
+    }
+    function storyEnter(s) {
+      var X = facts(), k = L('Recorrido guiado', 'Guided tour'), nm = function (l) { return floorName(l); };
+      if (s.type === 's_over') { focus = null; selId = null; aerial(); infoCard(k + ' · 1', (REC.title || 'Hallway Environmental Record') + ' · Rev ' + (REC.rev || ''), '<p>' + L('Registro de MTD del ', 'MTD record of ') + fmt(REC.revisionDate || SNAPS[LAST].id) + '. ' + (TOT.floors || 20) + L(' pisos, ', ' floors, ') + (TOT.airSamples || 60) + L(' muestras de aire. Qué encontró Coastal, qué reportó SERVPRO, qué está verificado y qué sigue.', ' air samples. What Coastal found, what SERVPRO reported, what is verified and what is next.') + '</p>'); }
+      else if (s.type === 's_find') { focus = null; selId = null; aerial(); infoCard(k + ' · 2', L('Lo que encontró Coastal', 'What Coastal found'), '<p><b>' + (TOT.airElevated || X.elev.length) + '</b>' + L(' de ', ' of ') + (TOT.airSamples || 60) + L(' muestras de aire sobre el nivel de referencia de Coastal, en ', ' air samples above Coastal’s reference level, on ') + X.elev.length + L(' pisos: ', ' floors: ') + esc(flist(X.elev)) + '.</p><p>' + L('Coastal también reporta moho visible en paredes de pasillo en todos los pisos.', 'Coastal also reports visible mold on hallway walls on every floor.') + '</p>'); }
+      else if (s.type === 's_floor') { select(s.act); var c = $('envCard').querySelector('.k'); if (c) c.textContent = k + ' · 3 · ' + c.textContent; }
+      else if (s.type === 's_evid') { goTo(s.act); selId = s.act.id; var fs = X.co.filter(function (a) { return a.floor === s.lbl && /^cf-/.test(a.id); });
+        var HN = { West: L('Oeste', 'West'), North: L('Norte', 'North'), South: L('Sur', 'South') }, ae = (s.act.airElevated || []).map(function (h) { return HN[h] || h; });
+        infoCard(k + ' · 4 · ' + L('Evidencia', 'Evidence'), nm(s.lbl), '<p>' + (ae.length ? L('Muestra de aire elevada (Coastal): pasillo ', 'Elevated air sample (Coastal): ') + esc(ae.join(', ')) + (B.lang === 'en' ? ' hallway' : '') + '.' : L('Las tres muestras de aire de este piso salieron normales (Coastal).', 'The three air samples on this floor were normal (Coastal).')) + '</p>' + (fs.length ? '<ul style="padding-left:18px;margin:6px 0">' + fs.map(function (a) { return '<li><b>' + esc(tx(a, 'title') || tx(a, 'location')) + '</b>' + (a.quantity ? ': ' + esc(a.quantity) : '') + '</li>'; }).join('') + '</ul>' : '') + evid(s.lbl) + '<p style="margin:2px 0"><a href="./coastal.html?floor=' + encodeURIComponent(s.lbl) + '&lang=' + (B.lang === 'en' ? 'en' : 'es') + '" target="_top" style="font-weight:700;color:#1F5A5C">' + L('Laboratorio y fotos en Tu pasillo →', 'Lab results and photos in Your hallway →') + '</a></p>'); }
+      else if (s.type === 's_work') { goTo(s.act); selId = s.act.id; if (focus) focus.t0 = performance.now(); infoCard(k + ' · 5 · SERVPRO', nm(s.lbl), steps(workList(s.act)) + '<p class="envnote" style="margin-top:8px">' + L('La animación muestra solo lo reportado para este piso. La ubicación dentro del pasillo es esquemática.', 'The animation shows only what is reported for this floor. The position inside the hallway is schematic.') + '</p>' + evid(s.lbl)); }
+      else if (s.type === 's_clear') { focus = null; selId = null; aerial(); infoCard(k + ' · 6', L('Liberación', 'Clearance'), steps([[X.temp.length ? 1 : 0, X.temp.length ? L('Coastal: liberación temporal, Oeste y Sur, pisos ', 'Coastal: temporary clearance, West and South, floors ') + flist(X.temp) : L('Coastal: ninguna liberación confirmada', 'Coastal: no clearance confirmed')], [0, L('Reportado por SERVPRO, sin confirmación escrita de Coastal: pisos ', 'Reported by SERVPRO, no written confirmation from Coastal: floors ') + (flist(X.rep) || '—')], [0, L('Pasillo Norte sin resultado: pisos ', 'North hallway with no result: floors ') + (flist(X.pendN) || '—')]]) + '<p class="envnote" style="margin-top:8px">' + L('“Reportado por SERVPRO” no es una liberación. Verde azulado: confirmado por Coastal, solo en los pasillos indicados.', '“Reported by SERVPRO” is not a clearance. Teal: confirmed by Coastal, only for the hallways named.') + '</p>'); }
+      else if (s.type === 's_next') { focus = null; selId = null; aerial(); var it = [[0, L('Reporte escrito de Coastal de la inspección del 21 dic.', 'Coastal’s written report of the Dec 21 inspection')]];
+        if (X.prog.length) it.push([0, L('Terminar el alcance en los pisos ', 'Complete the scope on floors ') + flist(X.prog) + L('; luego la prueba de Coastal', '; then Coastal’s test')]);
+        if (X.noClean.length) it.push([0, L('Limpieza y prueba: ', 'Cleaning and test: ') + flist(X.noClean.map(function (l) { return l === 'PH' ? 'Penthouse' : L('piso ', 'floor ') + l; }))]);
+        it.push([0, L('Inspección municipal de muros antes de cerrar', 'City wall inspection before any wall is closed')]); it.push([X.rebuilt ? 1 : 0, L('Reconstrucción: ', 'Reconstruction: ') + X.rebuilt + L(' de ', ' of ') + X.hr.length + L(' pisos', ' floors')]);
+        infoCard(k + ' · 7', L('Qué sigue', 'What’s next'), steps(it) + ((REC.revisions || []).length ? '<h5 style="font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:10px 0 4px">' + L('Revisiones del reporte', 'Report revisions') + '</h5><ul style="padding-left:18px;margin:2px 0;font-size:.78rem">' + REC.revisions.map(function (r) { return '<li>Rev ' + esc(r.rev) + ' · ' + fmt(r.date) + ' · ' + r.sheets + L(' hojas', ' sheets') + (r.current ? L(' · vigente', ' · current') : '') + '</li>'; }).join('') + '</ul>' : '') + (REC.viewUrl ? '<p style="margin:8px 0 2px"><a href="' + esc(REC.viewUrl) + '" target="_blank" rel="noopener" style="font-weight:700;color:#1F5A5C">' + L('Abrir el reporte completo →', 'Open the full report →') + '</a></p>' : '')); }
+      tour.hl = s.hl ? s.hl.map(toF) : null;
+    }
     function buildChanged() { var prev = SNAPS[Math.max(0, LAST - 1)], ch = diff(prev.activities, SNAPS[LAST].activities); return [{ type: 'cintro', dur: 5, n: ch.length, prev: prev }].concat(ch.map(function (a) { return { type: 'act', act: a, dur: 7, mode: 'changed' }; }), [{ type: 'csum', dur: 10, ch: ch }]); }
     var total = function () { return tour.scenes.reduce(function (s, x) { return s + x.dur; }, 0); };
     function enter(i) {
-      tour.i = i; tour.t = 0; var s = tour.scenes[i]; if (!s) return;
-      if (s.type === 'act') select(s.act, s.mode);
+      tour.i = i; tour.t = 0; var s = tour.scenes[i]; if (!s) return; tour.hl = null;
+      if (s.type.indexOf('s_') === 0) { hush(); storyEnter(s); }
+      else if (s.type === 'act') select(s.act, s.mode);
       else {
         focus = null; selId = null; aerial(); hush();
         if (s.type === 'intro') infoCard(L('Recorrido guiado', 'Guided tour'), L('Estado del proyecto · ', 'Project status · ') + fmt(SNAPS[view.planned ? LAST : view.index].id), '<p>' + L('Últimas condiciones verificadas, generadas desde los datos del proyecto.', 'The latest verified conditions, generated from the project data.') + '</p>' + kpis(acts()));
@@ -185,7 +247,7 @@
     function inf() { $('envInf').textContent = (tour.i + 1) + '/' + tour.scenes.length + ' · ' + Math.round(total() / tour.speed) + ' s'; }
     function play() { if (tour.i < 0 || (tour.i >= tour.scenes.length - 1 && tour.t >= tour.scenes[tour.scenes.length - 1].dur)) enter(0); tour.playing = true; tour.last = performance.now(); $('envPlay').textContent = '❚❚'; }
     function pause() { tour.playing = false; $('envPlay').textContent = '▶'; }
-    function load(kind) { setOn(true); tour.kind = kind; if (kind === 'changed') setView(LAST, false); tour.scenes = kind === 'changed' ? buildChanged() : buildFull(); enter(0); play(); }
+    function load(kind) { setOn(true); tour.kind = kind; setView(LAST, false); tour.scenes = kind === 'changed' ? buildChanged() : kind === 'full' ? buildFull() : kind === 'one' ? [buildChanged()[0]].concat(buildStory(false)) : buildStory(kind === 'mine'); enter(0); play(); }
 
     /* ---------- panels ---------- */
     function bucket(l) { var b = { completed: [], in_progress: [], pending_review: [], critical: [], upcoming: [], finding: [] }; l.forEach(function (a) { (b[a.currentStatus] = b[a.currentStatus] || []).push(a); }); return b; }
@@ -230,13 +292,13 @@
     /* ---------- on / off ---------- */
     function setOn(v) {
       if (ENV.on === v) return; ENV.on = v; document.body.classList.toggle('envmode', v); $('envToggle').setAttribute('aria-pressed', v); $('envSched').setAttribute('aria-pressed', !v); ov.hidden = !v; panel.hidden = !v;
-      if (v) { B.pilotPause(); B.bldPrep(); B.bPause(); B.setSel(null); texts(); pane(); tour.scenes = buildFull(); inf(); aerial(); }
+      if (v) { B.pilotPause(); B.bldPrep(); B.bPause(); B.setSel(null); texts(); pane(); tour.scenes = buildStory(false); tour.hl = null; inf(); aerial(); }
       else { pause(); hush(); focus = null; offset(false); B.floors.forEach(function (fl) { fl.g.visible = true; fl.lineM.opacity = 0.9; }); ring.visible = false; Object.keys(F).forEach(function (k) { Object.keys(F[k].arms).forEach(function (a) { F[k].arms[a].m.visible = false; }); }); $('envCard').hidden = true; B.bRefresh(); }
       window.dispatchEvent(new Event('resize'));
     }
     window.addEventListener('resize', function () { if (!ENV.on) return; var r = viewer.getBoundingClientRect(), top = r.top + window.scrollY; if (top + r.height > window.innerHeight + 4 && window.innerHeight - top > 380) { viewer.style.setProperty('height', Math.round(window.innerHeight - top - 8) + 'px', 'important'); try { B.resize(); } catch (e) { } } voKey = ''; });
     $('envToggle').onclick = function () { if (B.mode !== 'building') { try { B.setMode('building'); } catch (e) { } } setOn(true); texts(); }; $('envSched').onclick = function () { setOn(false); texts(); };
-    $('envTour').onclick = function () { load('full'); };
+    $('envTour').onclick = function () { load('story'); }; $('envMine').onclick = function () { load('mine'); };
     $('envChanged').onclick = function () { load('changed'); };
     $('envPlay').onclick = function () { tour.playing ? pause() : play(); };
     $('envRestart').onclick = function () { enter(0); play(); };
@@ -265,12 +327,18 @@
         var f = toF(a.floor); armsOf(a).forEach(function (arm) { var k = f + arm, r = { critical: 4, temp_clear: 3, finding: 2, pending_review: 1 }[a.currentStatus]; if (!marks[k] || marks[k].r < r) marks[k] = { r: r, s: a.currentStatus }; });
       });
       B.floors.forEach(function (fl) {
-        var R = F[fl.f], isF = focus && focus.f === fl.f, dim = focus && !isF; fl.g.visible = !(focus && fl.f > focus.f); if (dim) fl.balc.visible = false; fl.lineM.opacity = dim ? 0.18 : 0.9;
+        var R = F[fl.f], isF = focus && focus.f === fl.f, dim = (focus && !isF) || (!focus && tour.hl && tour.hl.indexOf(fl.f) < 0); fl.g.visible = !(focus && fl.f > focus.f); if (dim) fl.balc.visible = false; fl.lineM.opacity = dim ? 0.18 : 0.9;
         fl.shellM.color.copy(WHITE); fl.shellM.opacity = dim ? 0.035 : isF ? 0.2 : 0.12; if (!fl.shellM.transparent) { fl.shellM.transparent = true; fl.shellM.depthWrite = false; fl.shellM.needsUpdate = true; }
         if (fl.shellM.emissive) fl.shellM.emissive.setScalar(0); fl.g.scale.x = fl.g.scale.z = 1;
         if (!R) return; var a = m['hr-f' + B.lab(fl.f)], s = a ? a.currentStatus : 'upcoming';
         fl.cor.visible = true; fl.corM.color.set(color(s)); fl.corM.transparent = true; fl.corM.opacity = (dim ? 0.16 : (s === 'in_progress' ? 0.7 + 0.3 * pulse : s === 'reported' ? 0.6 : 0.95)) * (view.planned ? 0.6 : 1);
         fl.lineM.color.setHex(isF ? 0x8E6A3E : 0x7D8A86);
+        if (R.fx || (isF && a && a.stages)) {
+          var fx = fxOf(fl.f), on = isF && a && a.stages && !view.planned, e = on ? Math.max(0, (now - (focus.t0 || now)) / 1000) : 0, st = on ? a.stages : {}, ramp = function (t0) { return Math.max(0, Math.min(1, (e - t0) / 1.6)); };
+          var w = st.carpet === 'completed' ? ramp(0.4) * 0.9 : st.carpet === 'in_progress' ? ramp(0.4) * (0.35 + 0.25 * pulse) : 0, tn = st.containment === 'completed' ? ramp(2.2) * (0.26 + 0.08 * pulse) : 0, sc = on && a.scrubbers ? ramp(4) : 0;
+          fx.wood.forEach(function (m) { m.visible = w > 0.01; m.material.opacity = w; }); fx.tent.forEach(function (m) { m.visible = tn > 0.01; m.material.opacity = tn; });
+          fx.scr.forEach(function (m, i) { m.visible = sc > 0.01; m.material.opacity = sc * 0.95; var k = 1 + 0.12 * Math.sin(t * 4 + i * 2); m.scale.set(k, 1, k); });
+        }
         Object.keys(R.arms).forEach(function (arm) {
           var o = R.arms[arm], mk = marks[fl.f + arm], hot = isF && focus.arms.indexOf(arm) >= 0;
           o.m.visible = !!(mk || hot); if (!o.m.visible) return;
@@ -287,7 +355,7 @@
       } else { ring.visible = false; tag.hidden = true; }
     };
     texts();
-    window.__envTwin = { load: load, setOn: setOn, tour: tour, total: total, diff: diff, data: DATA, setView: setView };
+    window.__envTwin = { load: load, setOn: setOn, tour: tour, total: total, diff: diff, data: DATA, setView: setView, pause: pause, play: play, texts: texts, focusFloor: function (l) { var a = byId(acts())['hr-f' + l]; if (a) { tab = 'floor'; texts(); pane(); select(a); } } };
     var auto = !/[?&]env=0/.test(location.search), tries = 0;
     (function start() { if (!auto || ENV.on) return; if (B.mode !== 'building' || performance.now() < 2500) { if (++tries < 40) setTimeout(start, 400); return; } setOn(true); texts(); var l = myLbl(); if (l) { tab = 'floor'; texts(); pane(); select(byId(acts())['hr-f' + l]); } })();
   }

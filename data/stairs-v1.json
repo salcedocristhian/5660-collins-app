@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "2026-12-28.2",
+  "reviewedBy": "MTD",
+  "status": "design",
+  "notice": {
+    "en": "Design illustration · planned work, not approved or installed",
+    "es": "Ilustración de diseño · trabajo planeado, no aprobado ni instalado"
+  },
+  "sources": [
+    {
+      "id": "A1.1",
+      "title": "5660 Collins – Infill at Existing Stair Guardrails, sheets A1.0 and A1.1",
+      "by": "Relats Engineering Corp.",
+      "date": "2026-09-16",
+      "revision": "Rev. 1 · signed December 10, 2026",
+      "status": "signed",
+      "use": "Stair sections, riser counts, plan dimensions, guardrail infill detail"
+    },
+    {
+      "id": "M",
+      "title": "Stair Pressurization System, sheets M-1.0 to M-5.0",
+      "by": "Relats Engineering Corp.",
+      "date": "2026-12-10",
+      "revision": "Signed December 23, 2026 · preliminary set",
+      "status": "preliminary",
+      "use": "Which stairs are pressurized, fan and relief locations, corridor exhaust, sequence of operations"
+    },
+    {
+      "id": "G",
+      "title": "ELSS Implementation – Stair Pressurization and Elevator Lobby Smoke Enclosures, sheets G-1.0 and A-1.0 to A-1.3",
+      "by": "Relats Engineering Corp.",
+      "date": "2026-12-12",
+      "revision": "Received December 23, 2026 · preliminary set",
+      "status": "preliminary",
+      "use": "Scope statement and stair identification by floor"
+    },
+    {
+      "id": "RA",
+      "title": "Rational analysis (ELSS)",
+      "by": "Initial draft, not sealed",
+      "date": "",
+      "revision": "Draft",
+      "status": "draft",
+      "use": "Not used for any value shown here"
+    }
+  ],
+  "registration": {
+    "note": "Sheet A1.0 plan (1/16\" = 1'-0\") registered to the model's tower plan. Checked against the corridor spine, both corridor arms and the facade outline.",
+    "pdfPointsPerFoot": 4.45,
+    "originPdf": [
+      1528.0,
+      66.5
+    ],
+    "confidence": "±1 ft"
+  },
+  "levels": {
+    "note": "The model has 21 levels: lobby, residential 2 to 12, 14 to 21 (no 13th floor) and Penthouse. Sheet A1.1 counts structural levels (2nd to 20th, 21st); the M and G sheets use the residents' labels (2 to 21, PH). Model floor heights are uniform (200 ft / 21); sheet A1.1 gives 10'-10\" lobby, 9'-1\" typical and 10'-0\" at the top levels.",
+    "segments": [
+      {
+        "from": 1,
+        "to": 2,
+        "flights": [
+          5,
+          8,
+          5
+        ],
+        "sheet": "A1.1",
+        "real": "10'-10\""
+      },
+      {
+        "from": 2,
+        "to": 20,
+        "flights": [
+          8,
+          7
+        ],
+        "sheet": "A1.1",
+        "real": "9'-1\" typical"
+      },
+      {
+        "from": 20,
+        "to": 21,
+        "flights": [
+          8,
+          8
+        ],
+        "sheet": "A1.1",
+        "real": "10'-0\""
+      },
+      {
+        "from": 21,
+        "to": 22,
+        "flights": [
+          17
+        ],
+        "sheet": "A1.1",
+        "real": "10'-0\" · single flight, drawn simplified"
+      }
+    ]
+  },
+  "geometry": {
+    "tread": 0.8333,
+    "flightWidth": 3.75,
+    "landing": 4.0,
+    "boxWidth": 7.5,
+    "guardHeight": 3.5,
+    "source": "A1.1 plan and detail: 7'-6\" overall, 3'-9\" per flight, 10\" tread typical, 4'-0\" landing"
+  },
+  "stairs": [
+    {
+      "id": "ST1",
+      "label": "Stair 1",
+      "plan": [
+        65.6,
+        59.8
+      ],
+      "angle": 0,
+      "length": 18,
+      "topLevel": 22,
+      "pressurized": false,
+      "infill": true,
+      "source": "A1.1 Stairway #1 · M-1.0 scope note",
+      "confidence": "plan ±1 ft",
+      "en": "Stair 1 · natural ventilation. Not part of the pressurization scope (M-1.0).",
+      "es": "Escalera 1 · ventilación natural. Fuera del alcance de presurización (M-1.0)."
+    },
+    {
+      "id": "ST2",
+      "label": "Stair 2",
+      "plan": [
+        48.2,
+        97.3
+      ],
+      "angle": 2.6494,
+      "length": 14.5,
+      "topLevel": 21,
+      "pressurized": true,
+      "infill": true,
+      "fan": "SPF-1",
+      "relief": "wall",
+      "source": "A1.1 Stairway #2 · M-2.0 · M-5.0",
+      "confidence": "plan ±1 ft",
+      "en": "Stair 2 · mechanical pressurization planned (M-1.0).",
+      "es": "Escalera 2 · presurización mecánica planeada (M-1.0)."
+    },
+    {
+      "id": "ST3",
+      "label": "Stair 3",
+      "plan": [
+        108.1,
+        97.1
+      ],
+      "angle": 0.4882,
+      "length": 14.5,
+      "topLevel": 22,
+      "pressurized": true,
+      "infill": true,
+      "fan": "SPF-2",
+      "relief": "roof",
+      "source": "A1.1 Stairway #3 · M-2.0 · M-5.0",
+      "confidence": "plan ±1 ft",
+      "en": "Stair 3 · mechanical pressurization planned (M-1.0).",
+      "es": "Escalera 3 · presurización mecánica planeada (M-1.0)."
+    }
+  ],
+  "objects": [
+    {
+      "id": "fan-ST2",
+      "type": "fan",
+      "stair": "ST2",
+      "level": 1,
+      "sheet": "M-2.0",
+      "confidence": "schematic position",
+      "en": "Supply fan SPF-1, in line, at the lobby-level ceiling. Outside air enters through a wall grille.",
+      "es": "Ventilador de suministro SPF-1, en línea, en el cielo del nivel lobby. El aire exterior entra por una rejilla en el muro."
+    },
+    {
+      "id": "fan-ST3",
+      "type": "fan",
+      "stair": "ST3",
+      "level": 1,
+      "sheet": "M-2.0",
+      "confidence": "schematic position",
+      "en": "Supply fan SPF-2, in line, at the lobby-level ceiling. Outside air enters through a wall grille.",
+      "es": "Ventilador de suministro SPF-2, en línea, en el cielo del nivel lobby. El aire exterior entra por una rejilla en el muro."
+    },
+    {
+      "id": "relief-ST2",
+      "type": "relief",
+      "stair": "ST2",
+      "level": 20,
+      "sheet": "M-5.0",
+      "confidence": "schematic position",
+      "en": "Stair 2 pressure relief: barometric damper ducted to the exterior near the top of the stair (M-5.0).",
+      "es": "Alivio de presión de la escalera 2: damper barométrico con ducto al exterior en la parte alta de la escalera (M-5.0)."
+    },
+    {
+      "id": "relief-ST3",
+      "type": "relief",
+      "stair": "ST3",
+      "level": 22,
+      "sheet": "M-5.0",
+      "confidence": "schematic position",
+      "en": "Stair 3 pressure relief: barometric damper and gravity hood at the roof (M-5.0).",
+      "es": "Alivio de presión de la escalera 3: damper barométrico y campana de gravedad en el techo (M-5.0)."
+    },
+    {
+      "id": "exhaust",
+      "type": "exhaust",
+      "levels": [
+        2,
+        21
+      ],
+      "sheet": "M-3.0 / M-4.0",
+      "confidence": "approximate route",
+      "en": "Corridor exhaust: ceiling grilles and a duct along the elevator vestibule on levels 2 to 21. Separate from the stair supply air.",
+      "es": "Extracción del pasillo: rejillas de cielo y un ducto a lo largo del vestíbulo de ascensores en los niveles 2 a 21. Es independiente del aire de suministro de las escaleras."
+    },
+    {
+      "id": "infill",
+      "type": "infill",
+      "sheet": "A1.1",
+      "permit": "guardrails",
+      "confidence": "per detail",
+      "en": "New infill at the existing guardrails: 1/2\" × 1/2\" aluminum channel frame with steel mesh, fastened to the existing 1-1/4\" pipe rails and 2\" × 2\" posts. Openings must reject a 4\" sphere. No new handrails; existing handrails remain.",
+      "es": "Infill nuevo en los guardrails existentes: marco de canal de aluminio de 1/2\" × 1/2\" con malla de acero, fijado a los tubos existentes de 1-1/4\" y a los postes de 2\" × 2\". Las aberturas no deben dejar pasar una esfera de 4\". No hay pasamanos nuevos; los existentes permanecen."
+    }
+  ],
+  "sequence": {
+    "sheet": "M-5.0",
+    "en": [
+      "A smoke or heat detector outside the stairs, a manual pull station or another fire alarm device starts the pressurization fans for Stairs 2 and 3 and the corridor exhaust fans for levels 2 to 21.",
+      "Normal air-conditioning serving corridors and elevator lobbies shuts down and its fire/smoke dampers close.",
+      "Motorized dampers at the fans open before the fans start.",
+      "Barometric relief dampers open on their own to prevent over-pressure in the stairs.",
+      "If the smoke detector in a pressurization duct activates, only that fan stops and a supervisory signal is sent."
+    ],
+    "es": [
+      "Un detector de humo o calor fuera de las escaleras, una estación manual u otro dispositivo de alarma enciende los ventiladores de presurización de las escaleras 2 y 3 y los extractores de pasillo de los niveles 2 a 21.",
+      "El aire acondicionado normal de pasillos y vestíbulos de ascensores se apaga y sus dampers de fuego y humo se cierran.",
+      "Los dampers motorizados de los ventiladores abren antes de que estos arranquen.",
+      "Los dampers barométricos de alivio abren solos para evitar sobrepresión en las escaleras.",
+      "Si se activa el detector de humo de un ducto de presurización, solo se detiene ese ventilador y se envía una señal de supervisión."
+    ]
+  },
+  "openItems": [
+    {
+      "en": "The pressurization design is preliminary and is being coordinated with the engineer. Details may change before a permit application is filed.",
+      "es": "El diseño de presurización es preliminar y está en coordinación con el ingeniero. Los detalles pueden cambiar antes de radicar la solicitud de permiso."
+    },
+    {
+      "en": "Stair doors, the flights above the roof at Stair 1 and the exact position of fans, ducts and dampers are not modeled to dimension.",
+      "es": "Las puertas de escalera, los tramos sobre el techo en la escalera 1 y la posición exacta de ventiladores, ductos y dampers no están modelados a medida."
+    }
+  ],
+  "tour": [
+    {
+      "id": "over",
+      "dur": 8,
+      "layer": "press",
+      "shot": "overview",
+      "en": [
+        "Three stairs",
+        "Stairs 2 and 3 get mechanical pressurization. Stair 1 is naturally ventilated and is not part of that scope."
+      ],
+      "es": [
+        "Tres escaleras",
+        "Las escaleras 2 y 3 reciben presurización mecánica. La escalera 1 es de ventilación natural y no entra en ese alcance."
+      ]
+    },
+    {
+      "id": "trace",
+      "dur": 14,
+      "layer": "press",
+      "shot": "trace",
+      "stair": "ST2",
+      "en": [
+        "Stair 2, lobby to the top",
+        "A supply fan at the lobby-level ceiling pushes outside air into the stair. The flights follow the riser counts on sheet A1.1."
+      ],
+      "es": [
+        "Escalera 2, del lobby a la parte alta",
+        "Un ventilador en el cielo del nivel lobby empuja aire exterior hacia la escalera. Los tramos siguen el número de contrahuellas de la hoja A1.1."
+      ]
+    },
+    {
+      "id": "landing",
+      "dur": 13,
+      "layer": "press",
+      "shot": "landing",
+      "stair": "ST2",
+      "en": [
+        "Pressure with doors closed",
+        "Blue shows supply air rising inside the stair. Relief is separate: a damper to the exterior near the top of Stair 2 and a roof hood at Stair 3."
+      ],
+      "es": [
+        "Presión con las puertas cerradas",
+        "El azul muestra el aire de suministro subiendo dentro de la escalera. El alivio es aparte: un damper al exterior en la parte alta de la escalera 2 y una campana en el techo de la escalera 3."
+      ]
+    },
+    {
+      "id": "exhaust",
+      "dur": 12,
+      "layer": "press",
+      "shot": "corridor",
+      "en": [
+        "Corridor exhaust",
+        "Amber shows the corridor exhaust on this floor. It is a different system from the stair supply air."
+      ],
+      "es": [
+        "Extracción del pasillo",
+        "El ámbar muestra la extracción del pasillo en este piso. Es un sistema distinto del aire de suministro de las escaleras."
+      ]
+    },
+    {
+      "id": "infill",
+      "dur": 14,
+      "layer": "infill",
+      "shot": "flight",
+      "stair": "ST2",
+      "en": [
+        "Guardrail infill",
+        "New mesh infill in the existing guardrails of Stairs 1, 2 and 3. Existing handrails stay. Permit BC2628393 is in City review."
+      ],
+      "es": [
+        "Infill en los guardrails",
+        "Infill nuevo de malla en los guardrails existentes de las escaleras 1, 2 y 3. Los pasamanos existentes permanecen. El permiso BC2628393 está en revisión de la Ciudad."
+      ]
+    },
+    {
+      "id": "end",
+      "dur": 14,
+      "layer": "press",
+      "shot": "overview",
+      "en": [
+        "Design, not field results",
+        "Everything shown is planned design from the drawings. Nothing here is a test result or an approval. Open questions are listed in Details."
+      ],
+      "es": [
+        "Diseño, no resultados de campo",
+        "Todo lo que se muestra es diseño planeado tomado de los planos. Nada aquí es un resultado de prueba ni una aprobación. Las preguntas abiertas están en Detalles."
+      ]
+    }
+  ]
+}
