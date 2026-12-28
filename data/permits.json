@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "version": "20261214-guardrails-review-v32.1",
-  "updatedAt": "2026-12-25",
+  "version": "20261228-permits",
+  "updatedAt": "2026-12-28",
   "approvalStatus": "draft",
   "approvalNote": "November 30 corridor sequencing update; other permits retain their last documented statuses. Current City permit reviews and area-specific inspection outcomes require verification. No automatic resident notifications. December 7 elevator permit verified from supplied City work permit; other permits retain last documented statuses. December 8: existing issued chiller pump permit synchronized across resident views; inspection results unverified. December 10: City correction report dated December 3 for BC2628393 and City application dated November 25 for BPI2650811 reconciled; live portal verification remains unavailable. December 10 Boiler #2 estimate request recorded as coordination only; no permit status changed. December 11: Fire Department confirms alarm and sprinkler under review; extension request referred, not approved. Stair guardrail file upload confirmed for matching scope; complete resubmittal and issuance pending. December 14: Class V CLV-20260370 intake approved; review assigned; technical review and issuance pending. December 14: guardrail submittal received and current review due date documented from City portal; no issuance confirmed. December 19: hallway permit next step updated from SERVPRO’s Dec 15–18 reports (cleaning reported; Coastal follow-up tests requested for Dec 21, not confirmed). No permit status changed. December 19: stair pressurization entry updated from Relats’ December 11 preliminary drawings and HDC’s December 13 drawings; no permit filed. December 25: hallway permit next step updated from Coastal’s December 21 inspection and December 22 reply and SERVPRO’s December 23 closeouts. No permit status changed.",
   "display": {
@@ -31,10 +31,10 @@
       "board": true
     },
     {
-      "date": "2026-12-28",
-      "title": "Stairwell guardrails · City review due",
-      "ref": "BC2628393",
-      "qualifier": "City review due date; not issuance or construction deadline",
+      "date": "2026-12-31",
+      "title": "Class V permit review",
+      "ref": "CLV-20260370",
+      "qualifier": "Estimated review date only",
       "board": false
     },
     {
@@ -43,153 +43,144 @@
       "ref": "ELSS0126-0005",
       "qualifier": "Reported, verify terms",
       "board": true
+    },
+    {
+      "date": "2027-01-06",
+      "title": "Stairwell guardrails · Fire Building Review",
+      "ref": "BC2628393",
+      "qualifier": "Review due date only",
+      "board": false
     }
   ],
   "items": [
+    {
+      "id": "guardrails",
+      "group": "review",
+      "scope": "Stairwell guardrails",
+      "number": "BC2628393",
+      "status": "Building passed Dec 21 · Fire and final review pending",
+      "next": "Fire review due Jan 6, 2027",
+      "bond": "TBD",
+      "duration": "TBD",
+      "completion": "TBD",
+      "note": "Stairs 1–3. The City lists the application as Applied. Initial fees of $150 are paid, with $0 outstanding as of Dec 28. Confirm issuance and obtain the permit card before installation.",
+      "asOf": "2026-12-28",
+      "ivr": "398264",
+      "es": {
+        "scope": "Barandas de escaleras",
+        "status": "Building aprobado el 21 dic. · Faltan Fire y la revisión final",
+        "next": "Revisión de Fire prevista para el 6 ene. 2027",
+        "note": "Escaleras 1 a 3. La Ciudad registra la solicitud como presentada. Se pagaron los $150 iniciales y el saldo al 28 de diciembre es $0. Confirmar la emisión y obtener la tarjeta del permiso antes de instalar.",
+        "reviewPath": [
+          {
+            "label": "Construcción",
+            "detail": "Mariela Rancel · Aprobado el 21 dic.",
+            "state": "done"
+          },
+          {
+            "label": "Prevención de incendios",
+            "detail": "Tom Armstrong · En revisión hasta el 6 ene. de 2027",
+            "state": "current"
+          },
+          {
+            "label": "Cierre de la revisión",
+            "detail": "Anthony Cruz · En revisión",
+            "state": "current"
+          }
+        ]
+      },
+      "reviewPath": [
+        {
+          "label": "Building",
+          "detail": "Mariela Rancel · Passed Dec 21",
+          "state": "done"
+        },
+        {
+          "label": "Fire Building",
+          "detail": "Tom Armstrong · Under review, due Jan 6, 2027",
+          "state": "current"
+        },
+        {
+          "label": "Submittal Version Complete",
+          "detail": "Anthony Cruz · Under review",
+          "state": "current"
+        }
+      ]
+    },
     {
       "id": "sprinkler",
       "group": "review",
       "scope": "Fire sprinkler (ELSS)",
       "number": "FP0826-7612",
-      "status": "Under review — Fire Department confirmed Dec 11",
-      "next": "Verify remaining City corrections. Continue both permit processes and obtain written extension decision and revised compliance deadline; no new deadline confirmed.",
+      "status": "Latest posted review failed Dec 4",
+      "next": "Correct area and link ELSS plans",
       "bond": "Yes",
       "duration": "10 months",
       "completion": "Aug 2027, est.",
-      "note": "Submitted Aug 31. First City comments Sep 18. Updated fire pump flow test performed Sep 23. Project team reports one additional file uploaded November 17; no acceptance or issued permit confirmed. On December 11, Chief Joseph Bacallao acknowledged the ELSS extension request for violation FD2025-06502 and referred it to the Fire Marshal and High-Rise Inspector. Fire Alarm FP1126-7824 and Fire Sprinkler FP0826-7612 are confirmed under review. The extension, revised compliance deadline, permit issuance and resolution of prior corrections remain unconfirmed.",
-      "asOf": "2026-12-11"
+      "note": "Fire requested plans linked to ELSS0126-0005 and correction of the 2,000 sq ft declared on the application. The design professional must confirm the full area for fee calculation. The ELSS extension is unconfirmed.",
+      "asOf": "2026-12-28",
+      "es": {
+        "scope": "Rociadores contra incendios (ELSS)",
+        "status": "Última revisión publicada rechazada el 4 dic.",
+        "next": "Corregir el área y vincular planos ELSS",
+        "note": "Bomberos solicitó vincular los planos a ELSS0126-0005 y corregir los 2,000 pies² declarados. El diseñador debe confirmar el área total para calcular las tarifas. La extensión de ELSS sigue sin confirmarse."
+      }
     },
     {
       "id": "corridor",
       "group": "issued",
       "scope": "Hallway remediation / drywall",
       "number": "BC2628687",
-      "status": "Issued November 6, 2026",
-      "next": "Written Coastal clearance for each area and a City wall inspection are required before closing walls. SERVPRO reported closeouts on Floors 6, 7, 17, 19 and 20. Written Coastal results remain pending.",
+      "status": "Issued Nov 6 · Reinspection required",
+      "next": "Coordinate three reinspections",
       "bond": "Yes",
       "duration": "Rolling schedule by floor, subject to approvals and inspections.",
       "completion": "Remediation projection only; final flooring installation date unconfirmed",
-      "note": "City of Miami Beach Work Permit and Permit Card dated November 6, 2026 confirm issuance of BC2628687 (master BPI2649156; expires May 5, 2027; IVR 403996). The PM reported Side A containment, selective drywall removal and remediation completed in the Floor 2 pilot's first week, with Air MD post-remediation testing November 16. The latest written area-specific clearance and framing inspection results have not been verified for the November 30 update; this is not authorization to close the wall. Other floors and ELSS trades remain separate.",
-      "reviewPath": [
-        {
-          "label": "Application filed",
-          "detail": "September 2026; cost affidavit requested Sep 28",
-          "state": "done"
-        },
-        {
-          "label": "County RER submitted",
-          "detail": "UP26079525, Oct 1",
-          "state": "done"
-        },
-        {
-          "label": "County asbestos review approved",
-          "detail": "M2027000526, Oct 21",
-          "state": "done"
-        },
-        {
-          "label": "County approval",
-          "detail": "2027004562, Oct 22",
-          "state": "done"
-        },
-        {
-          "label": "Intake / Fire Building",
-          "detail": "Pass — Oct 29, 2026",
-          "state": "done"
-        },
-        {
-          "label": "Structural / Mechanical / Electrical",
-          "detail": "Not Required — Structural/Mechanical Oct 29; Electrical Oct 30",
-          "state": "done"
-        },
-        {
-          "label": "Building / Flood",
-          "detail": "Historic October portal review status; superseded by verified City permit issuance November 6. Individual inspection results are not inferred.",
-          "state": "done"
-        },
-        {
-          "label": "Plumbing / Planning / Elevator",
-          "detail": "Historic October portal review status; superseded by verified City permit issuance November 6. Individual inspection results are not inferred.",
-          "state": "done"
-        },
-        {
-          "label": "Submittal Version Complete",
-          "detail": "Historic October portal review status; superseded by verified City permit issuance November 6. Individual inspection results are not inferred.",
-          "state": "done"
-        },
-        {
-          "label": "City permit issuance",
-          "detail": "ISSUED November 6, 2026 (City permit card); site access, Fire/AHJ safeguards and contractor release remain separately required.",
-          "state": "done"
-        },
-        {
-          "label": "Floor 2 pilot authorization / mobilization",
-          "detail": "Pilot underway; Floor 2 Side A remediation and November 16 Air MD sampling were reported in prior updates. Later area-specific clearance status must be verified.",
-          "state": "done"
-        },
-        {
-          "label": "Current corridor sequence",
-          "detail": "December 7 update: SERVPRO hallway remediation temporarily paused pending Coastal written protocol and revised schedule.",
-          "state": "next"
-        }
-      ],
-      "asOf": "2026-11-30"
+      "note": "On Nov 23 the City required reinspection of framing, drywall / metal lath and penetration protection. Coordinate electrical scope under ELSPC2601001 and obtain area-specific clearance and required inspections before closing walls.",
+      "asOf": "2026-12-28",
+      "es": {
+        "scope": "Remediación y drywall de pasillos",
+        "status": "Emitido el 6 nov. · Requiere reinspección",
+        "next": "Coordinar tres reinspecciones",
+        "note": "El 23 de noviembre la Ciudad pidió reinspeccionar la estructura de muros, el drywall o malla metálica y la protección de penetraciones. Coordinar el alcance eléctrico de ELSPC2601001 y obtener las autorizaciones e inspecciones por área antes de cerrar muros."
+      }
     },
     {
       "id": "corridor-electrical",
       "group": "review",
-      "scope": "Hallway lighting electrical sub-permit intake",
-      "number": "BPI2650811",
-      "status": "Application submitted November 25, 2026 — electrical permit issuance unverified",
-      "next": "Confirm City intake and electrical trade permit number; coordinate required electrical inspection before affected drywall closure.",
+      "scope": "Hallway lighting electrical sub-permit",
+      "number": "ELSPC2601001",
+      "status": "Active plan review hold · Dec 9",
+      "next": "Revise master BC2628687",
       "bond": "TBD",
       "duration": "TBD",
       "completion": "TBD",
-      "note": "City permit application dated Nov 25 identifies BPI2650811 (IVR 412711) as an electrical alteration request under issued master BC2628687. Existing corridor lights are to be temporarily removed and reinstalled in original locations, floors 2 through penthouse; no new wiring. This is an intake, not issuance. Separate from parking lighting ELC2617980.",
-      "asOf": "2026-11-25"
+      "note": "BPI2650811 closed Nov 30. The City requires electrical scope in the master plans before it can complete this review. Assign a contractor before issuance.",
+      "asOf": "2026-12-28",
+      "es": {
+        "scope": "Subpermiso eléctrico de pasillos",
+        "status": "Revisión bloqueada desde el 9 dic.",
+        "next": "Modificar el permiso principal BC2628687",
+        "note": "BPI2650811 cerró el 30 de noviembre. La Ciudad exige incluir el alcance eléctrico en los planos del permiso principal para completar la revisión. Asignar contratista antes de la emisión."
+      }
     },
     {
       "id": "elevator",
       "group": "issued",
       "scope": "Service / freight elevator · permanent repairs",
       "number": "EVC1026-3372",
-      "status": "Issued November 24, 2026 · VTS reported closeout Dec 21",
-      "next": "VTS reported permit closeout following the December 21 Public Works inspection. Municipal documentation and current service availability remain unverified.",
+      "status": "Finaled · Dec 22, 2026",
+      "next": "Final inspection passed",
       "duration": "Shutdown began December 18 · return to service unverified",
-      "completion": "Confirm service availability with Building Management",
-      "note": "City of Miami Beach Work Permit EVC1026-3372, Elevator - Commercial, contractor Vertical Transportation Services, LLC (ID-000152553). Applied October 28; issued November 24, 2026; expires May 23, 2027. Declared job value: $93,294.45. Permit scope includes a new pit inspection station, pit flood device, pit stop switch, governor rope, final limit switch and pit GFCI; refurbishment of the governor tail sheave, pit buffer and counterweight buffer. The Association's December 9 resident notice states the freight elevator will be taken out of service Friday, December 18 at 6:00 p.m. and remain unavailable until the work is complete and the elevator passes final City inspection.",
-      "asOf": "2026-12-09",
-      "reviewPath": [
-        {
-          "label": "Application filed",
-          "detail": "October 28, 2026",
-          "state": "done"
-        },
-        {
-          "label": "City permit issued",
-          "detail": "November 24, 2026; expires May 23, 2027",
-          "state": "done"
-        },
-        {
-          "label": "Resident shutdown notice",
-          "detail": "Freight elevator out of service beginning Friday, December 18, 2026 at 6:00 p.m.",
-          "state": "done"
-        },
-        {
-          "label": "Refurbishment work",
-          "detail": "VTS work begins during the announced shutdown; completion date not yet confirmed",
-          "state": "next"
-        },
-        {
-          "label": "Final City inspection",
-          "detail": "Required before return to service",
-          "state": "pending"
-        },
-        {
-          "label": "Return to service",
-          "detail": "Management will notify residents after inspection acceptance",
-          "state": "pending"
-        }
-      ]
+      "completion": "Finaled Dec 22, 2026",
+      "note": "City inspection EVI-941703-2026 passed. The City closed the permit on Dec 22. Confirm service availability with management.",
+      "asOf": "2026-12-28",
+      "es": {
+        "scope": "Elevador de servicio y carga · reparaciones permanentes",
+        "status": "Cerrado el 22 dic. de 2026",
+        "next": "Inspección final aprobada",
+        "note": "La Ciudad aprobó la inspección EVI-941703-2026 y cerró el permiso el 22 de diciembre. Consultar la disponibilidad del elevador con la administración."
+      }
     },
     {
       "id": "garage",
@@ -208,89 +199,111 @@
       "group": "review",
       "scope": "Class V · temporary garage flood protection",
       "number": "CLV-20260370",
-      "status": "Intake approved Dec 14 · permit review assigned · technical review pending",
-      "next": "Last documented intake Dec 14. Next step: check reviewer comments, Technical Review assignment, due dates and any additional fees. Complete required field verification and pilot testing as specified. No discharge to Indian Creek before permit issuance and applicable authorization.",
+      "status": "Assigned to Mayra De Torres · Technical review pending",
+      "next": "Review estimated Dec 31",
       "bond": "Not confirmed",
       "duration": "365 days requested",
-      "completion": "Dec 31, 2027 (proposed; not approved)",
-      "note": "Submitted Dec 13 at 4:52 PM; upfront fee paid Dec 14 at 8:46 AM; Stacy Stewart intake approved Dec 14 at 9:11 AM; permit review assigned to Yaima Diaz Fabelo at 9:11 AM. No technical disposition, deadline or issuance confirmed. Separate from BC2526722. Miami-Dade RER EPS application confirmation Dec 13; ePayment confirmation and Review Summary/Tracking screenshots Dec 14, 2026, 10:37–10:40 AM.",
-      "asOf": "2026-12-14"
+      "completion": "Oct 20, 2027 (EPS proposal only)",
+      "note": "The County estimates Dec 31 for permit review. The Dec 14 upfront fee was paid. Verify the separate $2,205.90 invoice dated Dec 23 before payment. EPS lists Oct 20, 2027 as the proposed end date. Confirm the dates and obtain authorization before any discharge.",
+      "asOf": "2026-12-28",
+      "es": {
+        "scope": "Clase V · protección temporal del garaje",
+        "status": "Asignado a Mayra De Torres · Revisión técnica pendiente",
+        "next": "Revisión prevista para el 31 dic.",
+        "note": "El condado estima revisar la solicitud el 31 de diciembre. La tarifa inicial se pagó el 14 de diciembre. Verificar la factura adicional de $2,205.90 del 23 de diciembre antes de pagar. EPS indica el 20 de octubre de 2027 como fecha propuesta de finalización. Confirmar las fechas y obtener autorización antes de cualquier descarga."
+      }
     },
     {
       "id": "lighting",
       "group": "review",
       "scope": "Parking lot lighting",
       "number": "ELC2617980",
-      "status": "November 17 documents uploaded; clerk review pending; not issued",
-      "next": "Clerk acceptance, electrical plan reviews, issuance and final inspection before March 17, 2027",
+      "status": "Corrections required · Dec 4",
+      "next": "Revise and resubmit plans",
       "bond": "No",
       "duration": "3 weeks (field)",
       "completion": "By March 17, 2027 per team-reported hearing deadline, subject to written-order verification",
-      "note": "Former BPI2650249 intake record is CLOSED. New electrical application ELC2617980 created; files uploaded November 17 await clerk review. Related code violation BVE26000408 / magistrate case SMB2026-04192. Hearing report requires ISSUED permit and completed final inspection by March 17, 2027; written City order pending verification. Field construction estimate remains approximately three weeks after issuance."
-    },
-    {
-      "id": "guardrails",
-      "group": "review",
-      "scope": "Stairwell guardrails",
-      "number": "BC2628393",
-      "status": "Approval reported Dec 21 · permit card pending",
-      "next": "MTD reported handrail approval on December 21. Fee payment and the permit card remain pending. Verify issuance before installation.",
-      "bond": "TBD",
-      "duration": "TBD",
-      "completion": "TBD",
-      "note": "City Permit Corrections Report BC2628393 dated December 3, 2026: cycle 2 received November 17, completed December 3 (Fail). Building Fail November 25; Fire Building Pass December 2; Permit Intake Pass November 17; Public Works Pass November 24; Structural Pass November 23; Urban Forestry Pass November 18; Submittal Version Complete Fail December 3 (pending uploads). Building requires complete discipline sheets in one PDF including A-1.0 and A1.1. Earlier comments require narrative responses and numbered bold clouds. No later review outcome, issuance or inspection confirmed. Relats Engineering’s revised two-sheet PDF A1.0 and A1.1, signed December 10, addresses the City’s request to consolidate both sheets in one file under BC2628393. The December 3 correction report remains the last verified City review outcome; narrative response, complete resubmittal, acceptance and permit issuance are not confirmed. Fire and Structural passed their December review cycle as recorded in the report. December 11: City portal confirmed a successful file upload for the matching stair guardrail scope. Relats Engineering’s combined A1.0/A1.1 plans were signed December 10. The screenshot does not show the permit number or filename; BC2628393 is the matching permit in the project tracker. Full resubmittal, response narrative, new review cycle, acceptance and issuance remain unverified. The December 3 failed review remains the last documented outcome. Proposed sequence: stairs 1, 2, 3 top-down, one stair and one floor-to-floor segment at a time; reopen daily, maintain required egress, retain existing rails, no on-site hot work; stair 4 excluded. No installation date confirmed. December 14 portal evidence supersedes the December 11 uncertainty about receipt and active review, not the historical failed outcome. City Civic Access screenshots dated December 14, 2026 confirm BC2628393 is Applied, with the railings submittal received December 11 and review due December 28. Building Review (Mariela Rancel) and Submittal Version Complete (Anthony Cruz) are Under Review. The portal still displays the earlier complete-set/response narrative corrections and a handrail detailing comment; the date and disposition of the latter comment are not shown. No permit issuance, review approval or installation date is confirmed. IVR 398264; applied August 7, 2026; declared valuation $6,000. Scope: metal mesh infill at existing guardrails on stairways 1, 2 and 3. Visible Building handrail comment: both sides of stairs with two or more risers; height 34–38 in AFF, continuity and graspability; Type I round diameter 1.25–2 in or rectangular perimeter 4–6 in, min 1 in cross section; minimum 1.5 in wall clearance and ends return to wall, floor or post; show details; reviewer cites FBCB 1014 and 1011.11. Confirm applicability and response with design team. The portal also shows Pending Uploads as a visible correction, not a newly confirmed failed review.",
-      "asOf": "2026-12-14",
+      "note": "Intake, Flood and Fire passed. Planning was not required. The project team reported a March 17, 2027 compliance deadline. Confirm the written order.",
+      "asOf": "2026-12-28",
+      "es": {
+        "scope": "Iluminación del estacionamiento",
+        "status": "Correcciones requeridas · 4 dic.",
+        "next": "Corregir y volver a presentar planos",
+        "note": "Ingreso, inundaciones y bomberos aprobados. No se exigió revisión de planificación. El equipo informó un plazo de cumplimiento hasta el 17 de marzo de 2027. Verificar la orden escrita.",
+        "reviewPath": [
+          {
+            "label": "Electricidad · 25 nov.",
+            "detail": "Documentar la protección contra sobrecorriente de HT-1, la fotometría y la certificación NRTL.",
+            "state": "current"
+          },
+          {
+            "label": "Estructura · 27 nov.",
+            "detail": "Detallar bases, cimentaciones, anclajes y resistencia al viento.",
+            "state": "current"
+          },
+          {
+            "label": "Medio ambiente · 2 dic.",
+            "detail": "Mostrar la instalación y el cumplimiento de las normas de protección de tortugas. Si se altera el suelo, adjuntar la declaración firmada y las notas de control de erosión y sedimentos.",
+            "state": "current"
+          }
+        ]
+      },
       "reviewPath": [
         {
-          "label": "Permit Intake",
-          "detail": "Pass — Nov 17",
-          "state": "done"
+          "label": "Electrical · Nov 25",
+          "detail": "Provide HT-1 overcurrent protection, photometrics and NRTL listing.",
+          "state": "current"
         },
         {
-          "label": "Urban Forestry",
-          "detail": "Pass — Nov 18",
-          "state": "done"
+          "label": "Structural · Nov 27",
+          "detail": "Show pole bases, foundations, fixture anchors and wind resistance.",
+          "state": "current"
         },
         {
-          "label": "Structural",
-          "detail": "Pass — Nov 23",
-          "state": "done"
-        },
-        {
-          "label": "Public Works",
-          "detail": "Pass — Nov 24",
-          "state": "done"
-        },
-        {
-          "label": "Fire Building",
-          "detail": "Pass — Dec 2",
-          "state": "done"
-        },
-        {
-          "label": "Building",
-          "detail": "Prior Fail Nov 25; Under Review — Mariela Rancel; due Dec 28",
-          "state": "next"
-        },
-        {
-          "label": "Submittal Version Complete",
-          "detail": "Prior Fail Dec 3; submittal received Dec 11; Under Review — Anthony Cruz; overall review due Dec 28",
-          "state": "next"
+          "label": "Environmental · Dec 2",
+          "detail": "Show installation details and turtle protection compliance. Include signed erosion and sediment controls if disturbing soil.",
+          "state": "current"
         }
-      ],
-      "ivr": "398264"
+      ]
     },
     {
       "id": "boiler",
-      "group": "review",
-      "scope": "Boiler / storage tank corrections",
+      "group": "issued",
+      "scope": "Boiler and storage tanks",
       "number": "MEC2605382",
-      "status": "Corrections; issuance unverified",
-      "next": "Obtain the comprehensive estimate and delivery date; confirm engineering authorization and the applicable City permit and violation requirements before scheduling work.",
+      "status": "Issued Nov 19 · Mechanical rough requires reinspection",
+      "next": "Schedule mechanical reinspection",
       "bond": "TBD",
       "duration": "4–8 weeks, est.",
       "completion": "TBD",
-      "note": "Related to code cases BVM26000605 and BVC26001809. December 10 project coordination (not a City status update): On December 10, STONE requested a comprehensive cost estimate from Coral Gables Plumbing for an in-kind replacement of Boiler #2 and associated code-compliance work. The referenced RJ Miranda Consultants design scope includes updated as-builts, mechanical ventilation, electrical services and plumbing plans with boiler specifications. The contractor's estimate, exclusions and delivery date are pending; no award, construction start, permit issuance or violation closure is confirmed. The specific applicability of MEC2605382, BVM26000605 and BVC26001809 to the replacement must be verified.",
-      "coordinationAsOf": "2026-12-10"
+      "note": "Inspection MHI-935744-2026 on Nov 25 covers work under MEC2605382 for two tanks and one boiler. Track electrical work separately under ELSPC2600956. The permit does not establish closure of the violations.",
+      "coordinationAsOf": "2026-12-10",
+      "asOf": "2026-12-28",
+      "es": {
+        "scope": "Caldera y tanques",
+        "status": "Emitido el 19 nov. · Se requiere reinspección mecánica",
+        "next": "Programar reinspección mecánica",
+        "note": "La inspección MHI-935744-2026 del 25 de noviembre corresponde al permiso MEC2605382 para dos tanques y una caldera. El trabajo eléctrico se registra en ELSPC2600956. Falta confirmar el cierre de las infracciones."
+      }
+    },
+    {
+      "id": "boiler-electrical",
+      "group": "issued",
+      "number": "ELSPC2600956",
+      "bond": "TBD",
+      "duration": "TBD",
+      "completion": "TBD",
+      "asOf": "2026-12-28",
+      "es": {
+        "scope": "Caldera y tanques · electricidad",
+        "status": "Emitido el 24 nov. · Aprobación parcial el 25 nov.",
+        "next": "Completar inspección eléctrica preliminar",
+        "note": "La inspección eléctrica preliminar ELI-935743-2026 tuvo aprobación parcial. Coordinar la reinspección bajo el permiso principal MEC2605382."
+      },
+      "scope": "Boiler and tanks · electrical",
+      "status": "Issued Nov 24 · Partial pass Nov 25",
+      "next": "Complete electrical rough inspection",
+      "note": "Electrical rough inspection ELI-935743-2026 passed in part. Coordinate reinspection under master MEC2605382."
     },
     {
       "id": "rer",
@@ -313,6 +326,25 @@
       "bond": "TBD",
       "duration": "4–8 weeks left, est.",
       "completion": "Dec 2026–Jan 2027"
+    },
+    {
+      "id": "gym-plumbing",
+      "group": "review",
+      "number": "PLSPC2600871",
+      "bond": "TBD",
+      "duration": "TBD",
+      "completion": "TBD",
+      "asOf": "2026-12-28",
+      "es": {
+        "scope": "Gimnasio y sauna · plomería",
+        "status": "Solicitado el 3 dic. · Emisión pendiente",
+        "next": "Verificar emisión del subpermiso",
+        "note": "Reemplazo de accesorios y válvulas de ducha con las conexiones existentes bajo BC2627814. La solicitud indica revisión e inspecciones por un proveedor privado."
+      },
+      "scope": "Gym and sauna · plumbing",
+      "status": "Applied Dec 3 · Issuance pending",
+      "next": "Confirm sub-permit issuance",
+      "note": "Fixture and shower valve replacement using existing connections under BC2627814. Private provider review and inspections are listed."
     },
     {
       "id": "county",
@@ -513,6 +545,7 @@
     "STONE coordination email dated December 10, 2026 — Boiler #2 Replacement, Request for Cost Estimate (project correspondence, not AHJ approval)",
     "December 11 Bacallao email, 7:31 AM, FD2025-06502; City portal upload screenshot, 7:42 AM; Relats combined A1.0/A1.1 signed December 10.",
     "Miami-Dade RER EPS application confirmation Dec 13; ePayment confirmation and Review Summary/Tracking screenshots Dec 14, 2026, 10:37–10:40 AM.",
-    "City of Miami Beach Civic Access BC2628393, Reviews screenshots dated December 14, 2026, 2:41–2:42 PM local time."
+    "City of Miami Beach Civic Access BC2628393, Reviews screenshots dated December 14, 2026, 2:41–2:42 PM local time.",
+    "Dec 28, 2026 · City of Miami Beach Civic Access permit reviews, fees, holds and inspections. Miami-Dade EPS tracking and fees for CLV-20260370."
   ]
 }
