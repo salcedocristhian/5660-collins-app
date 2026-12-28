@@ -17,7 +17,7 @@ window.coastalPanel=function(DATA,L,$,pane){
       if(!f||f==='21') h+='<p><b>'+L('Categoría 3 · 21 Oeste','Category 3 · 21 West')+'</b><br>'+L('Alfombra positiva para coliformes y E. coli.','Carpet positive for coliforms and E. coli.')+' '+page(287)+'</p>';
       if(!f||['2','11'].includes(f)) h+='<p>'+L('Muestras de piso negativas para ambas bacterias','Flooring samples negative for both bacteria')+' · '+(f||'2, 11')+' · '+page(291)+'</p>';
       if(f) h+='<p>'+L('Inspección y fotos desde ','Inspection and photos from ')+page(r.pages[f])+'</p>';
-      return h+'<div class="u-report"><b>'+L('Reporte de MTD · Línea base de daños por agua en pasillos (borrador)','MTD report · Hallway Water Damage Baseline (draft)')+'</b><p>'+L('Hallazgos, resultados de laboratorio y protocolo de Coastal, con plano y fotos de cada piso. 49 hojas.','Coastal findings, laboratory results and protocol, with a plan and photographs for each floor. 49 sheets.')+'</p><a class="u-report-btn" href="https://drive.google.com/uc?export=download&id=1Tu87xvWOVIFZlJr_QFHhFp8Pl66Yox5y" target="_blank" rel="noopener">'+L('Abrir el reporte (PDF, 10 MB)','Open the report (PDF, 10 MB)')+'</a></div>';
+      return h+'<div class="u-report"><b>'+L('MTD · Registro ambiental de pasillos','MTD · Hallway Environmental Record')+'</b><p>'+L('Borrador Rev. 10 · 28 dic. 2026 · 66 páginas','Draft Rev 10 · Dec 28, 2026 · 66 pages')+'</p><a class="u-report-btn" href="./coastal.html?lang='+L('es','en')+'#board">'+L('Ver reporte','View report')+'</a> <a class="u-report-btn" href="https://drive.google.com/uc?export=download&id=1Tu87xvWOVIFZlJr_QFHhFp8Pl66Yox5y" target="_blank" rel="noopener">'+L('Descargar PDF','Download PDF')+'</a></div>';
     }
     $('envPane').addEventListener('change',function(e){
       if(e.target.id!=='localCoastal'||!e.target.files.length)return;
@@ -28,3 +28,4 @@ window.coastalPanel=function(DATA,L,$,pane){
     });
     return findings;
 };
+
